@@ -1,0 +1,10 @@
+{
+  "model": "original RealMLP reconstructed graph",
+  "batch": 128,
+  "repeats": 20,
+  "median_ms": 2.1065999899292365,
+  "p95_ms": 3.4321349841775373,
+  "rss_before_bytes": 587173888,
+  "rss_after_bytes": 587984896,
+  "note": "Process RSS includes libraries and verification workload; not an exact training peak or isolated cross-model speed comparison"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "checks": [
+    "original_model_secure_overview",
+    "segments",
+    "customers",
+    "campaign",
+    "models",
+    "calibration",
+    "explain",
+    "subgroups",
+    "drift",
+    "batch",
+    "history",
+    "followup",
+    "retail_customer_change_and_trained_forecasts",
+    "retailv3",
+    "saved_arm_budget_policy_controls",
+    "causalv3",
+    "reader_aggregate_only_no_customer_profiles",
+    "retailv3_mobile_390",
+    "causalv3_mobile_390"
+  ],
+  "page_errors": [],
+  "screenshots": 4,
+  "transport": "HTTP loopback QA only; HTTPS/host semantics covered by API tests; no real TLS deployment claim"
+}

@@ -1,0 +1,10 @@
+{
+  "arm": "Womens E-Mail",
+  "selected_learner": "x",
+  "difference_incremental_visit_policy_value": -0.007298991936156535,
+  "lower": -0.015640318523435576,
+  "upper": 0.0018314372093297478,
+  "draws": 1000,
+  "bootstrap_one_sided_p": 0.945054945054945,
+  "meaningful_effect": 0.005
+}

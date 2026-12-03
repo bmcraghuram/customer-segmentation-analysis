@@ -1,0 +1,7 @@
+endpoint,model,budget,ipw_incremental_per_customer,lower,upper,draws,scope
+conversion,t_learner,0.2,0.003784295175023652,0.0018464185539907002,0.006014606217906577,1000,"secondary; ranking trained for visits, not endpoint-specific optimum"
+conversion,response,0.2,0.0021286660359508044,-0.00024516330323410125,0.004553040594652206,1000,"secondary; ranking trained for visits, not endpoint-specific optimum"
+conversion,random,0.2,-0.0004730368968779565,-0.00189819557070284,0.000960762767837962,1000,"secondary; ranking trained for visits, not endpoint-specific optimum"
+spend,t_learner,0.2,0.38107615894039737,0.14044092018481102,0.6827944110834894,1000,"secondary; ranking trained for visits, not endpoint-specific optimum"
+spend,response,0.2,0.056859035004730336,-0.34617461427177837,0.4277025407597126,1000,"secondary; ranking trained for visits, not endpoint-specific optimum"
+spend,random,0.2,-0.16087984862819302,-0.3511616781292543,-0.01872503776603787,1000,"secondary; ranking trained for visits, not endpoint-specific optimum"

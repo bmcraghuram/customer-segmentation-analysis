@@ -1,0 +1,51 @@
+{
+  "model": "TabPFN",
+  "official_package_version": "10.3.0",
+  "checkpoint_repo": "Prior-Labs/tabpfn_3_5",
+  "checkpoint": "tabpfn-v3.5-20260909.safetensors",
+  "device": "cpu",
+  "n_estimators": 2,
+  "model_card": "https://huggingface.co/Prior-Labs/tabpfn_3_5",
+  "license": "separate noncommercial model license; human acceptance required",
+  "numerical_comparison_eligible": true,
+  "official_repository_revision": "06bf2ba35c80a92a3b9abb436b99cf49e7a0365e",
+  "checkpoint_listed": true,
+  "status": "partially_blocked",
+  "checkpoint_files": [
+    {
+      "name": "tabpfn-v3.5-20260909.safetensors",
+      "sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3",
+      "bytes": 876027932
+    }
+  ],
+  "development_smoke_n": 324,
+  "next_step": "Completed conditional research; no further license action required. Additional compute-budget studies would require a new protocol.",
+  "completed_datasets": [
+    "marketing"
+  ],
+  "benchmark_inventory": "runs/v2/tabpfn_benchmark_inventory.json",
+  "human_license_verified": true,
+  "evaluation_scope": "Predeclared conditional comparison executed after initial holdout inspection; exploratory, original selections unchanged",
+  "trial_counts": {
+    "planned": 21,
+    "passed": 16,
+    "blocked": 2,
+    "not_run": 3
+  },
+  "resource_blockers": [
+    {
+      "status": "blocked",
+      "dataset": "bank",
+      "seed": 17,
+      "fold": -1,
+      "blocker": "Predeclared 180-second CPU fit/inference budget exceeded"
+    },
+    {
+      "status": "blocked",
+      "dataset": "coil",
+      "seed": 43,
+      "fold": 0,
+      "blocker": "Predeclared 180-second CPU fit/inference budget exceeded"
+    }
+  ]
+}

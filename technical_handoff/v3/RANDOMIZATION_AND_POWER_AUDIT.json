@@ -1,0 +1,94 @@
+[
+  {
+    "arm": "Mens E-Mail",
+    "train_n": 25827,
+    "selection_n": 8330,
+    "final_n_without_outcome_inspection": 8456,
+    "development_treated_fraction": 0.49897394199868356,
+    "documented_propensity": 0.5,
+    "conservative_80pct_power_mde": 0.060941850783478836,
+    "development_empirical_mde_policy_difference": 0.01078339359049057,
+    "selection_policy_delta": -0.001080323017678684,
+    "design": "documented randomized arm; conditional pair; unknown customer identity; predictor-profile grouped splitting",
+    "smd_recency": 0.006789413622940663,
+    "smd_history": -0.0028625897228231317,
+    "smd_mens": 0.0036590148270996435,
+    "smd_womens": 0.003556713040726669,
+    "smd_newbie": -0.0047173968068473385,
+    "development_assignment_prediction_auc": 0.4960886823943344,
+    "estimated_propensity_q01_q99": [
+      0.47254921600446914,
+      0.5216299188811941
+    ],
+    "balance_zip_code": {
+      "0": {
+        "Rural": 0.14845440494590417,
+        "Surburban": 0.4547140649149923,
+        "Urban": 0.39683153013910355
+      },
+      "1": {
+        "Rural": 0.15286723054240708,
+        "Surburban": 0.44928998215255683,
+        "Urban": 0.3978427873050361
+      }
+    },
+    "balance_channel": {
+      "0": {
+        "Multichannel": 0.12264296754250387,
+        "Phone": 0.4383307573415765,
+        "Web": 0.43902627511591963
+      },
+      "1": {
+        "Multichannel": 0.11569799022270505,
+        "Phone": 0.4406766508884923,
+        "Web": 0.44362535888880267
+      }
+    }
+  },
+  {
+    "arm": "Womens E-Mail",
+    "train_n": 25838,
+    "selection_n": 8366,
+    "final_n_without_outcome_inspection": 8489,
+    "development_treated_fraction": 0.49918724359470545,
+    "documented_propensity": 0.5,
+    "conservative_80pct_power_mde": 0.06082328326404695,
+    "development_empirical_mde_policy_difference": 0.01126759285996545,
+    "selection_policy_delta": 0.011518743199347356,
+    "design": "documented randomized arm; conditional pair; unknown customer identity; predictor-profile grouped splitting",
+    "smd_recency": -0.0014062101356013053,
+    "smd_history": -0.0016940948035990987,
+    "smd_mens": -0.003537564947850325,
+    "smd_womens": 0.0019993823298789203,
+    "smd_newbie": -0.005724545995386143,
+    "development_assignment_prediction_auc": 0.4956295337635786,
+    "estimated_propensity_q01_q99": [
+      0.48165343251411075,
+      0.5121735913290973
+    ],
+    "balance_zip_code": {
+      "0": {
+        "Rural": 0.14845440494590417,
+        "Surburban": 0.4547140649149923,
+        "Urban": 0.39683153013910355
+      },
+      "1": {
+        "Rural": 0.15064351062180184,
+        "Surburban": 0.45534191347495734,
+        "Urban": 0.3940145759032408
+      }
+    },
+    "balance_channel": {
+      "0": {
+        "Multichannel": 0.12264296754250387,
+        "Phone": 0.4383307573415765,
+        "Web": 0.43902627511591963
+      },
+      "1": {
+        "Multichannel": 0.11939835633431539,
+        "Phone": 0.447976430454334,
+        "Web": 0.4326252132113506
+      }
+    }
+  }
+]

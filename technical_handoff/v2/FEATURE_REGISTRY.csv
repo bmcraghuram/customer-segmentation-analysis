@@ -1,0 +1,104 @@
+dataset,feature,role,semantics,categorical
+bank,age,predictor,precontact static/financial or prior-campaign field,no
+bank,job,predictor,precontact static/financial or prior-campaign field,yes
+bank,marital,predictor,precontact static/financial or prior-campaign field,yes
+bank,education,predictor,precontact static/financial or prior-campaign field,yes
+bank,default,predictor,precontact static/financial or prior-campaign field,yes
+bank,balance,predictor,precontact static/financial or prior-campaign field,no
+bank,housing,predictor,precontact static/financial or prior-campaign field,yes
+bank,loan,predictor,precontact static/financial or prior-campaign field,yes
+bank,pdays,predictor,precontact static/financial or prior-campaign field,no
+bank,previous,predictor,precontact static/financial or prior-campaign field,no
+bank,poutcome,predictor,precontact static/financial or prior-campaign field,yes
+bank,y,excluded,target or inappropriate current-campaign availability,
+bank,duration,excluded,target or inappropriate current-campaign availability,
+bank,campaign,excluded,target or inappropriate current-campaign availability,
+bank,contact,excluded,target or inappropriate current-campaign availability,
+bank,day,excluded,target or inappropriate current-campaign availability,
+bank,month,excluded,target or inappropriate current-campaign availability,
+coil,feature_01,predictor,postal-area demographic/product ordinal code; ownership benchmark only,yes
+coil,feature_02,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_03,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_04,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_05,predictor,postal-area demographic/product ordinal code; ownership benchmark only,yes
+coil,feature_06,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_07,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_08,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_09,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_10,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_11,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_12,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_13,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_14,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_15,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_16,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_17,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_18,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_19,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_20,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_21,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_22,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_23,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_24,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_25,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_26,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_27,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_28,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_29,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_30,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_31,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_32,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_33,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_34,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_35,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_36,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_37,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_38,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_39,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_40,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_41,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_42,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_43,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_44,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_45,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_46,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_47,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_48,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_49,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_50,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_51,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_52,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_53,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_54,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_55,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_56,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_57,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_58,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_59,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_60,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_61,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_62,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_63,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_64,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_65,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_66,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_67,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_68,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_69,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_70,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_71,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_72,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_73,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_74,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_75,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_76,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_77,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_78,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_79,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_80,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_81,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_82,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_83,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_84,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,feature_85,predictor,postal-area demographic/product ordinal code; ownership benchmark only,no
+coil,"target CARAVAN, attribute 86",excluded,target or inappropriate current-campaign availability,

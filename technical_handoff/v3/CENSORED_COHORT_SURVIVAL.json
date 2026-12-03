@@ -1,0 +1,9 @@
+{
+  "cutoff": "2011-11-01",
+  "n": 3188,
+  "followup_days": 39.0,
+  "events": 1397,
+  "right_censored": 1791,
+  "concordance": 0.682115707528228,
+  "scope": "exploratory partial-followup concordance; no fully observed 90d outcome claim"
+}

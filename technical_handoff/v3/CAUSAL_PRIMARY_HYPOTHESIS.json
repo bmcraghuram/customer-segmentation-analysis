@@ -1,0 +1,10 @@
+{
+  "arm": "Mens E-Mail",
+  "selected_learner": "t_learner",
+  "difference_incremental_visit_policy_value": 0.00343954717848848,
+  "lower": -0.004209475603319113,
+  "upper": 0.011607574686359553,
+  "draws": 1000,
+  "bootstrap_one_sided_p": 0.18181818181818182,
+  "meaningful_effect": 0.005
+}

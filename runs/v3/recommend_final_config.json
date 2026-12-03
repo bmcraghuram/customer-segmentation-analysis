@@ -1,0 +1,11 @@
+{
+  "cutoff": "2011-09-01",
+  "horizon_days": 90,
+  "rank": 24,
+  "similarity": "cosine/log1p purchase-day counts; top50 neighbours; self-edge removed",
+  "repeat_items_allowed": true,
+  "seed": 17,
+  "seconds": 25.82542189999367,
+  "neural_status": "deferred; lightweight matrix factorization and item neighbours sufficient for bounded comparison",
+  "factors_sha256": "ba341745df1a99588ed7410806d4c0b106cd5b5e1568ca9cfa5e1ac49ef56daa"
+}

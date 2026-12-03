@@ -1,0 +1,99 @@
+{
+  "lifetimes": {
+    "version": "0.11.3",
+    "license_metadata": "MIT",
+    "python_requires": null,
+    "dependency_constraints": [
+      "numpy (>=1.10.0)",
+      "scipy (>=1.0.0)",
+      "pandas (>=0.24.0)",
+      "autograd (>=1.2.0)",
+      "dill (>=0.2.6)"
+    ],
+    "execution": "CPU executed; see model records/parity and recorded failures"
+  },
+  "lifelines": {
+    "version": "0.30.3",
+    "license_metadata": "MIT",
+    "python_requires": ">=3.11",
+    "dependency_constraints": [
+      "numpy>=1.14.0",
+      "scipy>=1.7.0",
+      "pandas<3.0,>=2.1",
+      "matplotlib>=3.0",
+      "autograd>=1.5",
+      "autograd-gamma>=0.3",
+      "formulaic>=0.2.2"
+    ],
+    "execution": "CPU executed; see model records/parity and recorded failures"
+  },
+  "econml": {
+    "version": "0.17.1",
+    "license_metadata": "MIT",
+    "python_requires": ">=3.9",
+    "dependency_constraints": [
+      "numpy>=2.0.2",
+      "numba>=0.60.0",
+      "scipy>=1.13.1",
+      "scikit-learn<1.10,>=1.6.0",
+      "sparse>=0.15.4",
+      "joblib>=1.4.2",
+      "statsmodels>=0.14.4",
+      "pandas>=2.2.3",
+      "shap>=0.46.0",
+      "lightgbm>=4.5.0",
+      "packaging>=24.2",
+      "azure-cli; extra == \"automl\"",
+      "graphviz>=0.20.3; extra == \"plt\"",
+      "matplotlib>=3.9.4; extra == \"plt\"",
+      "dowhy<0.15,>=0.13; extra == \"dowhy\"",
+      "ray>=2.40.0; extra == \"ray\"",
+      "azure-cli; extra == \"all\"",
+      "graphviz>=0.20.3; extra == \"all\"",
+      "matplotlib>=3.9.4; extra == \"all\"",
+      "dowhy<0.15,>=0.13; extra == \"all\"",
+      "ray>=2.40.0; extra == \"all\""
+    ],
+    "execution": "CPU executed; see model records/parity and recorded failures"
+  },
+  "openpyxl": {
+    "version": "3.1.5",
+    "license_metadata": "MIT",
+    "python_requires": ">=3.8",
+    "dependency_constraints": [
+      "et-xmlfile"
+    ],
+    "execution": "CPU executed; see model records/parity and recorded failures"
+  },
+  "scikit-learn": {
+    "version": "1.9.1",
+    "license_metadata": "BSD-3-Clause",
+    "python_requires": ">=3.11",
+    "dependency_constraints": [
+      "numpy>=1.24.1",
+      "scipy>=1.10.0",
+      "joblib>=1.4.0",
+      "narwhals>=2.0.1",
+      "threadpoolctl>=3.5.0"
+    ],
+    "execution": "CPU executed; see model records/parity and recorded failures"
+  },
+  "catboost": {
+    "version": "1.2.10",
+    "license_metadata": "Apache License, Version 2.0",
+    "python_requires": null,
+    "dependency_constraints": [
+      "graphviz",
+      "matplotlib",
+      "numpy<3.0,>=1.16.0",
+      "pandas<4.0,>=0.24",
+      "scipy",
+      "plotly",
+      "six",
+      "traitlets; extra == \"widget\"",
+      "ipython; extra == \"widget\"",
+      "ipywidgets<9.0,>=7.0; extra == \"widget\""
+    ],
+    "execution": "CPU executed; see model records/parity and recorded failures"
+  }
+}

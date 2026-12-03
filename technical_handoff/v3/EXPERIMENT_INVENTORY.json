@@ -1,0 +1,316 @@
+[
+  {
+    "training_rows": 12285,
+    "training_unique_customers": 4652,
+    "evaluation_n": 2768,
+    "seconds": 13.07127839999157,
+    "training_cutoffs": [
+      "2010-09-01",
+      "2010-12-01",
+      "2011-03-01",
+      "2011-06-01"
+    ],
+    "tag": "final",
+    "segmentation_choice": "raw_kmeans_3",
+    "failures": [
+      {
+        "model": "BG/NBD or Gamma-Gamma",
+        "status": "failed",
+        "error": "ValueError: Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions",
+        "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\RR\\customer-segmentation-analysis\\customeriq\\phase3\\retail.py\", line 86, in fit_models\n    raise ValueError('Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions')\nValueError: Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions\n"
+      }
+    ],
+    "deferred_neural": "No incremental architecture evidence justified beyond V2; bounded classical value benchmarks prioritized",
+    "study": "retail",
+    "model_state": "retail_models/final"
+  },
+  {
+    "training_rows": 6289,
+    "training_unique_customers": 3940,
+    "evaluation_n": 3338,
+    "seconds": 11.801666199986357,
+    "training_cutoffs": [
+      "2010-09-01",
+      "2010-12-01"
+    ],
+    "tag": "rolling_2011-03-01",
+    "segmentation_choice": "raw_kmeans_3",
+    "failures": [
+      {
+        "model": "BG/NBD or Gamma-Gamma",
+        "status": "failed",
+        "error": "ValueError: Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions",
+        "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Lib\\site-packages\\customeriq\\phase3\\retail.py\", line 86, in fit_models\n    raise ValueError('Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions')\nValueError: Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions\n"
+      }
+    ],
+    "deferred_neural": "No incremental architecture evidence justified beyond V2; bounded classical value benchmarks prioritized",
+    "study": "retail",
+    "model_state": "retail_models/rolling_2011-03-01"
+  },
+  {
+    "training_rows": 9627,
+    "training_unique_customers": 4241,
+    "evaluation_n": 2658,
+    "seconds": 12.770149399992079,
+    "training_cutoffs": [
+      "2010-09-01",
+      "2010-12-01",
+      "2011-03-01"
+    ],
+    "tag": "selection",
+    "segmentation_choice": "raw_kmeans_3",
+    "failures": [
+      {
+        "model": "BG/NBD or Gamma-Gamma",
+        "status": "failed",
+        "error": "ValueError: Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions",
+        "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Lib\\site-packages\\customeriq\\phase3\\retail.py\", line 86, in fit_models\n    raise ValueError('Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions')\nValueError: Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions\n"
+      }
+    ],
+    "deferred_neural": "No incremental architecture evidence justified beyond V2; bounded classical value benchmarks prioritized",
+    "study": "retail",
+    "model_state": "retail_models/selection"
+  },
+  {
+    "seed": 17,
+    "train_n": 25827,
+    "evaluation_n": 8330,
+    "seconds": 12.623755899985554,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_selection",
+    "arm": "Mens E-Mail"
+  },
+  {
+    "seed": 43,
+    "train_n": 25827,
+    "evaluation_n": 8330,
+    "seconds": 11.931780699989758,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_selection",
+    "arm": "Mens E-Mail"
+  },
+  {
+    "seed": 17,
+    "train_n": 25838,
+    "evaluation_n": 8366,
+    "seconds": 12.084441499988316,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_selection",
+    "arm": "Womens E-Mail"
+  },
+  {
+    "seed": 43,
+    "train_n": 25838,
+    "evaluation_n": 8366,
+    "seconds": 13.103482399979839,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_selection",
+    "arm": "Womens E-Mail"
+  },
+  {
+    "seed": 17,
+    "train_n": 34157,
+    "evaluation_n": 8456,
+    "seconds": 28.555907200003276,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_final",
+    "arm": "Mens E-Mail"
+  },
+  {
+    "seed": 43,
+    "train_n": 34157,
+    "evaluation_n": 8456,
+    "seconds": 22.91711559999385,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_final",
+    "arm": "Mens E-Mail"
+  },
+  {
+    "seed": 17,
+    "train_n": 34204,
+    "evaluation_n": 8489,
+    "seconds": 21.20017719999305,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_final",
+    "arm": "Womens E-Mail"
+  },
+  {
+    "seed": 43,
+    "train_n": 34204,
+    "evaluation_n": 8489,
+    "seconds": 24.055962000013096,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_final",
+    "arm": "Womens E-Mail"
+  },
+  {
+    "cutoff": "2011-06-01",
+    "horizon_days": 90,
+    "rank": 24,
+    "similarity": "cosine/log1p purchase-day counts; top50 neighbours; self-edge removed",
+    "repeat_items_allowed": true,
+    "seed": 17,
+    "seconds": 12.30940929998178,
+    "neural_status": "deferred; lightweight matrix factorization and item neighbours sufficient for bounded comparison",
+    "factors_sha256": "6b9073faf8cbbc76e30930b0dba0a559812cf36a37d2721f419f0a747fab2c52",
+    "study": "recommendation",
+    "tag": "selection"
+  },
+  {
+    "cutoff": "2011-09-01",
+    "horizon_days": 90,
+    "rank": 24,
+    "similarity": "cosine/log1p purchase-day counts; top50 neighbours; self-edge removed",
+    "repeat_items_allowed": true,
+    "seed": 17,
+    "seconds": 25.82542189999367,
+    "neural_status": "deferred; lightweight matrix factorization and item neighbours sufficient for bounded comparison",
+    "factors_sha256": "ba341745df1a99588ed7410806d4c0b106cd5b5e1568ca9cfa5e1ac49ef56daa",
+    "study": "recommendation",
+    "tag": "final"
+  }
+]

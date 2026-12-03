@@ -1,0 +1,6 @@
+{
+  "directory": "external/coil/models/segment_rate",
+  "system_sha256": "92a809113c69a1b983e2f8612e01944d7504d2f9ae69b05aacfa28e24aa800a9",
+  "format": "heuristic",
+  "max_abs_reconstruction_error": 0.0
+}

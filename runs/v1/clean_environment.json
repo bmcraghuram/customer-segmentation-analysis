@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "isolated_import_check": true,
+  "research_pythonpath_cleared": true,
+  "working_directory": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v1\\clean_work",
+  "checks": [
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "--no-deps",
+        "--force-reinstall",
+        "C:\\Users\\RR\\customer-segmentation-analysis\\dist\\customeriq-0.1.0-py3-none-any.whl"
+      ],
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+        "-I",
+        "-c",
+        "import customeriq\nfrom pathlib import Path\nassert '.cleanenv' in str(Path(customeriq.__file__))\nprint('installed', customeriq.__file__)\nfrom fastapi.testclient import TestClient\nfrom customeriq.api import app\nwith TestClient(app) as c:\n    assert c.get('/health').json()['status']=='ready'\n    assert c.get('/api/overview').status_code==200\n    assert c.get('/api/research/models').status_code==200\nprint('installed-wheel API passed')\n"
+      ],
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+        "-I",
+        "-m",
+        "pytest",
+        "C:\\Users\\RR\\customer-segmentation-analysis\\tests",
+        "-q",
+        "--junitxml=C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v1\\clean_pytest.xml"
+      ],
+      "returncode": 0,
+      "status": "passed"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "accepted_cpu_smoke_passed",
+  "checkpoint_files": [
+    {
+      "name": "tabpfn-v3.5-20260909.safetensors",
+      "sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3",
+      "bytes": 876027932
+    }
+  ],
+  "development_smoke_n": 324,
+  "numerical_comparison_eligible": false,
+  "next_step": "Execute all prespecified matched folds before including numerical comparison"
+}

@@ -1,0 +1,10 @@
+{
+  "parameters": {
+    "p": 3.7810602182412953,
+    "q": 0.33238536399844015,
+    "v": 3.6833822944417154
+  },
+  "penalizer": 0.01,
+  "note": "library calls this profit; supplied data are gross purchase-day spending, not margin",
+  "assumption_screen": "absolute frequency/monetary Spearman <.3, not proof of independence"
+}

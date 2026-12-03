@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "case": "secure_login_and_real_model_overview",
+      "status": "passed"
+    },
+    {
+      "case": "segments",
+      "status": "passed"
+    },
+    {
+      "case": "customers",
+      "status": "passed"
+    },
+    {
+      "case": "campaign",
+      "status": "passed"
+    },
+    {
+      "case": "models",
+      "status": "passed"
+    },
+    {
+      "case": "calibration",
+      "status": "passed"
+    },
+    {
+      "case": "explain",
+      "status": "passed"
+    },
+    {
+      "case": "subgroups",
+      "status": "passed"
+    },
+    {
+      "case": "drift",
+      "status": "passed"
+    },
+    {
+      "case": "batch",
+      "status": "passed"
+    },
+    {
+      "case": "history",
+      "status": "passed"
+    },
+    {
+      "case": "followup",
+      "status": "passed"
+    },
+    {
+      "case": "reader_role_navigation_and_signout",
+      "status": "passed"
+    },
+    {
+      "case": "secure_mobile_390_navigation",
+      "status": "passed"
+    }
+  ],
+  "page_errors": [],
+  "tls_note": "HTTP loopback for QA only; HTTPS enforcement separately tested in API suite; no real certificate/reverse proxy claim",
+  "credential_persistence": "page memory only",
+  "screenshots": 6
+}

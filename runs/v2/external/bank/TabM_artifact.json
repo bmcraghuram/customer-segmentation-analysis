@@ -1,0 +1,6 @@
+{
+  "directory": "external/bank/models/TabM",
+  "system_sha256": "00f0e7af63dc8544a2bd99c50910de060ef377835e8bd77032669fcc175f2ae9",
+  "format": "torch",
+  "max_abs_reconstruction_error": 0.0
+}

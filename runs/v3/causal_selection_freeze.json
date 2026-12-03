@@ -1,0 +1,78 @@
+{
+  "protocol_sha256": "3c16e5cc6eb4c2711036e01dfe4955aa56317a815fd30a8a084346ba65c3ddba",
+  "arms": {
+    "mens": {
+      "winner": "t_learner",
+      "candidates": [
+        {
+          "model": "s",
+          "incremental_visit_policy_value": 0.01558619049186712
+        },
+        {
+          "model": "t_learner",
+          "incremental_visit_policy_value": 0.016972083850333837
+        },
+        {
+          "model": "x",
+          "incremental_visit_policy_value": 0.012768243383694554
+        },
+        {
+          "model": "r",
+          "incremental_visit_policy_value": 0.014339174703734367
+        },
+        {
+          "model": "dr",
+          "incremental_visit_policy_value": 0.015783482675855928
+        },
+        {
+          "model": "causal_forest",
+          "incremental_visit_policy_value": 0.017516722873015846
+        }
+      ],
+      "selection_budget": 0.2,
+      "primary_seed": 17,
+      "primary_endpoint": "visit",
+      "meaningful_difference": 0.005,
+      "freeze_before_final_outcome": true,
+      "arm": "Mens E-Mail",
+      "conditional_treatment_probability": 0.5
+    },
+    "womens": {
+      "winner": "x",
+      "candidates": [
+        {
+          "model": "s",
+          "incremental_visit_policy_value": 0.014306079857792892
+        },
+        {
+          "model": "t_learner",
+          "incremental_visit_policy_value": 0.013646339692149895
+        },
+        {
+          "model": "x",
+          "incremental_visit_policy_value": 0.018239295239326932
+        },
+        {
+          "model": "r",
+          "incremental_visit_policy_value": 0.012739523045433737
+        },
+        {
+          "model": "dr",
+          "incremental_visit_policy_value": 0.011987924820789133
+        },
+        {
+          "model": "causal_forest",
+          "incremental_visit_policy_value": 0.01455754190231433
+        }
+      ],
+      "selection_budget": 0.2,
+      "primary_seed": 17,
+      "primary_endpoint": "visit",
+      "meaningful_difference": 0.005,
+      "freeze_before_final_outcome": true,
+      "arm": "Womens E-Mail",
+      "conditional_treatment_probability": 0.5
+    }
+  },
+  "holdout_opened": false
+}

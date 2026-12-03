@@ -1,0 +1,6 @@
+{
+  "directory": "external/bank/models/hist_boost",
+  "system_sha256": "011ad20d5c8c2ad2528962d03fc4633a5dc222ebfc7ae06cec373b11f36cdeee",
+  "format": "hist_boost",
+  "max_abs_reconstruction_error": 5.551115123125783e-16
+}

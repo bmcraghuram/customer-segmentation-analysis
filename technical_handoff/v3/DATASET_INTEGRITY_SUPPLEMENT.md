@@ -1,0 +1,5 @@
+# Independent Hillstrom byte-provenance check
+
+The original publisher's HTTPS certificate fails, so the original acquisition used public HTTP. A later integrity audit found the official TensorFlow Datasets Hillstrom checksum, obtained over certificate-verified HTTPS. The acquired file exactly matches its published 3,964,977-byte size and SHA256 `0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece`.
+
+The checksum file is pinned to its last-change commit `6ecc651e9519cb0c2a468f5eac4dea36819817f0`, rather than relying on a mutable branch. See HILLSTROM_CHECKSUM_VERIFICATION.json and run `python runs/v3/analysis/verify_source_checksum.py` after acquisition. Ingestion now rejects changed Hillstrom bytes and mismatching previously recorded Retail archives. This improves integrity/provenance but does not confer a formal data redistribution/commercial license. Raw/customer-level Hillstrom evidence remains local. No dataset bytes, model selections or final predictions were changed by this integrity audit.

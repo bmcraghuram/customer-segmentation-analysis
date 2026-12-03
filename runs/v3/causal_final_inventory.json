@@ -1,0 +1,110 @@
+[
+  {
+    "seed": 17,
+    "train_n": 34157,
+    "evaluation_n": 8456,
+    "seconds": 28.555907200003276,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_final",
+    "arm": "Mens E-Mail"
+  },
+  {
+    "seed": 43,
+    "train_n": 34157,
+    "evaluation_n": 8456,
+    "seconds": 22.91711559999385,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_final",
+    "arm": "Mens E-Mail"
+  },
+  {
+    "seed": 17,
+    "train_n": 34204,
+    "evaluation_n": 8489,
+    "seconds": 21.20017719999305,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_final",
+    "arm": "Womens E-Mail"
+  },
+  {
+    "seed": 43,
+    "train_n": 34204,
+    "evaluation_n": 8489,
+    "seconds": 24.055962000013096,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_final",
+    "arm": "Womens E-Mail"
+  }
+]

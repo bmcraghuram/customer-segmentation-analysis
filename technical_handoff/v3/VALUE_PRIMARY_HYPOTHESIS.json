@@ -1,0 +1,10 @@
+{
+  "difference_mae_improvement": -35.62683855609133,
+  "lower": -65.71624493077854,
+  "upper": -10.12014303487992,
+  "draws": 1000,
+  "bootstrap_one_sided_p": 0.997002997002997,
+  "selected_model": "hybrid_soft",
+  "relative_mae_reduction": -0.060745645033983824,
+  "meaningful_reduction": 0.05
+}

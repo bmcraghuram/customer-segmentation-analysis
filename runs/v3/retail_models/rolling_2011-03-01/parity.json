@@ -1,0 +1,76 @@
+[
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\spend__ridge.json",
+    "sha256": "c213d7c29ffca2b23b38bf0aa352287144db953484cf032e866610c43c07179f",
+    "maximum_parity_error": 0.0
+  },
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\spend__hist.json",
+    "sha256": "766f47e7d6e839063d9f0de827f354357b6dc8108a0536fc18c896a318f53e6a",
+    "maximum_parity_error": 1.4551915228366852e-11
+  },
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\spend__hybrid_hard.json",
+    "sha256": "5e9eaeea083b0ecdba7f76055d827dc68ef1e73b9b744406b7dc6a07ddd9eff1",
+    "maximum_parity_error": 1.4551915228366852e-11
+  },
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\spend__hybrid_soft.json",
+    "sha256": "85f45094c712e1b01f3d9c723c0b00504f9ab7b553548a1f171255630574b19a",
+    "maximum_parity_error": 7.275957614183426e-12
+  },
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\spend__catboost.json",
+    "sha256": "3d71cf78168a1941f5b4495677c353686b3b46865d6a8f61950535e163f7a18d",
+    "maximum_parity_error": 1.8189894035458565e-12
+  },
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\count__ridge.json",
+    "sha256": "9b19ce5f0d885b1e776f589b36c9843adc3716ed19593caec857c0d246ff58b9",
+    "maximum_parity_error": 0.0
+  },
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\count__hist.json",
+    "sha256": "bee0da7c19ee4208ca6c39cd7a80d11c7b8080ae54c83a867814f7b86999e159",
+    "maximum_parity_error": 1.7763568394002505e-14
+  },
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\count__hybrid_hard.json",
+    "sha256": "0422d87f770715ef3ab06b997cfa1f612bbb02bb0accd47da0114cd99c4e2ec0",
+    "maximum_parity_error": 2.1316282072803006e-14
+  },
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\count__hybrid_soft.json",
+    "sha256": "6f22f17669c1e3cffd8b3fb7f8be03211b80495ab982ac248b2188e123d92c7b",
+    "maximum_parity_error": 7.105427357601002e-15
+  },
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\count__catboost.json",
+    "sha256": "886b4e8ce32c508e8032f7d24e014c619513a7c16f16e312ad6e2759b0e5e72c",
+    "maximum_parity_error": 1.7763568394002505e-15
+  },
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\repeat__logistic.json",
+    "sha256": "3bcb9138fb8e06e9ae4a47933a36dffff050cc0c531c3f599a157d2f747e0980",
+    "maximum_parity_error": 0.0
+  },
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\repeat__hist.json",
+    "sha256": "0ad64c996624cca5e443d2b65f586de8205f419ccf52dbc129343a9014daab5a",
+    "maximum_parity_error": 3.3306690738754696e-16
+  },
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\repeat__hybrid_hard.json",
+    "sha256": "67ca3229a5d140987646d19ab4cac6e07af3a4b5d680dac1c42655fc3bc8ec55",
+    "maximum_parity_error": 3.3306690738754696e-16
+  },
+  {
+    "path": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\retail_models\\rolling_2011-03-01\\repeat__hybrid_soft.json",
+    "sha256": "7ab690401e7fdbf756f7d103ca3827c06f22078e0a33e37231e73a14407ddb11",
+    "maximum_parity_error": 3.3306690738754696e-16
+  },
+  {
+    "model": "Cox hazard",
+    "maximum_parity_error": 0.0
+  }
+]

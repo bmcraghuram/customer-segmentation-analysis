@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "customeriq"
+version = "0.3.0"
+description = "CPU customer intelligence research and decision support"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pandas>=2.0", "scipy>=1.11", "scikit-learn>=1.6", "duckdb>=1.1", "fastapi>=0.115", "uvicorn>=0.30", "python-multipart>=0.0.18", "pydantic>=2.9", "matplotlib>=3.8", "psutil>=6"]
+
+[project.optional-dependencies]
+boosting = ["xgboost", "lightgbm", "catboost", "interpret-core"]
+neural = ["torch", "tabm", "rtdl_revisiting_models", "pytabkit", "pytorch-tabnet", "safetensors"]
+foundation = ["tabpfn"]
+test = ["pytest", "httpx", "playwright", "build"]
+
+[project.scripts]
+customeriq = "customeriq.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["customeriq*"]
+
+[tool.setuptools.package-data]
+customeriq = ["web/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

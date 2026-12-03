@@ -1,0 +1,11 @@
+{
+  "status": "blocked",
+  "tensorflow_version": "2.22.0-rc0",
+  "missing_required_apis": [
+    "variable_scope",
+    "layers",
+    "contrib"
+  ],
+  "official_source": "https://github.com/google-research/google-research/blob/master/tabnet/tabnet_model.py",
+  "reproduction_is_separate": true
+}

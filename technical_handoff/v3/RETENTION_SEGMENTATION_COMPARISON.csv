@@ -1,0 +1,3 @@
+model,contrast,scope,difference,lower,upper,draws,unit
+hybrid_hard,hybrid minus direct HistGB average precision,secondary descriptive,0.0009887798627954414,-0.0012541956174038193,0.003128752303178103,1000,primary-covariate group
+hybrid_soft,hybrid minus direct HistGB average precision,secondary descriptive,0.0010895628014930825,-0.001025890880283603,0.003273121204429259,1000,primary-covariate group

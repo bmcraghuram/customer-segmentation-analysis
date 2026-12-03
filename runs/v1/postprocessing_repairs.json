@@ -1,0 +1,17 @@
+{
+  "software_repairs": [
+    "Pandas 3 MCAR float columns assigned as replacement columns",
+    "float32 CSV scalar precision reconciled; maximum difference < 1e-8",
+    "Registry directory separators normalized to POSIX for cross-platform packaging",
+    "Duplicate raw selected-model robustness rows removed"
+  ],
+  "predefined_evidence_completion": [
+    "Rule-based RFM assignments and resampling thresholds",
+    "Frozen primary calibration under matched corruptions",
+    "Raw vs calibrated budget and fixed hypothetical EV-filter targeting"
+  ],
+  "model_selection_changed": false,
+  "thresholds_changed": false,
+  "holdout_predictions_retrained": false,
+  "calibration_note": "Beta logistic coefficients unconstrained; monotonicity not guaranteed; calibration can alter ranking"
+}

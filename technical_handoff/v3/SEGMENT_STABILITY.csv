@@ -1,0 +1,11 @@
+model,shared_customers,ari,ami,noise_rate_final,scope
+raw_kmeans_3,2161,0.20053783866529035,0.1746260865499642,0.0,same customer profiles over time plus refitted historical representations
+raw_kmeans_5,2161,0.1720694189948354,0.1994740357541821,0.0,same customer profiles over time plus refitted historical representations
+raw_gmm_3,2161,0.18020761533852248,0.15656115903904744,0.0,same customer profiles over time plus refitted historical representations
+raw_gmm_5,2161,0.1590188769374227,0.20930896146226638,0.0,same customer profiles over time plus refitted historical representations
+pca_kmeans_3,2161,0.19442161807350725,0.1697986583727378,0.0,same customer profiles over time plus refitted historical representations
+pca_kmeans_5,2161,0.16860196759310006,0.19678520427504043,0.0,same customer profiles over time plus refitted historical representations
+pca_gmm_3,2161,0.22605629539205846,0.1573511815357634,0.0,same customer profiles over time plus refitted historical representations
+pca_gmm_5,2161,0.09591603045959658,0.11809267682976428,0.0,same customer profiles over time plus refitted historical representations
+density,2161,0.15417859314343124,0.2438868530723207,0.02384393063583815,same customer profiles over time plus refitted historical representations
+rfm,2161,0.12995590432653006,0.1442330106127552,0.0,same customer profiles over time plus refitted historical representations

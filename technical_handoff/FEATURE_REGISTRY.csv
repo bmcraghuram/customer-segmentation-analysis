@@ -1,0 +1,47 @@
+feature,role,sets,timing,formula,missing
+ID,excluded,,static or excluded,raw,0
+Year_Birth,candidate,demographic|mixed,static or excluded,raw,0
+Education,candidate,demographic|mixed,static or excluded,raw,0
+Marital_Status,candidate,demographic|mixed,static or excluded,raw,0
+Income,candidate,demographic|mixed,static or excluded,raw,24
+Kidhome,candidate,demographic|mixed,static or excluded,raw,0
+Teenhome,candidate,demographic|mixed,static or excluded,raw,0
+Dt_Customer,excluded,,static or excluded,raw,0
+Recency,candidate,behavioral|rfm|mixed|nonredundant,unverified retrospective aggregate,raw,0
+MntWines,candidate,behavioral|mixed,unverified retrospective aggregate,raw,0
+MntFruits,candidate,behavioral|mixed,unverified retrospective aggregate,raw,0
+MntMeatProducts,candidate,behavioral|mixed,unverified retrospective aggregate,raw,0
+MntFishProducts,candidate,behavioral|mixed,unverified retrospective aggregate,raw,0
+MntSweetProducts,candidate,behavioral|mixed,unverified retrospective aggregate,raw,0
+MntGoldProds,candidate,behavioral|mixed,unverified retrospective aggregate,raw,0
+NumDealsPurchases,candidate,behavioral|mixed,unverified retrospective aggregate,raw,0
+NumWebPurchases,candidate,behavioral|mixed,unverified retrospective aggregate,raw,0
+NumCatalogPurchases,candidate,behavioral|mixed,unverified retrospective aggregate,raw,0
+NumStorePurchases,candidate,behavioral|mixed,unverified retrospective aggregate,raw,0
+NumWebVisitsMonth,candidate,behavioral|mixed,unverified retrospective aggregate,raw,0
+AcceptedCmp3,excluded,,static or excluded,raw,0
+AcceptedCmp4,excluded,,static or excluded,raw,0
+AcceptedCmp5,excluded,,static or excluded,raw,0
+AcceptedCmp1,excluded,,static or excluded,raw,0
+AcceptedCmp2,excluded,,static or excluded,raw,0
+Complain,excluded,,static or excluded,raw,0
+Z_CostContact,excluded,,static or excluded,raw,0
+Z_Revenue,excluded,,static or excluded,raw,0
+Response,excluded,,static or excluded,raw,0
+row_key,excluded,,static or excluded,raw,0
+partition,excluded,,static or excluded,raw,0
+group_key,excluded,,static or excluded,raw,0
+total_spend,candidate,behavioral|rfm|mixed|nonredundant,unverified retrospective aggregate,deterministic; see customeriq/data.py,0
+purchase_frequency,candidate,behavioral|rfm|mixed|nonredundant,unverified retrospective aggregate,deterministic; see customeriq/data.py,0
+share_MntWines,candidate,behavioral|mixed,unverified retrospective aggregate,deterministic; see customeriq/data.py,0
+share_MntFruits,candidate,behavioral|mixed,unverified retrospective aggregate,deterministic; see customeriq/data.py,0
+share_MntMeatProducts,candidate,behavioral|mixed,unverified retrospective aggregate,deterministic; see customeriq/data.py,0
+share_MntFishProducts,candidate,behavioral|mixed,unverified retrospective aggregate,deterministic; see customeriq/data.py,0
+share_MntSweetProducts,candidate,behavioral|mixed,unverified retrospective aggregate,deterministic; see customeriq/data.py,0
+share_MntGoldProds,candidate,behavioral|mixed,unverified retrospective aggregate,deterministic; see customeriq/data.py,0
+spend_concentration,candidate,behavioral|mixed|nonredundant,unverified retrospective aggregate,deterministic; see customeriq/data.py,0
+proportion_NumWebPurchases,candidate,behavioral|mixed,unverified retrospective aggregate,deterministic; see customeriq/data.py,0
+proportion_NumCatalogPurchases,candidate,behavioral|mixed,unverified retrospective aggregate,deterministic; see customeriq/data.py,0
+proportion_NumStorePurchases,candidate,behavioral|mixed,unverified retrospective aggregate,deterministic; see customeriq/data.py,0
+deal_ratio,candidate,behavioral|mixed|nonredundant,unverified retrospective aggregate,deterministic; see customeriq/data.py,0
+engagement,candidate,behavioral|mixed|nonredundant,unverified retrospective aggregate,deterministic; see customeriq/data.py,0

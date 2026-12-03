@@ -1,0 +1,71 @@
+{
+  "dataset": "bank",
+  "winner": "catboost",
+  "eligible": [
+    {
+      "model": "prevalence",
+      "mean_development_ap": 0.11674995210571759,
+      "mean_development_brier": 0.10311959024513212,
+      "mean_fit_seconds": 0.9726265666686231
+    },
+    {
+      "model": "logistic",
+      "mean_development_ap": 0.3178439758719987,
+      "mean_development_brier": 0.09332140596254358,
+      "mean_fit_seconds": 0.9282179333386011
+    },
+    {
+      "model": "hist_boost",
+      "mean_development_ap": 0.3526840902835931,
+      "mean_development_brier": 0.09052890450262367,
+      "mean_fit_seconds": 1.2215520833415212
+    },
+    {
+      "model": "catboost",
+      "mean_development_ap": 0.36046053652420823,
+      "mean_development_brier": 0.09000384347242261,
+      "mean_fit_seconds": 1.4113902500005981
+    },
+    {
+      "model": "TabM",
+      "mean_development_ap": 0.33614731913211515,
+      "mean_development_brier": 0.09229878396638909,
+      "mean_fit_seconds": 8.651216566664516
+    },
+    {
+      "model": "FTTransformer",
+      "mean_development_ap": 0.34123576353681134,
+      "mean_development_brier": 0.09153576420273402,
+      "mean_fit_seconds": 30.882052716663264
+    },
+    {
+      "model": "RealMLP",
+      "mean_development_ap": 0.32370075669221293,
+      "mean_development_brier": 0.09506717640076605,
+      "mean_fit_seconds": 8.904082633331805
+    },
+    {
+      "model": "segment_rate",
+      "mean_development_ap": 0.14275120539378217,
+      "mean_development_brier": 0.10203301528385215,
+      "mean_fit_seconds": 0.8073065333252695
+    },
+    {
+      "model": "hybrid_hard",
+      "mean_development_ap": 0.319062932738868,
+      "mean_development_brier": 0.09309421750483077,
+      "mean_fit_seconds": 1.093895233333266
+    },
+    {
+      "model": "hybrid_soft",
+      "mean_development_ap": 0.3252313525528849,
+      "mean_development_brier": 0.0926282515714383,
+      "mean_fit_seconds": 1.1903160000025916
+    }
+  ],
+  "protocol_sha256": "35e199e7e609509ce6430b98285507f81961872bc4e2e84efd303f5bda5f98b1",
+  "splits_sha256": "3088d9dc02bc461971c7dbd71b38c4f84ff6597c25f1cce8fea2ab6dc6e78312",
+  "calibration": "platt_from_seed17_oof",
+  "threshold": 0.5,
+  "created_utc": "2026-12-03T16:10:16.957112+00:00"
+}

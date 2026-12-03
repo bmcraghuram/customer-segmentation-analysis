@@ -1,0 +1,3 @@
+# Follow-up contribution record
+
+The user defined research priorities and authorized independent execution, branch updates and PR #2 updates. OpenAI Codex AI assistant authored the follow-up protocol, performed official-source/license audits, implemented/reviewed code, executed CPU experiments, developed safe RealMLP inference, security controls, tests, figures and technical documentation. No human independent scientific/security/legal validation or algorithmic novelty is claimed. Human license acceptance is never delegated to the assistant. Original capstone and frozen v1 work remain preserved. No papers, posters, presentations or interview preparation were generated.

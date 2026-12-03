@@ -1,0 +1,11 @@
+feature,value,mean_probability,caveat
+Recency,9.0,0.24224260839967326,PDP can construct implausible combinations; association only
+Recency,24.0,0.20080916395056164,PDP can construct implausible combinations; association only
+Recency,49.0,0.1425808574344647,PDP can construct implausible combinations; association only
+Recency,74.0,0.09771674318452982,PDP can construct implausible combinations; association only
+Recency,89.0,0.07667570954544252,PDP can construct implausible combinations; association only
+MntWines,6.0,0.1671914943189473,PDP can construct implausible combinations; association only
+MntWines,24.0,0.14708500493537985,PDP can construct implausible combinations; association only
+MntWines,172.0,0.11741543958560981,PDP can construct implausible combinations; association only
+MntWines,493.75,0.12651400598698406,PDP can construct implausible combinations; association only
+MntWines,816.5,0.15977022426841034,PDP can construct implausible combinations; association only

@@ -1,0 +1,34 @@
+{
+  "H1": {
+    "status": "inconclusive",
+    "contrast": {
+      "difference": 0.002239054663923268,
+      "lower": -0.0072643444559680505,
+      "upper": 0.011020500889119166,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "interpretation": "No established incremental benefit when interval includes zero"
+  },
+  "H2": {
+    "status": "inconclusive",
+    "reason": "TabM and CatBoost development AP are close; limited equal-budget small configurations; TabPFN blocked; no architecture-wide superiority claim"
+  },
+  "H3": {
+    "status": "supported_descriptively",
+    "reason": "See representation ARI and resampling evidence; no universal .8 threshold claim"
+  },
+  "H4": {
+    "status": "supported_descriptively",
+    "holdout_brier_calibrated_minus_raw": -0.003319192165696025,
+    "reason": "Ranking can remain unchanged for monotonic calibration; observed difference is not a profit claim"
+  },
+  "H5": {
+    "status": "mixed_descriptive",
+    "reason": "Perturbation-specific AP, calibration and targeting changes; no external or temporal data"
+  },
+  "H6": {
+    "status": "mixed_descriptive",
+    "reason": "Risk/coverage saved; low boundary uncertainty is not epistemic reliability; conformal assumptions may fail under shift"
+  }
+}

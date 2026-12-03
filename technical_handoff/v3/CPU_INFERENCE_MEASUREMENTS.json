@@ -1,0 +1,9 @@
+{
+  "model": "retail HistGB portable including JSON parse",
+  "batch": 128,
+  "repeats": 20,
+  "median_ms": 21.338599995942786,
+  "p95_ms": 24.702585006889432,
+  "rss_bytes": 253046784,
+  "scope": "shared CPU process RSS; not isolated training peak or architecture speed comparison"
+}

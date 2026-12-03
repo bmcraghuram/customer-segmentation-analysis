@@ -1,0 +1,8 @@
+{
+  "winner": "svd24",
+  "selection_metric": "NDCG@20",
+  "selection_cutoff": "2011-06-01",
+  "final_cutoff": "2011-09-01",
+  "protocol_sha256": "3c16e5cc6eb4c2711036e01dfe4955aa56317a815fd30a8a084346ba65c3ddba",
+  "holdout_opened": false
+}

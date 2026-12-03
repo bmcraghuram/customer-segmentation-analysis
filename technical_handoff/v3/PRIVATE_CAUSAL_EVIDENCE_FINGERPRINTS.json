@@ -1,0 +1,930 @@
+{
+  "redistribution": "withheld; local research evidence retained; original data rights unresolved",
+  "files": [
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/causal_forest.json",
+      "bytes": 8063,
+      "sha256": "e5ebc51e18997bb1a4aa05ee254c9028332ba4dd751bb7d97146b49fdd1e19e4"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/causal_forest_state.npz",
+      "bytes": 1011769,
+      "sha256": "d6394b1b29d0a48c47041b5a865bb18e31de96e278f1ffa053cae60f8c45f838"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/crossfit.json",
+      "bytes": 132,
+      "sha256": "ca4a6e3444b13292a5c640f8800712594165759922022d2285127e9b2594babc"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/dr.json",
+      "bytes": 120595,
+      "sha256": "5685ba2cc2d4782d3c601fe0fcdbc17d3449d8d055b43dd18dee8a48d6cf6de8"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/fit_record.json",
+      "bytes": 416,
+      "sha256": "81c991241a8d14318f9a2d2328c2eb953ffc5c0a878460a9914496535eb88aab"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/outcome_0.json",
+      "bytes": 119898,
+      "sha256": "0952b6261d8b7707e7b9828954fcec5ddf17986f8e7c7a8748ae6428df18aa6a"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/outcome_1.json",
+      "bytes": 120354,
+      "sha256": "4f7ac057072e582c2a9a2d3fd396b8b9a19e5797f592a47f1fa432deda806bf7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/parity.json",
+      "bytes": 2119,
+      "sha256": "67592db28a9ccd6f25359cf1b1037a0d2814baf52390f479f6b38d3f07d15a18"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/predictions.csv",
+      "bytes": 2066688,
+      "sha256": "9f4ea2dc67b65bf78feead5253965faed9129a983484e20c6eb1f468e0665160"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/preprocessing.json",
+      "bytes": 614,
+      "sha256": "a7c077de42e899989af1699582b182d61e7a2a2b5b115b1f9ca9e442cec3bd10"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/r.json",
+      "bytes": 120682,
+      "sha256": "c72b1d757342803504ef86e20854cf67f0d2e3838ab289e4b124e6fc92344845"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/response.json",
+      "bytes": 394,
+      "sha256": "814a70c46b3c0d3f2f81d0aefd42d1920d8657c2d09f7b3bd71e6c4e47978d92"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/s.json",
+      "bytes": 119555,
+      "sha256": "aed4df9b7453af17c63578981d2f3af2db07a2485cb312f76e0506b6adf53caa"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/x0.json",
+      "bytes": 121008,
+      "sha256": "45c891f67b065d74248f5087bff7911b5e999bd34ca2a416d96e0e6e10fd744a"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_17/x1.json",
+      "bytes": 121332,
+      "sha256": "16dad4d11b9b014cf9d6177b528d86ea97130307b44fb9e089d2ad085fb998b9"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/causal_forest.json",
+      "bytes": 8063,
+      "sha256": "fde12d5d6758c9e4f147bb7b54b237cf7b4166320b9ad6eb8002d6c8bad7a4c7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/causal_forest_state.npz",
+      "bytes": 989084,
+      "sha256": "8b7d87fbef13b9f7f8b86f56053d521bbb000c66a507ac8a1f82a655e12e2a07"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/crossfit.json",
+      "bytes": 132,
+      "sha256": "366fee174bcb2ed3d3e45128ae4642fcee4d60ae47111bfac37eefa655547aba"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/dr.json",
+      "bytes": 120547,
+      "sha256": "7876402b358354fc70516f4249a873e5fa909ff54247353dd446f102c5e6d8dd"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/fit_record.json",
+      "bytes": 416,
+      "sha256": "3e03a3d70bf82ee03a9267f6f9a888e51e22b8312e80677aa75599f2bb0bad96"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/outcome_0.json",
+      "bytes": 119898,
+      "sha256": "0952b6261d8b7707e7b9828954fcec5ddf17986f8e7c7a8748ae6428df18aa6a"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/outcome_1.json",
+      "bytes": 120354,
+      "sha256": "4f7ac057072e582c2a9a2d3fd396b8b9a19e5797f592a47f1fa432deda806bf7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/parity.json",
+      "bytes": 2120,
+      "sha256": "a21cf0e0ee14cdfeb3312eb7c0db93a89b24a75eb4add3e78cdb81031c621780"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/predictions.csv",
+      "bytes": 2066383,
+      "sha256": "2e9fc7367265d0ea0d19a1122a4f7c6a52b54f0f5a15fd6ba0dcfe0b10e51891"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/preprocessing.json",
+      "bytes": 614,
+      "sha256": "a7c077de42e899989af1699582b182d61e7a2a2b5b115b1f9ca9e442cec3bd10"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/r.json",
+      "bytes": 120832,
+      "sha256": "c4d6610de222139cecf0a187236ef44f618278ea1d2821186b0b602b842e1e38"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/response.json",
+      "bytes": 394,
+      "sha256": "814a70c46b3c0d3f2f81d0aefd42d1920d8657c2d09f7b3bd71e6c4e47978d92"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/s.json",
+      "bytes": 119555,
+      "sha256": "aed4df9b7453af17c63578981d2f3af2db07a2485cb312f76e0506b6adf53caa"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/x0.json",
+      "bytes": 120926,
+      "sha256": "5296b4581706fb397a23703e948085de0ef8bec3b578a65adafa035cfc65d9b1"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/mens_selection_43/x1.json",
+      "bytes": 121259,
+      "sha256": "44b19cfe786c0e4999b131ec5df061c39c11e6ab4ce4b734f0017759b6e80e9b"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/causal_forest.json",
+      "bytes": 8063,
+      "sha256": "e5ebc51e18997bb1a4aa05ee254c9028332ba4dd751bb7d97146b49fdd1e19e4"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/causal_forest_state.npz",
+      "bytes": 1029393,
+      "sha256": "f883bae2a3540d34c0eb6905782ef3144322e78f6b76633978073bba53bef5f2"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/crossfit.json",
+      "bytes": 132,
+      "sha256": "39e272cc800e19b900a3e65da214dd2e0ed0cb47689fbc6a54306a1bb84b2d19"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/dr.json",
+      "bytes": 120849,
+      "sha256": "24282635f67b654a26fd5c4919b0d8e46433ccc66e9a3800de24d1dc90f6c579"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/fit_record.json",
+      "bytes": 415,
+      "sha256": "a56f1503f55c5322990e179e02822ebde30fdf72549c8e39f82237aef476a914"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/outcome_0.json",
+      "bytes": 119886,
+      "sha256": "6659c43130296a48b36c71be20bee2394cf92f24bc2f1ca64bb10f6a91578bba"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/outcome_1.json",
+      "bytes": 119854,
+      "sha256": "bda3e59c3ee497e8768c4b6b82f41a373053c97db3fcf769596c8a0ce06c1ce7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/parity.json",
+      "bytes": 2133,
+      "sha256": "5ce94a4ac341e48a8b84dbb9dccc51d43de4608207d9a70126b7113c6988a064"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/predictions.csv",
+      "bytes": 2100518,
+      "sha256": "219e626459b331807332d153c9afccb0d3186579300a16b74b8e12f8d0cd7b35"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/preprocessing.json",
+      "bytes": 614,
+      "sha256": "cb571c2ca4e93af05676f474cd2f1126ed232365bd6844cd6eee2fd99a252860"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/r.json",
+      "bytes": 120801,
+      "sha256": "c14c974ffecd001f2fa877951a6ed8721cc2554c923c881e54f6e78d8d134e27"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/response.json",
+      "bytes": 398,
+      "sha256": "bce589891856cf103caf4070848b15c905399446ccc66ac5958cd9e076517070"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/s.json",
+      "bytes": 119421,
+      "sha256": "404a03bf1477680fd12608761cefeaf14f57d5b14d11403d9a9bf3f36504faed"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/x0.json",
+      "bytes": 121064,
+      "sha256": "acbad23a30f688bd0dfbafea20bbae59503822106951180a8fbce4b3ca5399de"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_17/x1.json",
+      "bytes": 120830,
+      "sha256": "9829fe13944bc0cf2f9502f784adf9868a137e153399ed3bad327fe1beacfc36"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/causal_forest.json",
+      "bytes": 8063,
+      "sha256": "fde12d5d6758c9e4f147bb7b54b237cf7b4166320b9ad6eb8002d6c8bad7a4c7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/causal_forest_state.npz",
+      "bytes": 1051093,
+      "sha256": "6b240445261132557b7937a7807de1f2c917af031603c012675e07e9ea4e4fe2"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/crossfit.json",
+      "bytes": 132,
+      "sha256": "c6f8952c41359f94fbc64deeea6a965709be36f30f0f3177dcdf73a2a4705bd6"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/dr.json",
+      "bytes": 120842,
+      "sha256": "c5c062103184190983cfbc6e3431c9db489e38a70dd975e0ff0fc1d86ad51b0a"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/fit_record.json",
+      "bytes": 416,
+      "sha256": "763dca94c3cb569c3ef87705553db5be99e6cddc02bb8f1c8bd874c16d291dc8"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/outcome_0.json",
+      "bytes": 119886,
+      "sha256": "6659c43130296a48b36c71be20bee2394cf92f24bc2f1ca64bb10f6a91578bba"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/outcome_1.json",
+      "bytes": 119854,
+      "sha256": "bda3e59c3ee497e8768c4b6b82f41a373053c97db3fcf769596c8a0ce06c1ce7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/parity.json",
+      "bytes": 2134,
+      "sha256": "9b69c59146054897aee6b1d14130b3255bed6209247152a6ec96d6cb624c2f44"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/predictions.csv",
+      "bytes": 2100331,
+      "sha256": "d7c183e6634438e0a30d768133d6e4ae7e845de73632d4d7360a03e99fde97e9"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/preprocessing.json",
+      "bytes": 614,
+      "sha256": "cb571c2ca4e93af05676f474cd2f1126ed232365bd6844cd6eee2fd99a252860"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/r.json",
+      "bytes": 120811,
+      "sha256": "01fa6de6f6787916a0885132c397e01d6461c896d4692ee2ceb020c4d754940d"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/response.json",
+      "bytes": 398,
+      "sha256": "bce589891856cf103caf4070848b15c905399446ccc66ac5958cd9e076517070"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/s.json",
+      "bytes": 119421,
+      "sha256": "404a03bf1477680fd12608761cefeaf14f57d5b14d11403d9a9bf3f36504faed"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/x0.json",
+      "bytes": 121077,
+      "sha256": "fc1a01c1fc8c5f3ac14829fd16d753ee519d5caf016bc67c41e2fe15f40e91cd"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/incidents/womens_selection_43/x1.json",
+      "bytes": 120739,
+      "sha256": "329546a13ab0ff4321f375263daa730e4ab58ad679735988fb9fd79dd6da808d"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_evaluation.csv",
+      "bytes": 2617981,
+      "sha256": "df40b087f56e0cd177730409df2987ad210f34ae9c816a6d5ac785deb865b7e7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_exact_instance.csv",
+      "bytes": 7684,
+      "sha256": "0fbffc84bb211098f390bcd57d9fb95b55f9bb9c1cb259aea36675c0c92a54e2"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/causal_forest.json",
+      "bytes": 8063,
+      "sha256": "e5ebc51e18997bb1a4aa05ee254c9028332ba4dd751bb7d97146b49fdd1e19e4"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/causal_forest_state.npz",
+      "bytes": 1166772,
+      "sha256": "3e915a06b954f53663adc4a024a6a49359e682ea5d67dc7dc360e836051ff547"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/crossfit.json",
+      "bytes": 132,
+      "sha256": "0d9ebe811f047d899db27744b910e653e67252623788067ce495be7d700febd9"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/dr.json",
+      "bytes": 120438,
+      "sha256": "53d3b27f9f5b8fcf52f51711eed8bc4cb0167b5d90b00c84ba675a64c9c7b82f"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/fit_record.json",
+      "bytes": 424,
+      "sha256": "43a1c7d5b2c1c3e5fc0750369850bb46dc4e3898efe750dbac35fe483bd763dc"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/outcome_0.json",
+      "bytes": 119688,
+      "sha256": "108484e8f36e4f0dca06849d201d0b9aa8f7629ac8e5f5609d838de7ca7d4b87"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/outcome_1.json",
+      "bytes": 120399,
+      "sha256": "ec744269240f66b33430903f163a704bf8169ca46e30a202a49c6c5b352a4e47"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/parity.json",
+      "bytes": 2085,
+      "sha256": "b88bfa509d6939d4d137f385e1f186c243c793f1faaf5d3f6607cdbe8eb9738d"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/predictions.csv",
+      "bytes": 2078512,
+      "sha256": "3919144849385f5031ba2a9b70801524176698d37b6fd649aebaadf008d2e03c"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/preprocessing.json",
+      "bytes": 613,
+      "sha256": "4ace5cbaf3ec5139b1d797ead158c249fe8e739ea99d5b2db80e896c667ffc11"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/r.json",
+      "bytes": 120679,
+      "sha256": "a8fc246dcbe0225ad9eae91fe2593eb11c6fec8b199829c62c7ff98c24a1658b"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/response.json",
+      "bytes": 394,
+      "sha256": "10611fba35c7569683783a9049e9251e7d2308e28aca3822e44a4bc68d9c2f0c"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/s.json",
+      "bytes": 119440,
+      "sha256": "c777fc5a9d83072c77fe495a4eadd4111defd00e34f3db87cd2d8325e8f1cbd0"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/x0.json",
+      "bytes": 121008,
+      "sha256": "b5cae244ea2fbdd51fd050f5d9d3798e5c5e0f85387780ffacf19693282ba9aa"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_17/x1.json",
+      "bytes": 121349,
+      "sha256": "0ebead13ecff415c1d575e8a75ab0e75a2422a9121029d78e9c9683e1e2b36ef"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/causal_forest.json",
+      "bytes": 8063,
+      "sha256": "fde12d5d6758c9e4f147bb7b54b237cf7b4166320b9ad6eb8002d6c8bad7a4c7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/causal_forest_state.npz",
+      "bytes": 1161312,
+      "sha256": "f3f2e15b77426e2abb4896ea2d5e064316222cc8a7bdfd07a8c23be46b9fbbda"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/crossfit.json",
+      "bytes": 132,
+      "sha256": "d540b79d4ae84fc338b83e9bb5bf8d6523970692685052ad8571c8235f5fb989"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/dr.json",
+      "bytes": 120515,
+      "sha256": "2293568d2e95a584246316986fc06ec2b11851666fefd219efa72aa2c542a7b5"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/fit_record.json",
+      "bytes": 423,
+      "sha256": "fc6f9d7c04eb92ee6bf89042e5f9f141b5512f286a4f501b526001f12a945d36"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/outcome_0.json",
+      "bytes": 119688,
+      "sha256": "108484e8f36e4f0dca06849d201d0b9aa8f7629ac8e5f5609d838de7ca7d4b87"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/outcome_1.json",
+      "bytes": 120399,
+      "sha256": "ec744269240f66b33430903f163a704bf8169ca46e30a202a49c6c5b352a4e47"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/parity.json",
+      "bytes": 2088,
+      "sha256": "ead1280e958460f9814d57ccf00649dd4e90705450a3cd9d4112ea8048e479fe"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/predictions.csv",
+      "bytes": 2078735,
+      "sha256": "8bda2c99c5ec88001f4b19b248728bb666c281b91bdce44eda26f7e5b8cc8aed"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/preprocessing.json",
+      "bytes": 613,
+      "sha256": "4ace5cbaf3ec5139b1d797ead158c249fe8e739ea99d5b2db80e896c667ffc11"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/r.json",
+      "bytes": 120536,
+      "sha256": "00b44b1c742237d8caeb57d92df8c9b9e6f505b9f8417a0c46a6555e9342b6c6"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/response.json",
+      "bytes": 394,
+      "sha256": "10611fba35c7569683783a9049e9251e7d2308e28aca3822e44a4bc68d9c2f0c"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/s.json",
+      "bytes": 119440,
+      "sha256": "c777fc5a9d83072c77fe495a4eadd4111defd00e34f3db87cd2d8325e8f1cbd0"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/x0.json",
+      "bytes": 121031,
+      "sha256": "aa50d6f465b13d107fbe12f3967a784d5c8b3623dc98b8ac216aab0c4194844e"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_final_43/x1.json",
+      "bytes": 121373,
+      "sha256": "812c121daad9afc5a4f8c3d367a37f56302aa679731cf85970cad7e58a733845"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/causal_forest.json",
+      "bytes": 8063,
+      "sha256": "e5ebc51e18997bb1a4aa05ee254c9028332ba4dd751bb7d97146b49fdd1e19e4"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/causal_forest_state.npz",
+      "bytes": 1011769,
+      "sha256": "d6394b1b29d0a48c47041b5a865bb18e31de96e278f1ffa053cae60f8c45f838"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/crossfit.json",
+      "bytes": 132,
+      "sha256": "ca4a6e3444b13292a5c640f8800712594165759922022d2285127e9b2594babc"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/dr.json",
+      "bytes": 120595,
+      "sha256": "5685ba2cc2d4782d3c601fe0fcdbc17d3449d8d055b43dd18dee8a48d6cf6de8"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/fit_record.json",
+      "bytes": 424,
+      "sha256": "0b705360cc24e20d387656ec366096440caac6485768ccd0ce2a3311b7d41f09"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/outcome_0.json",
+      "bytes": 119898,
+      "sha256": "0952b6261d8b7707e7b9828954fcec5ddf17986f8e7c7a8748ae6428df18aa6a"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/outcome_1.json",
+      "bytes": 120354,
+      "sha256": "4f7ac057072e582c2a9a2d3fd396b8b9a19e5797f592a47f1fa432deda806bf7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/parity.json",
+      "bytes": 2119,
+      "sha256": "67592db28a9ccd6f25359cf1b1037a0d2814baf52390f479f6b38d3f07d15a18"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/predictions.csv",
+      "bytes": 2083358,
+      "sha256": "1de9857393226898d127ce6b8b607ae713df3b81a5c1da3eeae06e29187bae7a"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/preprocessing.json",
+      "bytes": 614,
+      "sha256": "a7c077de42e899989af1699582b182d61e7a2a2b5b115b1f9ca9e442cec3bd10"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/r.json",
+      "bytes": 120682,
+      "sha256": "c72b1d757342803504ef86e20854cf67f0d2e3838ab289e4b124e6fc92344845"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/response.json",
+      "bytes": 394,
+      "sha256": "814a70c46b3c0d3f2f81d0aefd42d1920d8657c2d09f7b3bd71e6c4e47978d92"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/s.json",
+      "bytes": 119555,
+      "sha256": "aed4df9b7453af17c63578981d2f3af2db07a2485cb312f76e0506b6adf53caa"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/x0.json",
+      "bytes": 121008,
+      "sha256": "45c891f67b065d74248f5087bff7911b5e999bd34ca2a416d96e0e6e10fd744a"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_17/x1.json",
+      "bytes": 121332,
+      "sha256": "16dad4d11b9b014cf9d6177b528d86ea97130307b44fb9e089d2ad085fb998b9"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/causal_forest.json",
+      "bytes": 8063,
+      "sha256": "fde12d5d6758c9e4f147bb7b54b237cf7b4166320b9ad6eb8002d6c8bad7a4c7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/causal_forest_state.npz",
+      "bytes": 989084,
+      "sha256": "8b7d87fbef13b9f7f8b86f56053d521bbb000c66a507ac8a1f82a655e12e2a07"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/crossfit.json",
+      "bytes": 132,
+      "sha256": "366fee174bcb2ed3d3e45128ae4642fcee4d60ae47111bfac37eefa655547aba"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/dr.json",
+      "bytes": 120547,
+      "sha256": "7876402b358354fc70516f4249a873e5fa909ff54247353dd446f102c5e6d8dd"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/fit_record.json",
+      "bytes": 424,
+      "sha256": "651e68f857e7b87a1b811c756fae61800cb25f1d417c1ecbec9b425eb785105b"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/outcome_0.json",
+      "bytes": 119898,
+      "sha256": "0952b6261d8b7707e7b9828954fcec5ddf17986f8e7c7a8748ae6428df18aa6a"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/outcome_1.json",
+      "bytes": 120354,
+      "sha256": "4f7ac057072e582c2a9a2d3fd396b8b9a19e5797f592a47f1fa432deda806bf7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/parity.json",
+      "bytes": 2120,
+      "sha256": "a21cf0e0ee14cdfeb3312eb7c0db93a89b24a75eb4add3e78cdb81031c621780"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/predictions.csv",
+      "bytes": 2083053,
+      "sha256": "720cf74585e7941114021d18224cdf15088c6ad20e1c15074900eda1996ae059"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/preprocessing.json",
+      "bytes": 614,
+      "sha256": "a7c077de42e899989af1699582b182d61e7a2a2b5b115b1f9ca9e442cec3bd10"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/r.json",
+      "bytes": 120832,
+      "sha256": "c4d6610de222139cecf0a187236ef44f618278ea1d2821186b0b602b842e1e38"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/response.json",
+      "bytes": 394,
+      "sha256": "814a70c46b3c0d3f2f81d0aefd42d1920d8657c2d09f7b3bd71e6c4e47978d92"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/s.json",
+      "bytes": 119555,
+      "sha256": "aed4df9b7453af17c63578981d2f3af2db07a2485cb312f76e0506b6adf53caa"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/x0.json",
+      "bytes": 120926,
+      "sha256": "5296b4581706fb397a23703e948085de0ef8bec3b578a65adafa035cfc65d9b1"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/mens_selection_43/x1.json",
+      "bytes": 121259,
+      "sha256": "44b19cfe786c0e4999b131ec5df061c39c11e6ab4ce4b734f0017759b6e80e9b"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/partitions.csv",
+      "bytes": 4466252,
+      "sha256": "d01e88ab7d953f02db412bd68737c3f81bb55010f73133524c143e4c8a5b2f18"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_evaluation.csv",
+      "bytes": 2663648,
+      "sha256": "65aa225a2cd15c7a833220b44e703149542ee10fcaaec1b7475d0d028edb24fb"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_exact_instance.csv",
+      "bytes": 7686,
+      "sha256": "bed19e4cc9ad48f7fd7c608161ce48ea8a609c4feba7720b6410271c64ceeedf"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/causal_forest.json",
+      "bytes": 8063,
+      "sha256": "e5ebc51e18997bb1a4aa05ee254c9028332ba4dd751bb7d97146b49fdd1e19e4"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/causal_forest_state.npz",
+      "bytes": 1223383,
+      "sha256": "31e69f8681f12aa917ebe8b760c3cf57af905b08081ea5d4fa019f2f6a785047"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/crossfit.json",
+      "bytes": 132,
+      "sha256": "bda5216652d3d655776031022d8b0736164a3ed2492adcfd358fc27e343cee6a"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/dr.json",
+      "bytes": 120906,
+      "sha256": "24839743ac598c90f5f5ba7e9bb67126b8a59e81eba5a7ebaa2f8d87cd1f9333"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/fit_record.json",
+      "bytes": 423,
+      "sha256": "3991abaaec4976bb54e26c51e6f73a7cee22ee00bf3d9682d9c1043001ae6c89"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/outcome_0.json",
+      "bytes": 119683,
+      "sha256": "13bcf11e63e3324e68aa75be4b3d2cfa873b977cec07f2d7cc6c4f1cddb9a369"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/outcome_1.json",
+      "bytes": 119993,
+      "sha256": "ef6b545c14c48a65146743b62fd18e628f1ebd5a7152c7ed98227c7b073f7a9b"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/parity.json",
+      "bytes": 2103,
+      "sha256": "3365630ff68cf6cbaa42e060585a772236f2b25467f34f309a8decb4caa016bf"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/predictions.csv",
+      "bytes": 2113602,
+      "sha256": "b566c68d3ddda4087ea76085f03942ddeeb733520bdca265dc746c1692c2bb84"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/preprocessing.json",
+      "bytes": 613,
+      "sha256": "7359c97f2d5f654abf5798a55744ebbc7976fea92ecfdcfc9a1f6ad9d46da962"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/r.json",
+      "bytes": 121047,
+      "sha256": "b78cf33665553779a5a619ec11fc20e0c2dd53353ccafac817809cffd7e9bf5e"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/response.json",
+      "bytes": 396,
+      "sha256": "1c372a434cbb62ff151cb58481d0fe9aeb347a81e18d15f7f64076d7ec731ad8"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/s.json",
+      "bytes": 119350,
+      "sha256": "90c23512552eb8720f2f0fd2d9045e5b7eb0b32e92e568cc1cacb3384e351962"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/x0.json",
+      "bytes": 121074,
+      "sha256": "17e9d5bc4adce6cd012a152bfeae8e8d8dbceaba68cf7b0d0264062c3c4ec182"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_17/x1.json",
+      "bytes": 120840,
+      "sha256": "b6acc95caaef3089d4cdd9d6c67e31419e7602028be917aeaa784aa00ad237e5"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/causal_forest.json",
+      "bytes": 8063,
+      "sha256": "fde12d5d6758c9e4f147bb7b54b237cf7b4166320b9ad6eb8002d6c8bad7a4c7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/causal_forest_state.npz",
+      "bytes": 1231231,
+      "sha256": "609973ff45b8025210890574029c1c16dae3715a5a735e1aab72570282d9f9dc"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/crossfit.json",
+      "bytes": 132,
+      "sha256": "7302a7ae0fa070caef3dd3ddf8d7b887fd31692ad75f4a8b9451acdba2b07ef6"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/dr.json",
+      "bytes": 120961,
+      "sha256": "eb4d0efbc3efd7f0c91b814619466c8ac5d2cba0b9800ca9a6763d29dd64e97f"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/fit_record.json",
+      "bytes": 424,
+      "sha256": "e0eb3f39ac93489505e4360b1d84a99435a2a61c5d09397fa0abefacbf189ff9"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/outcome_0.json",
+      "bytes": 119683,
+      "sha256": "13bcf11e63e3324e68aa75be4b3d2cfa873b977cec07f2d7cc6c4f1cddb9a369"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/outcome_1.json",
+      "bytes": 119993,
+      "sha256": "ef6b545c14c48a65146743b62fd18e628f1ebd5a7152c7ed98227c7b073f7a9b"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/parity.json",
+      "bytes": 2102,
+      "sha256": "9438b5d1aa62a05e6d35d4a3c711bcab3b7295525a732eb531ba0b25a573173c"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/predictions.csv",
+      "bytes": 2113360,
+      "sha256": "c66f78075c8cfed4233e0bb404d1333ac6880e3b0fd928eadfc74901eeef682e"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/preprocessing.json",
+      "bytes": 613,
+      "sha256": "7359c97f2d5f654abf5798a55744ebbc7976fea92ecfdcfc9a1f6ad9d46da962"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/r.json",
+      "bytes": 121032,
+      "sha256": "00fd2ee23f8caf23895761a06b1c2050a2c02127f7c599f63cad9e1d24d48267"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/response.json",
+      "bytes": 396,
+      "sha256": "1c372a434cbb62ff151cb58481d0fe9aeb347a81e18d15f7f64076d7ec731ad8"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/s.json",
+      "bytes": 119350,
+      "sha256": "90c23512552eb8720f2f0fd2d9045e5b7eb0b32e92e568cc1cacb3384e351962"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/x0.json",
+      "bytes": 120848,
+      "sha256": "ba846c731e4e0b93b928e28f0363a521d7cd394b7f5b3ed3e926cacdd02c78b5"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_final_43/x1.json",
+      "bytes": 120828,
+      "sha256": "892dd0dbb4c447e6a09442507f06ac5ee68ba178a10db9aa9f6aec5caed15625"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/causal_forest.json",
+      "bytes": 8063,
+      "sha256": "e5ebc51e18997bb1a4aa05ee254c9028332ba4dd751bb7d97146b49fdd1e19e4"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/causal_forest_state.npz",
+      "bytes": 1029393,
+      "sha256": "f883bae2a3540d34c0eb6905782ef3144322e78f6b76633978073bba53bef5f2"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/crossfit.json",
+      "bytes": 132,
+      "sha256": "39e272cc800e19b900a3e65da214dd2e0ed0cb47689fbc6a54306a1bb84b2d19"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/dr.json",
+      "bytes": 120849,
+      "sha256": "24282635f67b654a26fd5c4919b0d8e46433ccc66e9a3800de24d1dc90f6c579"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/fit_record.json",
+      "bytes": 424,
+      "sha256": "c3b06f5bd0e7bfed462cbc208f9b660a0a38386d286267a5ca8650a5c2d56804"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/outcome_0.json",
+      "bytes": 119886,
+      "sha256": "6659c43130296a48b36c71be20bee2394cf92f24bc2f1ca64bb10f6a91578bba"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/outcome_1.json",
+      "bytes": 119854,
+      "sha256": "bda3e59c3ee497e8768c4b6b82f41a373053c97db3fcf769596c8a0ce06c1ce7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/parity.json",
+      "bytes": 2133,
+      "sha256": "5ce94a4ac341e48a8b84dbb9dccc51d43de4608207d9a70126b7113c6988a064"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/predictions.csv",
+      "bytes": 2117260,
+      "sha256": "a77104926f9905d39e9483b7c6ec374f33b00cd5c6b02adaa531528370b8d247"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/preprocessing.json",
+      "bytes": 614,
+      "sha256": "cb571c2ca4e93af05676f474cd2f1126ed232365bd6844cd6eee2fd99a252860"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/r.json",
+      "bytes": 120801,
+      "sha256": "c14c974ffecd001f2fa877951a6ed8721cc2554c923c881e54f6e78d8d134e27"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/response.json",
+      "bytes": 398,
+      "sha256": "bce589891856cf103caf4070848b15c905399446ccc66ac5958cd9e076517070"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/s.json",
+      "bytes": 119421,
+      "sha256": "404a03bf1477680fd12608761cefeaf14f57d5b14d11403d9a9bf3f36504faed"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/x0.json",
+      "bytes": 121064,
+      "sha256": "acbad23a30f688bd0dfbafea20bbae59503822106951180a8fbce4b3ca5399de"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_17/x1.json",
+      "bytes": 120830,
+      "sha256": "9829fe13944bc0cf2f9502f784adf9868a137e153399ed3bad327fe1beacfc36"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/causal_forest.json",
+      "bytes": 8063,
+      "sha256": "fde12d5d6758c9e4f147bb7b54b237cf7b4166320b9ad6eb8002d6c8bad7a4c7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/causal_forest_state.npz",
+      "bytes": 1051093,
+      "sha256": "6b240445261132557b7937a7807de1f2c917af031603c012675e07e9ea4e4fe2"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/crossfit.json",
+      "bytes": 132,
+      "sha256": "c6f8952c41359f94fbc64deeea6a965709be36f30f0f3177dcdf73a2a4705bd6"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/dr.json",
+      "bytes": 120842,
+      "sha256": "c5c062103184190983cfbc6e3431c9db489e38a70dd975e0ff0fc1d86ad51b0a"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/fit_record.json",
+      "bytes": 424,
+      "sha256": "591046e854994622a9f67b9b4474b16615c3a64694085c92032e24bf202f8705"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/outcome_0.json",
+      "bytes": 119886,
+      "sha256": "6659c43130296a48b36c71be20bee2394cf92f24bc2f1ca64bb10f6a91578bba"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/outcome_1.json",
+      "bytes": 119854,
+      "sha256": "bda3e59c3ee497e8768c4b6b82f41a373053c97db3fcf769596c8a0ce06c1ce7"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/parity.json",
+      "bytes": 2134,
+      "sha256": "9b69c59146054897aee6b1d14130b3255bed6209247152a6ec96d6cb624c2f44"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/predictions.csv",
+      "bytes": 2117073,
+      "sha256": "0cb6fb64fa44db46cea6665afbaa03aa6a1f7948a360c5734b103ee9ae6c801b"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/preprocessing.json",
+      "bytes": 614,
+      "sha256": "cb571c2ca4e93af05676f474cd2f1126ed232365bd6844cd6eee2fd99a252860"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/r.json",
+      "bytes": 120811,
+      "sha256": "01fa6de6f6787916a0885132c397e01d6461c896d4692ee2ceb020c4d754940d"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/response.json",
+      "bytes": 398,
+      "sha256": "bce589891856cf103caf4070848b15c905399446ccc66ac5958cd9e076517070"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/s.json",
+      "bytes": 119421,
+      "sha256": "404a03bf1477680fd12608761cefeaf14f57d5b14d11403d9a9bf3f36504faed"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/x0.json",
+      "bytes": 121077,
+      "sha256": "fc1a01c1fc8c5f3ac14829fd16d753ee519d5caf016bc67c41e2fe15f40e91cd"
+    },
+    {
+      "path": "runs/v3/hillstrom_private/womens_selection_43/x1.json",
+      "bytes": 120739,
+      "sha256": "329546a13ab0ff4321f375263daa730e4ab58ad679735988fb9fd79dd6da808d"
+    }
+  ]
+}

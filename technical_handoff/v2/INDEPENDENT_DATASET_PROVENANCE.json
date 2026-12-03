@@ -1,0 +1,57 @@
+[
+  {
+    "dataset": "bank",
+    "url": "https://archive.ics.uci.edu/static/public/222/bank+marketing.zip",
+    "archive_sha256": "e0bf5f5de5b846e2f18e9d90606637267d46dfa260e0f17bb12e605db5efbeb4",
+    "license": "CC BY 4.0 as declared by UCI dataset page",
+    "license_source": "https://archive.ics.uci.edu/dataset/222/bank+marketing",
+    "citation": "Moro, Rita and Cortez (2014), DOI 10.24432/C5K306",
+    "outcome": "term deposit subscription",
+    "purpose": "separate cross-dataset benchmark, not direct external validation",
+    "files": [
+      {
+        "file": "bank-full.csv",
+        "bytes": 4610348,
+        "sha256": "d1513ec63b385506f7cfce9f2c5caa9fe99e7ba4e8c3fa264b3aaf0f849ed32d"
+      },
+      {
+        "file": "bank-names.txt",
+        "bytes": 3864,
+        "sha256": "3899a77082573ed676a7dfce3765a5307915c7f11b1fe2f6f55fd3c5467c12f7"
+      }
+    ]
+  },
+  {
+    "dataset": "coil",
+    "url": "https://archive.ics.uci.edu/static/public/125/insurance+company+benchmark+coil+2000.zip",
+    "archive_sha256": "f5b5b1be439e0d8a058628d5a06e2851300dfa5be5fae968403907fb2e770720",
+    "license": "CONFLICT: current UCI CC BY 4.0 declaration; original enclosed TicDataDescr restricts noncommercial research/education and prohibits commercial demonstrations",
+    "license_source": "https://archive.ics.uci.edu/dataset/125/insurance+company+benchmark+coil+2000",
+    "citation": "van der Putten (2000), DOI 10.24432/C5630S",
+    "outcome": "existing caravan insurance ownership",
+    "purpose": "separate cross-dataset benchmark, not direct external validation",
+    "files": [
+      {
+        "file": "ticdatadescr.txt",
+        "bytes": 7288,
+        "sha256": "7fb25c52556a1708b7860651fd775fdb5de3ad21aaa12cd211bb957e69cdffce"
+      },
+      {
+        "file": "ticdata2000.txt",
+        "bytes": 1011973,
+        "sha256": "5d5bdca1be0b9a6c012b93a8c8104761201bd70f7e08764fa67f2cfb26243723"
+      },
+      {
+        "file": "ticeval2000.txt",
+        "bytes": 687304,
+        "sha256": "fddb767ff809088e8046a4136abde77807de08e1e33871d013f72d7185431ed0"
+      },
+      {
+        "file": "tictgts2000.txt",
+        "bytes": 12000,
+        "sha256": "0d15ce4120d397c0315d6c00ba29c5e59463afd9fff720d175a376a363ecb9cd"
+      }
+    ],
+    "license_handling": "Use only for this noncommercial research benchmark; do not distribute acquired raw files or display COIL customer profiles in the application; redistribution/commercial rights unresolved"
+  }
+]

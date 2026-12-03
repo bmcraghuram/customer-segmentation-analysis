@@ -1,0 +1,9 @@
+selected_model,comparator,k,metric,paired_difference,lower,upper,draws,scope
+svd24,popularity,10,recall,0.03656349009309761,0.032813593494253654,0.04048521194166652,1000,descriptive paired customer bootstrap; future-empty customers included
+svd24,popularity,10,ndcg,0.11203234262622697,0.10460421838417638,0.12013738359105208,1000,descriptive paired customer bootstrap; future-empty customers included
+svd24,item_cosine,10,recall,0.017763403040295497,0.01476771459461596,0.020426599432062847,1000,descriptive paired customer bootstrap; future-empty customers included
+svd24,item_cosine,10,ndcg,0.057052713812776504,0.0516167927312657,0.06264213480987595,1000,descriptive paired customer bootstrap; future-empty customers included
+svd24,popularity,20,recall,0.05718588845695093,0.05210613712495521,0.062226058132644216,1000,descriptive paired customer bootstrap; future-empty customers included
+svd24,popularity,20,ndcg,0.10203923664014589,0.09617146211549396,0.10904803065619942,1000,descriptive paired customer bootstrap; future-empty customers included
+svd24,item_cosine,20,recall,0.020404415782420374,0.01719567158642501,0.023561187007859065,1000,descriptive paired customer bootstrap; future-empty customers included
+svd24,item_cosine,20,ndcg,0.04394039504203831,0.03975064844185885,0.048122629541992576,1000,descriptive paired customer bootstrap; future-empty customers included

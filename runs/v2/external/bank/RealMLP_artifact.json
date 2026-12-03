@@ -1,0 +1,6 @@
+{
+  "directory": "external/bank/models/RealMLP",
+  "system_sha256": "0de0c352bc8c51c2e3cdf67414cc03a1bd3eef6e1add7f169983821c6a1352be",
+  "format": "realmlp_graph",
+  "max_abs_reconstruction_error": 1.1920928955078125e-07
+}

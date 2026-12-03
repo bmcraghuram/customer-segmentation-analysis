@@ -1,0 +1,6 @@
+{
+  "directory": "external/bank/models/FTTransformer",
+  "system_sha256": "0bdb52ac34de9546634d57322a10cad0690742cf7297c86cda5a4e9b5123a9c0",
+  "format": "torch",
+  "max_abs_reconstruction_error": 0.0
+}

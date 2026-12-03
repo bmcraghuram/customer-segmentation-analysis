@@ -1,0 +1,337 @@
+{
+  "schema": 1,
+  "implementation": "pytabkit 1.8.0 numerical RealMLP",
+  "weights": "weights.safetensors",
+  "weights_sha256": "e03ebf0a074978f8d772d80b5e18467674fdc6221bad5145b28ff0af84f25249",
+  "graph": {
+    "op": "SequentialLayer",
+    "attrs": {},
+    "params": {},
+    "children": [
+      {
+        "op": "ConcatParallelLayer",
+        "attrs": {},
+        "params": {},
+        "children": [
+          {
+            "op": "SequentialLayer",
+            "attrs": {},
+            "params": {},
+            "children": [
+              {
+                "op": "FilterTensorsLayer",
+                "attrs": {
+                  "include_keys": [
+                    "x_cont"
+                  ],
+                  "exclude_keys": null
+                },
+                "params": {},
+                "children": []
+              },
+              {
+                "op": "SequentialLayer",
+                "attrs": {},
+                "params": {},
+                "children": [
+                  {
+                    "op": "RenameTensorLayer",
+                    "attrs": {
+                      "old_name": "x_one_hot",
+                      "new_name": "x_cont"
+                    },
+                    "params": {},
+                    "children": []
+                  },
+                  {
+                    "op": "BiasLayer",
+                    "attrs": {
+                      "factor": 1.0
+                    },
+                    "params": {
+                      "bias": "tfms.0.layers.0.tfms.1.tfms.1.bias"
+                    },
+                    "children": []
+                  },
+                  {
+                    "op": "ScaleLayer",
+                    "attrs": {},
+                    "params": {
+                      "scale": "tfms.0.layers.0.tfms.1.tfms.2.scale"
+                    },
+                    "children": []
+                  },
+                  {
+                    "op": "FunctionLayer",
+                    "attrs": {
+                      "function": "smooth_clip_func",
+                      "function_kwargs": {
+                        "max_abs_value": 3.0
+                      }
+                    },
+                    "params": {},
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "op": "PLREmbeddingsLayerCosBias",
+                "attrs": {
+                  "plr_act_name": "linear",
+                  "plr_use_densenet": true
+                },
+                "params": {
+                  "weight_1": "tfms.0.layers.0.tfms.2.weight_1",
+                  "weight_2": "tfms.0.layers.0.tfms.2.weight_2",
+                  "bias_1": "tfms.0.layers.0.tfms.2.bias_1",
+                  "bias_2": "tfms.0.layers.0.tfms.2.bias_2"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "op": "SequentialLayer",
+            "attrs": {},
+            "params": {},
+            "children": [
+              {
+                "op": "FilterTensorsLayer",
+                "attrs": {
+                  "include_keys": null,
+                  "exclude_keys": [
+                    "x_cont"
+                  ]
+                },
+                "params": {},
+                "children": []
+              },
+              {
+                "op": "SequentialLayer",
+                "attrs": {},
+                "params": {},
+                "children": [
+                  {
+                    "op": "RenameTensorLayer",
+                    "attrs": {
+                      "old_name": "x_one_hot",
+                      "new_name": "x_cont"
+                    },
+                    "params": {},
+                    "children": []
+                  },
+                  {
+                    "op": "FunctionLayer",
+                    "attrs": {
+                      "function": "smooth_clip_func",
+                      "function_kwargs": {
+                        "max_abs_value": 3.0
+                      }
+                    },
+                    "params": {},
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "SequentialLayer",
+        "attrs": {},
+        "params": {},
+        "children": [
+          {
+            "op": "ToSoftLabelLayer",
+            "attrs": {},
+            "params": {},
+            "children": []
+          },
+          {
+            "op": "LabelSmoothingLayer",
+            "attrs": {},
+            "params": {
+              "ls_dist": "tfms.1.tfms.1.ls_dist"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "op": "SequentialLayer",
+        "attrs": {},
+        "params": {},
+        "children": [
+          {
+            "op": "SequentialLayer",
+            "attrs": {},
+            "params": {},
+            "children": [
+              {
+                "op": "ScaleLayer",
+                "attrs": {},
+                "params": {
+                  "scale": "tfms.2.tfms.0.tfms.0.scale"
+                },
+                "children": []
+              },
+              {
+                "op": "WeightLayer",
+                "attrs": {
+                  "factor": 0.09128709291752768
+                },
+                "params": {
+                  "weight": "tfms.2.tfms.0.tfms.1.weight"
+                },
+                "children": []
+              },
+              {
+                "op": "BiasLayer",
+                "attrs": {
+                  "factor": 1.0
+                },
+                "params": {
+                  "bias": "tfms.2.tfms.0.tfms.2.bias"
+                },
+                "children": []
+              },
+              {
+                "op": "ParametricActivationLayer",
+                "attrs": {
+                  "function": "selu",
+                  "function_kwargs": {}
+                },
+                "params": {
+                  "weight": "tfms.2.tfms.0.tfms.3.weight"
+                },
+                "children": []
+              },
+              {
+                "op": "DropoutLayer",
+                "attrs": {},
+                "params": {},
+                "children": []
+              }
+            ]
+          },
+          {
+            "op": "SequentialLayer",
+            "attrs": {},
+            "params": {},
+            "children": [
+              {
+                "op": "WeightLayer",
+                "attrs": {
+                  "factor": 0.0625
+                },
+                "params": {
+                  "weight": "tfms.2.tfms.1.tfms.0.weight"
+                },
+                "children": []
+              },
+              {
+                "op": "BiasLayer",
+                "attrs": {
+                  "factor": 1.0
+                },
+                "params": {
+                  "bias": "tfms.2.tfms.1.tfms.1.bias"
+                },
+                "children": []
+              },
+              {
+                "op": "ParametricActivationLayer",
+                "attrs": {
+                  "function": "selu",
+                  "function_kwargs": {}
+                },
+                "params": {
+                  "weight": "tfms.2.tfms.1.tfms.2.weight"
+                },
+                "children": []
+              },
+              {
+                "op": "DropoutLayer",
+                "attrs": {},
+                "params": {},
+                "children": []
+              }
+            ]
+          },
+          {
+            "op": "SequentialLayer",
+            "attrs": {},
+            "params": {},
+            "children": [
+              {
+                "op": "WeightLayer",
+                "attrs": {
+                  "factor": 0.0625
+                },
+                "params": {
+                  "weight": "tfms.2.tfms.2.tfms.0.weight"
+                },
+                "children": []
+              },
+              {
+                "op": "BiasLayer",
+                "attrs": {
+                  "factor": 1.0
+                },
+                "params": {
+                  "bias": "tfms.2.tfms.2.tfms.1.bias"
+                },
+                "children": []
+              },
+              {
+                "op": "ParametricActivationLayer",
+                "attrs": {
+                  "function": "selu",
+                  "function_kwargs": {}
+                },
+                "params": {
+                  "weight": "tfms.2.tfms.2.tfms.2.weight"
+                },
+                "children": []
+              },
+              {
+                "op": "DropoutLayer",
+                "attrs": {},
+                "params": {},
+                "children": []
+              }
+            ]
+          },
+          {
+            "op": "SequentialLayer",
+            "attrs": {},
+            "params": {},
+            "children": [
+              {
+                "op": "WeightLayer",
+                "attrs": {
+                  "factor": 0.0625
+                },
+                "params": {
+                  "weight": "tfms.2.tfms.3.tfms.0.weight"
+                },
+                "children": []
+              },
+              {
+                "op": "BiasLayer",
+                "attrs": {
+                  "factor": 1.0
+                },
+                "params": {
+                  "bias": "tfms.2.tfms.3.tfms.1.bias"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

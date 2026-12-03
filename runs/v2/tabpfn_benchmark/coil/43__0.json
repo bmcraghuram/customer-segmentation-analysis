@@ -1,0 +1,7 @@
+{
+  "status": "blocked",
+  "dataset": "coil",
+  "seed": 43,
+  "fold": 0,
+  "blocker": "Predeclared 180-second CPU fit/inference budget exceeded"
+}

@@ -1,0 +1,6 @@
+{
+  "directory": "external/coil/models/TabM",
+  "system_sha256": "bd380c83600815359b01cc73872c53c32935149806e4cb0a0b11eb7bcc956543",
+  "format": "torch",
+  "max_abs_reconstruction_error": 0.0
+}

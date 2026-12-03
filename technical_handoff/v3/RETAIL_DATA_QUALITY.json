@@ -1,0 +1,18 @@
+{
+  "raw_lines": 1067371,
+  "sheets": {
+    "Year 2009-2010": 525461,
+    "Year 2010-2011": 541910
+  },
+  "exact_duplicate_lines_removed": 34335,
+  "missing_customer_lines_after_dedup": 235151,
+  "eligible_positive_product_lines": 776840,
+  "excluded_other_lines": 256196,
+  "first_timestamp": "2009-12-01 07:45:00",
+  "last_timestamp": "2011-12-09 12:50:00",
+  "parquet_sha256": "d5a769098c02b28b7c15226d15d55e05b6a903080ae165b3518fef2a7bbb0eef",
+  "currency": "GBP; positive product gross sales only; refunds/cancellations excluded",
+  "identity": "opaque source customer ID; real identity unknown",
+  "channel": "not present; not engineered",
+  "duplicate_limitation": "Identical repeated legitimate lines may also be removed"
+}

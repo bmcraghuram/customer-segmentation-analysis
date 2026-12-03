@@ -1,0 +1,9 @@
+comparison,scope,ap_delta,brier_delta
+rfm_logistic vs logistic,fixed holdout exploratory,-0.0059632517956748066,0.0006462526520485956
+mixed_logistic vs logistic,fixed holdout exploratory,0.037503775835084185,-0.004195112708997292
+hybrid_hard vs logistic,fixed holdout exploratory,0.002239054663923268,-9.290818512636134e-05
+hybrid_soft vs logistic,fixed holdout exploratory,-0.00016990860791599172,0.00019354866356231792
+hybrid_embedding vs logistic,fixed holdout exploratory,0.004581437713375491,-0.0005944895682541695
+ResidualMLP_weighted vs logistic,fixed holdout exploratory,0.021691346883629725,0.048113151473667834
+ResidualMLP_focal vs logistic,fixed holdout exploratory,0.037786031282683596,0.005730145433325964
+ResidualMLP_balanced_sampling vs logistic,fixed holdout exploratory,-0.0022606189090051965,0.04442830031481608
