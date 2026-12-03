@@ -19,3 +19,8 @@ runs/**/*.duckdb*
 runs/v2/data/
 runs/v2/tabpfn_cache/
 runs/v2/tabpfn_benchmark/**/*.lock
+.phase3_deps/
+.v3env/
+runs/v3/data/
+runs/v3/runtime/
+runs/v3/hillstrom_private/
