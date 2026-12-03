@@ -1,7 +1,8 @@
 from pathlib import Path
+import os
 from pydantic import BaseModel, Field
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(os.environ.get("CUSTOMERIQ_ROOT",Path(__file__).resolve().parent.parent)).resolve()
 
 class Settings(BaseModel):
     seed: int = 20261203

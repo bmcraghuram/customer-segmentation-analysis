@@ -57,8 +57,10 @@ def develop():
                     result.update(status="passed",metrics=metrics(dev.Response.iloc[va],p),warnings=list(dict.fromkeys(str(w.message) for w in caught)))
                     result["model_parameters"]=system.model.get_params() if hasattr(system.model,"get_params") and name!="TabNet" else {"architecture":name}
                     # Some third-party params contain callables: stringify configuration only.
-                    result["model_parameters"]={k:v if isinstance(v,(str,int,float,bool,type(None))) else str(v) for k,v in result["model_parameters"].items()}
-                    if hasattr(system.model,"history"):result["convergence_history"]=system.model.history
+                    result["model_parameters"]={k:v if isinstance(v,(str,int,float,bool,type(None))) and not (isinstance(v,float) and not np.isfinite(v)) else str(v) for k,v in result["model_parameters"].items()}
+                    if hasattr(system.model,"history"):
+                        history=system.model.history
+                        result["convergence_history"]=history.history if hasattr(history,"history") else history
                     if hasattr(system.model,"n_iter_"):result["iterations"]=np.asarray(system.model.n_iter_).tolist()
                     csv(RUN/"development"/(tag+".csv"),{"row_key":dev.row_key.iloc[va].to_numpy(),"group_key":dev.group_key.iloc[va].to_numpy(),"y":dev.Response.iloc[va].to_numpy(),"p":p})
                 except Exception as exc:
