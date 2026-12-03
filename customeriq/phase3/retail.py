@@ -130,6 +130,7 @@ def fit_models(train,evaluation,tag):
     return predictions,pd.DataFrame(results)
 
 def develop():
+    if (OUT/'retail_final_predictions.csv').exists():raise RuntimeError('V3 selection is frozen after final evaluation; use a new research version')
     preserve();train=pd.concat([read_snapshot(d) for d in TRAIN],ignore_index=True);val=read_snapshot(VALID)
     fit_models(train[train.cutoff<TRAIN[-1]],read_snapshot(TRAIN[-1]),'rolling_2011-03-01')
     predictions,metrics=fit_models(train,val,'selection');winners={}
@@ -140,6 +141,7 @@ def develop():
     csv(DOC/'RETAIL_SELECTION_RESULTS.csv',metrics)
 
 def evaluate():
+    if (OUT/'retail_final_predictions.csv').exists():raise RuntimeError('V3 final retail results already exist; use a new research version')
     preserve();freeze=read(OUT/'retail_selection_freeze.json');frame=retail();train=pd.concat([read_snapshot(d) for d in TRAIN+[VALID]],ignore_index=True);test=attach_labels(frame,read_snapshot(FINAL))
     predictions,metrics=fit_models(train,test,'final');csv(DOC/'CUSTOMER_VALUE_RESULTS.csv',metrics[metrics.endpoint.isin(['spend','count'])]);csv(DOC/'RETENTION_SURVIVAL_RESULTS.csv',metrics[~metrics.endpoint.isin(['spend','count'])])
     csv(OUT/'retail_final_predictions.csv',predictions);chosen=freeze['winners']['spend'];primary=paired_mae(test.future_spend,predictions.spend__historical,predictions['spend__'+chosen],test.customer);primary.update(selected_model=chosen,relative_mae_reduction=primary['difference_mae_improvement']/np.abs(test.future_spend-predictions.spend__historical).mean(),meaningful_reduction=.05);dump(DOC/'VALUE_PRIMARY_HYPOTHESIS.json',primary)

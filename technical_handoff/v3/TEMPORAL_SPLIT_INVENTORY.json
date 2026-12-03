@@ -1,0 +1,50 @@
+[
+  {
+    "cutoff": "2010-09-01",
+    "role": "train",
+    "observation_days": 180,
+    "prediction_days": 90,
+    "n": 2823,
+    "feature_fingerprint": "2fa0d07e41cabce0ca5b3643fb5ba51a41952bb752d4845dbf9b236b7b6515c8"
+  },
+  {
+    "cutoff": "2010-12-01",
+    "role": "train",
+    "observation_days": 180,
+    "prediction_days": 90,
+    "n": 3466,
+    "feature_fingerprint": "28f9834b8f074e040665e8c5318c496376f249cf53e80ba2d5c600f9ce9a4299"
+  },
+  {
+    "cutoff": "2011-03-01",
+    "role": "train",
+    "observation_days": 180,
+    "prediction_days": 90,
+    "n": 3338,
+    "feature_fingerprint": "d4e9dbd7586a303922a00407127f3a8d46b1f66cbe1c2e666a32f3e901c0648e"
+  },
+  {
+    "cutoff": "2011-06-01",
+    "role": "selection",
+    "observation_days": 180,
+    "prediction_days": 90,
+    "n": 2658,
+    "feature_fingerprint": "3b4e1ee5ad41da4a46895d53f0aa05736377b73f8079655872feb65f75323354"
+  },
+  {
+    "cutoff": "2011-09-01",
+    "role": "final",
+    "observation_days": 180,
+    "prediction_days": 90,
+    "n": 2768,
+    "feature_fingerprint": "32ec3cbddac3a16cea6ae7fe34f0cfce10744c5d3e9a5db8ba57e7105b03a995"
+  },
+  {
+    "cutoff": "2011-11-01",
+    "role": "partial_censoring",
+    "observation_days": 180,
+    "prediction_days": 90,
+    "n": 3188,
+    "feature_fingerprint": "a140f6718cfac900391e743174eec82986c84d562f4519e4f73ac1e52729f120"
+  }
+]

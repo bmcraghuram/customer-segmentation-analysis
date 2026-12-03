@@ -2,6 +2,8 @@
 .deps
 .neural_deps
 .cleanenv
+.phase3_deps
+.v3env
 .venv
 .browser
 __pycache__
@@ -9,3 +11,9 @@ dist
 build
 *.egg-info
 runs/*.log
+runs/v2/data
+runs/v3/data
+runs/v3/hillstrom_private
+runs/v3/runtime
+**/tabpfn_cache
+**/__pycache__

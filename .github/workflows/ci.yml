@@ -14,7 +14,7 @@ jobs:
           python-version: '3.14'
           cache: pip
       - run: python -m pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
-      - run: python -m pip install -r requirements-cpu.lock
+      - run: python -m pip install -r requirements-phase3.lock
       - run: python -m pip install . --no-deps
       - run: python -m pytest -q
       - run: python -m build
@@ -24,6 +24,6 @@ jobs:
         with:
           name: verification
           path: |
-            technical_handoff/v2/APPLICATION_TEST_RESULTS.json
-            technical_handoff/v2/FINAL_VALIDATION_REPORT.md
-            technical_handoff/v2/V1_PRESERVATION.json
+            technical_handoff/v3/APPLICATION_TEST_RESULTS.json
+            technical_handoff/v3/FINAL_VALIDATION_REPORT.md
+            technical_handoff/v3/PRIOR_EVIDENCE_PRESERVATION.json

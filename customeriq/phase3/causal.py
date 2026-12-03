@@ -80,6 +80,7 @@ def pair(frame,arm):
     f=frame[frame.segment.isin([arm,'No E-Mail'])].copy();f['t']=(f.segment==arm).astype(int);return f.reset_index(drop=True)
 
 def develop():
+    if (DOC/'CAUSAL_UPLIFT_RESULTS.csv').exists():raise RuntimeError('V3 selection is frozen after final evaluation; use a new research version')
     preserve();frame,features=hillstrom();audit=[];selections={};inventory=[]
     for arm in ['Mens E-Mail','Womens E-Mail']:
         f=pair(frame,arm);train=f[f.partition=='train'];validation=f[f.partition=='selection'];tag=arm.split()[0].lower();predictions=[]
@@ -105,6 +106,7 @@ def develop():
     dump(OUT/'causal_selection_freeze.json',{'protocol_sha256':sha(DOC/'RESEARCH_PROTOCOL.md'),'arms':selections,'holdout_opened':False});dump(DOC/'RANDOMIZATION_AND_POWER_AUDIT.json',audit);dump(OUT/'causal_development_inventory.json',inventory)
 
 def evaluate():
+    if (DOC/'CAUSAL_UPLIFT_RESULTS.csv').exists():raise RuntimeError('V3 final causal results already exist; use a new research version')
     preserve();frozen=read(OUT/'causal_selection_freeze.json');frame,features=hillstrom();allresults=[];curves=[];primary=None;scenario=[];records=[]
     for arm in ['Mens E-Mail','Womens E-Mail']:
         tag=arm.split()[0].lower();f=pair(frame,arm);dev=f[f.partition!='final'];test=f[f.partition=='final'];preds=[fit(dev,test,features,seed,f'{tag}_final_{seed}') for seed in [17,43]]

@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "fresh_environment_created": false,
+  "isolated_installed_wheel": true,
+  "wheel_sha256": "696549695583587df958895283a264ab08a9004d3f23cf3298f40ab7367c363c",
+  "checks": [
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "torch==2.15.0",
+        "--index-url",
+        "https://download.pytorch.org/whl/cpu"
+      ],
+      "exitcode": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "-r",
+        "C:\\Users\\RR\\customer-segmentation-analysis\\requirements-phase3.lock"
+      ],
+      "exitcode": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "--no-deps",
+        "--force-reinstall",
+        "C:\\Users\\RR\\customer-segmentation-analysis\\dist\\customeriq-0.3.0-py3-none-any.whl"
+      ],
+      "exitcode": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exitcode": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Scripts\\python.exe",
+        "-I",
+        "-c",
+        "import customeriq; assert '.v3env' in customeriq.__file__; assert customeriq.__version__=='0.3.0'; print('V3 isolated wheel verified')"
+      ],
+      "exitcode": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Scripts\\python.exe",
+        "-I",
+        "-m",
+        "pytest",
+        "C:\\Users\\RR\\customer-segmentation-analysis\\tests",
+        "-q",
+        "--junitxml=C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\clean_pytest.xml"
+      ],
+      "exitcode": 0
+    }
+  ]
+}

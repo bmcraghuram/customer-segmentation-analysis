@@ -1,0 +1,11 @@
+{
+  "parameters": {
+    "r": 1.1995453580543864,
+    "alpha": 89.84052636582791,
+    "a": 3.776445977310097e-22,
+    "b": 1.4661812038075608e-11
+  },
+  "nonfinite_predictions": 48,
+  "n": 2658,
+  "reason": "Official fixed-penalty BG/NBD boundary fit produces nonfinite predictions; excluded from complete-cohort numerical comparison, no hyperparameter rescue"
+}

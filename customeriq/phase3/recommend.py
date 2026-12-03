@@ -43,6 +43,8 @@ if __name__=='__main__':
     preserve()
     with threadpool_limits(2):
         if sys.argv[-1]=='develop':
+            if (OUT/'recommend_final_customer_metrics.csv').exists():raise RuntimeError('V3 recommendation selection is frozen; use a new research version')
             metrics=run(VALID,'selection');best=metrics[metrics.k==20].sort_values(['ndcg','model'],ascending=[False,True]).iloc[0].model;dump(OUT/'recommendation_selection_freeze.json',{'winner':best,'selection_metric':'NDCG@20','selection_cutoff':VALID,'final_cutoff':FINAL,'protocol_sha256':sha(DOC/'RESEARCH_PROTOCOL.md'),'holdout_opened':False})
         else:
+            if (OUT/'recommend_final_customer_metrics.csv').exists():raise RuntimeError('V3 final recommendation results already exist; use a new research version')
             read(OUT/'recommendation_selection_freeze.json');run(FINAL,'final')

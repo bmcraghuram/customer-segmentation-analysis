@@ -1,2 +1,2 @@
-"""CustomerIQ: retrospective customer intelligence, without causal claims."""
-__version__ = "0.2.0"
+"""CustomerIQ: separate retrospective, temporal and randomized-marketing studies."""
+__version__ = "0.3.0"

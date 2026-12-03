@@ -1,0 +1,13 @@
+# V3 model cards
+
+Retail value/count: fixed Ridge, HistGradientBoosting, CatBoost, historical rate and RFM segment means. Inputs: logged 180-day historical behavioral features, no IDs/targets. Training: earlier landmarks; June selection; September final. Selected spending/count {'spend': 'hybrid_soft', 'count': 'hybrid_soft', 'repeat': 'cox'}; poor final MAE is retained. Native CatBoost JSON and data-only linear/tree adapters have executed parity checks. BG/NBD uses official lifetimes .11.3, all-prior purchase-day histories, fixed .01 penalty; its numerical boundary failure is not a numerical benchmark score. Gamma-Gamma requires positive repeat value, weak frequency/value association and finite population mean; cannot be presented as successful when invalid.
+
+Retention: logistic, HistGB, RFM training-derived rate and Cox PH. Outcome is observed 90-day repeat/inactivity, not permanent churn. Cox uses latest earlier cohort and administrative censoring; PH diagnostics archived, assumption violations require caution. November cohort has partial followup; no fabricated 90-day label. Chosen cox remains a research model, not a replacement for V1.
+
+Segmentation: log-standardized behavior, raw/PCA K-means and diagonal GMM, RFM and DBSCAN with nearest-core-within-eps assignment. Outcome-independent k selection, shared-customer temporal ARI/AMI, minimum size and noise rates. These are operational summaries, not natural customer kinds. Soft/hard hybrids compare the same underlying input cohort/features.
+
+Recommendations: popularity, sparse cosine item neighbours and rank24 truncated SVD on prior purchase-day interactions. Repeat items allowed, future unknown items retained in relevance denominator, no random interaction splits. Factors and similarity matrices retained. Selection is frozen on June NDCG@20.
+
+Causal: separate randomized pair contrasts, known e=.5 for evaluation; S/T/X/R/DR learners with grouped cross-fitting. Official econml .17.1 CausalForestDML ran with honest trees, fixed100 estimators/depth8/min_leaf50, grouped nuisance folds, two development seeds. Forest nuisance treatment model estimates arm proportion; AIPW policy evaluation still uses documented known .5. Restricted numerical tree-state arrays retained locally; no unverified live forest reconstruction/serving is claimed. Selected mens t_learner, womens x. These are conditional-average modeling devices, not identifiable individual effects. API serves aggregate causal evidence only.
+
+Every result refers to the recorded source population, outcome horizon and costs. Shared-customer bootstrap intervals condition on fitted models and cannot guarantee external transportability. Neither model family nor positive ATE establishes personalized policy superiority.

@@ -1,0 +1,7 @@
+{
+  "status": "not_identifiable_from_available_disconnected_datasets",
+  "retail": "finite-horizon gross GBP predictions",
+  "hillstrom": "two-week randomized visits/conversion/spend",
+  "implementation": "generic budget/value/cost interface, evaluated within each compatible dataset only",
+  "blocker": "No common customer identifiers, randomized treatment or aligned value measurement across Retail II and Hillstrom. No joined validated pipeline or transferred GBP weights."
+}

@@ -1,0 +1,19 @@
+{
+  "python": "3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "duckdb": "2.0.1",
+    "lifetimes": "0.11.3",
+    "lifelines": "0.30.3",
+    "econml": "0.17.1",
+    "catboost": "1.2.10",
+    "torch": "2.15.0",
+    "openpyxl": "3.1.5"
+  },
+  "cpu_threads_per_estimator": 2,
+  "gpu_used": false
+}

@@ -1,0 +1,6 @@
+feature,psi,js,wasserstein,missing_delta,alert_contextual,threshold_note
+recency,0.026314545907535195,0.00473518750079759,6.089870746834727,0.0,False,".2 PSI is a demonstration threshold, not a universal cutoff; population and seasonal effects coexist"
+purchase_days,0.005860508061213724,0.0010560155622967638,0.11548814354745363,0.0,False,".2 PSI is a demonstration threshold, not a universal cutoff; population and seasonal effects coexist"
+spending,0.004605419204800588,0.0008298819890213057,77.74647950945321,0.0,False,".2 PSI is a demonstration threshold, not a universal cutoff; population and seasonal effects coexist"
+products,0.0016413681148832015,0.0002959249761409752,1.147626371690657,0.0,False,".2 PSI is a demonstration threshold, not a universal cutoff; population and seasonal effects coexist"
+interval_mean,0.006483989563108692,0.001168732726851943,3.848405613801324,0.0,False,".2 PSI is a demonstration threshold, not a universal cutoff; population and seasonal effects coexist"

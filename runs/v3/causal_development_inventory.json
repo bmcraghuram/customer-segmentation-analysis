@@ -1,0 +1,110 @@
+[
+  {
+    "seed": 17,
+    "train_n": 25827,
+    "evaluation_n": 8330,
+    "seconds": 12.623755899985554,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_selection",
+    "arm": "Mens E-Mail"
+  },
+  {
+    "seed": 43,
+    "train_n": 25827,
+    "evaluation_n": 8330,
+    "seconds": 11.931780699989758,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_selection",
+    "arm": "Mens E-Mail"
+  },
+  {
+    "seed": 17,
+    "train_n": 25838,
+    "evaluation_n": 8366,
+    "seconds": 12.084441499988316,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_selection",
+    "arm": "Womens E-Mail"
+  },
+  {
+    "seed": 43,
+    "train_n": 25838,
+    "evaluation_n": 8366,
+    "seconds": 13.103482399979839,
+    "learners": [
+      "mu0",
+      "mu1",
+      "s",
+      "t_learner",
+      "x",
+      "r",
+      "dr",
+      "response",
+      "causal_forest"
+    ],
+    "forest_blocker": null,
+    "parameters": {
+      "max_iter": 80,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "crossfit_folds": 3
+    },
+    "study": "causal_selection",
+    "arm": "Womens E-Mail"
+  }
+]

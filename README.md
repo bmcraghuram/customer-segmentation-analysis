@@ -1,61 +1,40 @@
 # CustomerIQ
 
-**CPU customer intelligence research, safe model serving and explicit decision optimization—with real experiments and preserved evidence.**
+**Reproducible CPU customer intelligence, temporal forecasting and randomized marketing evaluation.**
 
-CustomerIQ studies whether segmentation improves response prediction beyond direct learning, whether modern tabular networks improve small-data prediction, and how cohort selection, calibration and uncertainty affect targeting. It extends the original MSBA capstone on a separate development branch. Main, research-validation, the original notebook/scripts and all frozen v1 models/predictions remain preserved. [PR #2](https://github.com/bmcraghuram/customer-segmentation-analysis/pull/2) is for review; nothing is merged.
+CustomerIQ extends the original capstone with independently audited research studies and a FastAPI/DuckDB application. Original capstone, research-validation branch, deployed V1 response model and all 1,714 frozen V1/V2 evidence files remain preserved. [PR #2](https://github.com/bmcraghuram/customer-segmentation-analysis/pull/2) is for review; main is not merged.
 
-## Actual findings
+## Phase 3 actual findings
 
-- **Frozen v1:** 306 development fits. The selected calibrated mixed-feature logistic achieved holdout AP **0.4018**, ROC-AUC **0.8402**, Brier **0.1017**. Hard-segment hybrid minus direct logistic AP was **+0.0022**, grouped bootstrap 95% interval **[−0.0073, +0.0110]**: incremental predictive benefit was inconclusive.
-- **Cohort sensitivity:** exact duplicates, retained conflicting outcomes, full profile-group retention and historical cleaning were compared on matched partitions, two seeds and three folds. Removing conflicting outcomes changes the cohort's response prevalence; it is not evidence those records are errors. Every new original-holdout result is exploratory. [Results](technical_handoff/v2/DATASET_SENSITIVITY_RESULTS.csv).
-- **Separate public benchmarks:** official UCI Bank subscription and COIL insurance ownership were evaluated with conventional, author TabM/FT-Transformer/RealMLP and segmentation-hybrid systems. Each uses the same 4,000-row capped development cohort across models. These distinct outcomes are **not direct external validation** of marketing-response probabilities.
-- **RealMLP reconstruction completed:** allowlisted data-only graph plus safetensors reproduces preserved tensors exactly, with probability parity within **1e-5**. No pickle or user-supplied model loading. [Parity evidence](technical_handoff/v2/REALMLP_RECONSTRUCTION.json).
-- **Exact decision optimization:** on 27 fixed 80-customer integer-cost instances, greedy was suboptimal in **8**, with maximum assumed-objective gap **8.68%**. Lift/capture have grouped bootstrap intervals. These are hypothetical response-value scenarios, not actual profit or causal uplift.
+- **Randomized email effect:** Hillstrom mens-email versus no-email estimated visit ATE **0.0774** (95% grouped interval **[0.0633, 0.0924]**) on 8,456 held-out customers. This identifies an average randomized contrast under the experiment assumptions, not individual effects.
+- **Personalization remains inconclusive:** at 20% budget, frozen uplift versus response ranking difference **0.0034** visits per eligible customer, interval **[-0.0042, 0.0116]**. The prespecified .005 improvement is not established. Both email arms remain distinct.
+- **Negative value-model result:** the frozen hybrid_soft model has 90-day spending MAE **GBP 622.12**, versus historical baseline **GBP 586.49**, on 2,768 September customers. It worsened MAE by **6.1%**. No retrospective model replacement.
+- **Executed temporal intelligence:** historical RFM/mixtures/density/PCA, direct and matched hybrids, Cox censor-aware repeat risk, popularity/cosine/SVD recommendations, policy cost scenarios and bounded exact optimization. Official EconML causal forest and S/T/X/R/DR ran on CPU. Invalid BG/NBD and Gamma-Gamma assumptions/numerics are documented, not turned into favorable scores.
 
-| Separate benchmark | Development-selected system | Test rows | Calibrated AP | Brier ↓ |
-|---|---|---:|---:|---:|
-| bank | catboost | 9,042 | 0.3631 | 0.0895 |
-| coil | catboost | 4,000 | 0.1527 | 0.0540 |
+![Actual dataset-specific retail application](technical_handoff/v3/screenshots/retail-desktop.png)
 
-Bank excludes call duration/current-campaign fields; COIL's official split is modified by training-profile overlap purging and capping. Scores are not comparable to unrestricted published leaderboards. See [protocol](technical_handoff/v2/FOLLOWUP_PROTOCOL.md), [cross-dataset results](technical_handoff/v2/CROSS_DATASET_MODEL_RESULTS.csv) and [limitations](technical_handoff/v2/RESEARCH_LIMITATIONS.md).
+![Randomized policy uncertainty](technical_handoff/v3/figures/policy_uncertainty.png)
 
-![Authenticated CustomerIQ application](technical_handoff/v2/screenshots/overview-desktop.png)
+## Scientific boundaries
 
-## Application and engineering
+Retail II predicts strictly future **90-day positive gross GBP purchases**, not net profit or unqualified lifetime value. Hillstrom measures two-week randomized email visits/conversions/spending. **No unrelated customers or histories are joined.** Its public challenge invites analysis but provides no verified redistribution license; raw records and customer-level causal artifacts remain local, with published fingerprints. Retail is CC BY4.0. Financial scenarios use explicit assumptions and do not establish realized business profit.
 
-FastAPI, DuckDB and a responsive browser console provide segmentation, profiles, calibrated response probabilities, targeting simulation/export, calibration/lift, subgroup and drift evidence, batch CSV scoring, experiment history and follow-up benchmark comparisons. The deployed predictor remains the original frozen v1 model.
+The [protocol](technical_handoff/v3/RESEARCH_PROTOCOL.md) was committed before final outcomes, followed by [frozen selections](runs/v3). Primary practical-effect tests use paired/profile-clustered intervals and Holm adjustment; negative/inconclusive findings remain. [Value](technical_handoff/v3/CUSTOMER_VALUE_RESULTS.csv), [retention/survival](technical_handoff/v3/RETENTION_SURVIVAL_RESULTS.csv), [recommendations](technical_handoff/v3/RECOMMENDATION_FINAL_RESULTS.csv), [causal policy](technical_handoff/v3/CAUSAL_UPLIFT_RESULTS.csv), [limitations](technical_handoff/v3/RESEARCH_LIMITATIONS.md).
 
-Production mode adds hashed bearer credentials, reader/analyst/administrator roles, HTTPS/host enforcement, a trusted manifest pin, role-scoped rate limiting, redacted hash-chain audit logs and security telemetry. Dashboard credentials remain only in page memory. Files stay in memory; uploads are limited to 2 MB/2,000 rows with schema/header/width/type checks. There are no embedded demo credentials or automatic license acceptance.
-
-![Exploratory cohort-policy evidence](technical_handoff/v2/figures/cohort_policy_ap.png)
-
-## Run
+## Run on CPU
 
 ```powershell
 python -m venv .venv
 .venv/Scripts/python -m pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
-.venv/Scripts/python -m pip install -r requirements-cpu.lock
+.venv/Scripts/python -m pip install -r requirements-phase3.lock
 .venv/Scripts/python -m pip install . --no-deps
-.venv/Scripts/python -m customeriq.cli audit
 .venv/Scripts/python -m customeriq.cli serve
 ```
 
-Open http://127.0.0.1:8000. Default local development mode is not a network-facing production deployment. Set explicit secure configuration before deployment: [production guide](technical_handoff/v2/PRODUCTION_SECURITY.md). On Linux use `.venv/bin/python`; set `CUSTOMERIQ_ROOT` when running an installed wheel outside the checkout. Follow-up replication instructions: [reproducibility](technical_handoff/v2/REPRODUCIBILITY.md).
+Open http://127.0.0.1:8000. Linux uses `.venv/bin/python`. V1 scoring stays unchanged; V3 views are clearly dataset-specific historical demonstrations. Local development mode is loopback only. Production retains [V2 secure configuration](technical_handoff/v2/PRODUCTION_SECURITY.md) and additionally requires `CUSTOMERIQ_V3_MANIFEST_SHA256` for V3 evidence endpoints. Authentication/RBAC, strict inputs, request limits, audit and rate controls remain. Raw Hillstrom customers are never served. See [architecture](technical_handoff/v3/SYSTEM_ARCHITECTURE.md), [reproducibility](technical_handoff/v3/REPRODUCIBILITY.md), [model cards](technical_handoff/v3/MODEL_CARDS.md) and [actual validation](technical_handoff/v3/FINAL_VALIDATION_REPORT.md).
 
-## Verification and evidence
+## Prior evidence and provenance
 
-The [v2 validation report](technical_handoff/v2/FINAL_VALIDATION_REPORT.md) records actual unit/integration, security/RBAC, concurrency/upload, solver, graph-parity, browser, clean-install, package, CPU and Docker statuses. [Experiment inventory](technical_handoff/v2/EXPERIMENT_INVENTORY.csv), [frozen-evidence preservation](technical_handoff/v2/V1_PRESERVATION.json), [native predictions/weights](runs/v2), [model cards](technical_handoff/v2/MODEL_CARDS.md) and [checksums](technical_handoff/v2/ARTIFACT_MANIFEST.json) support review. The complete original [v1 handoff](technical_handoff) remains intact, including its 32 requested documents, predictions, 30 figures and eight screenshots.
+V1 frozen calibrated logistic: AP .4018, ROC-AUC .8402, Brier .1017. V2 includes cohort-policy sensitivity, separate Bank/COIL benchmarks, safe RealMLP reconstruction and official licensed TabPFN marketing evaluation; CPU-blocked tasks and COIL rights conflicts remain explicit. [V1 handoff](technical_handoff), [V2 handoff](technical_handoff/v2), [V2 README](archive/README_CUSTOMERIQ_V2.md), [original capstone](archive/README_CAPSTONE.md).
 
-TabPFN license access is now verified; see the conditional comparison below and [current status](technical_handoff/v2/TABPFN_STATUS.json). Original Google TabNet was blocked by removed TensorFlow APIs; the earlier DreamQuark reproduction remains distinctly labeled. COIL has conflicting UCI/original license statements; raw acquired files are not committed or exposed in the app. No commercial-use permission is implied. Docker/real TLS, distributed controls and independent security/privacy review are not claimed passed unless explicitly recorded.
-
-No causal uplift, actual profit, CLV, algorithmic novelty or universal model superiority is claimed. All follow-up work is [AI-assisted](technical_handoff/v2/CONTRIBUTION_RECORD.md) and requires human review. No papers, posters, presentations or interview materials are generated. Code retains the original [MIT license](LICENSE); dataset/model terms are separate. [Original capstone README](archive/README_CAPSTONE.md) · [CustomerIQ v1 README](archive/README_CUSTOMERIQ_V1.md).
-
-## Official TabPFN conditional comparison
-
-Human license acceptance was verified. Official TabPFN 10.3.0 executed the TabPFN-3.5 checkpoint on CPU with two estimators, matched development folds and a 180-second per-fit/inference budget. The checkpoint SHA256 exactly matches its published official LFS digest; [provenance](technical_handoff/v2/TABPFN_CHECKPOINT_PROVENANCE.json). These late-access, predeclared comparisons are exploratory; existing dataset selections and the deployed v1 model remain unchanged.
-
-| Task | Test rows | Raw AP | ROC-AUC | Brier |
-|---|---:|---:|---:|---:|
-| marketing | 446 | 0.4305 | 0.8331 | 0.1040 |
-
-[Full results](technical_handoff/v2/TABPFN_MODEL_RESULTS.csv) · [Paired uncertainty](technical_handoff/v2/FOUNDATION_PAIRED_CONTRASTS.json). Fitted contexts are reconstructed from audited data/partitions and the official checkpoint, not pickled objects; weights are not redistributed. CPU resource failures remain in the inventory and are not assigned fabricated scores.
+No paid/GPU compute, unsupported novelty or manufactured significance. [AI-assisted contributions](technical_handoff/v3/CONTRIBUTION_DISCLOSURE.md); independent review required. No manuscripts, posters, presentations or interview materials generated. Code [MIT](LICENSE); data/model rights separate.

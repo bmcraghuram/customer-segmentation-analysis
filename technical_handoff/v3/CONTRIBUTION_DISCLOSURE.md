@@ -1,0 +1,3 @@
+# AI-assisted contributions
+
+The user specified the scientific objectives, preservation constraints and authorized research execution, branch pushes and PR updates. OpenAI Codex designed the locked protocol, audited primary sources and licenses, implemented ingestion/features/learners/optimization/security/UI, ran CPU experiments and tests, identified and corrected development bugs, and generated actual numerical evidence/figures and technical handoff. No independent human scientific/security/legal review is implied. Model architecture names refer to established methods; no unsupported novelty. No academic manuscripts, presentations, posters or interview materials generated. No paid or GPU computing used.

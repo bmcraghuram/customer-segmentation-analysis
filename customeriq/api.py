@@ -45,7 +45,10 @@ async def lifespan(app):
     app.state.security=Security()
     initialize();yield;state.clear()
 
-app=FastAPI(title="CustomerIQ",version="0.2.0",description="Retrospective response intelligence; hypothetical decision scenarios.",lifespan=lifespan,docs_url=None,redoc_url=None)
+app=FastAPI(title="CustomerIQ",version="0.3.0",description="Dataset-specific response, temporal value and randomized-marketing research.",lifespan=lifespan,docs_url=None,redoc_url=None)
+
+from .phase3.service import install as install_phase3
+install_phase3(app)
 
 def secured_openapi():
     from fastapi.openapi.utils import get_openapi

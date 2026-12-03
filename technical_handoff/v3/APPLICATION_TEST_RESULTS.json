@@ -1,0 +1,288 @@
+{
+  "summary": {
+    "passed": 11,
+    "failed": 0,
+    "blocked": 3,
+    "not_run": 0
+  },
+  "checks": [
+    {
+      "check": "V1_V2_evidence_preserved",
+      "status": "passed",
+      "evidence": {
+        "status": "passed",
+        "checked_files": 1714,
+        "mismatches": [],
+        "baseline_commit": "254f3549d7b23efdd29af4e23b82c0e795b1ba1a"
+      }
+    },
+    {
+      "check": "V3_manifest_integrity",
+      "status": "passed",
+      "mismatches": [],
+      "files": 324
+    },
+    {
+      "check": "retail_saved_metric_recomputation",
+      "status": "passed",
+      "errors": [],
+      "rows": 20
+    },
+    {
+      "check": "recommendation_saved_metric_recomputation",
+      "status": "passed",
+      "errors": [],
+      "rows": 6
+    },
+    {
+      "check": "randomized_saved_score_policy_recomputation",
+      "status": "passed",
+      "arms": [
+        {
+          "arm": "mens",
+          "status": "passed",
+          "aipw_max_error": 6.661338147750939e-16,
+          "policy_errors": [],
+          "rows": 45,
+          "treatment_binary": true
+        },
+        {
+          "arm": "womens",
+          "status": "passed",
+          "aipw_max_error": 6.661338147750939e-16,
+          "policy_errors": [],
+          "rows": 45,
+          "treatment_binary": true
+        }
+      ]
+    },
+    {
+      "check": "data_only_model_reconstruction_parity",
+      "status": "passed",
+      "models": [
+        {
+          "endpoint": "spend",
+          "model": "ridge",
+          "max_error": 1.8189894035458565e-12
+        },
+        {
+          "endpoint": "spend",
+          "model": "hist",
+          "max_error": 1.4551915228366852e-11
+        },
+        {
+          "endpoint": "spend",
+          "model": "hybrid_hard",
+          "max_error": 1.4551915228366852e-11
+        },
+        {
+          "endpoint": "spend",
+          "model": "hybrid_soft",
+          "max_error": 1.0913936421275139e-11
+        },
+        {
+          "endpoint": "spend",
+          "model": "catboost",
+          "max_error": 7.275957614183426e-12
+        },
+        {
+          "endpoint": "count",
+          "model": "ridge",
+          "max_error": 1.7763568394002505e-15
+        },
+        {
+          "endpoint": "count",
+          "model": "hist",
+          "max_error": 1.0658141036401503e-14
+        },
+        {
+          "endpoint": "count",
+          "model": "hybrid_hard",
+          "max_error": 7.105427357601002e-15
+        },
+        {
+          "endpoint": "count",
+          "model": "hybrid_soft",
+          "max_error": 7.105427357601002e-15
+        },
+        {
+          "endpoint": "count",
+          "model": "catboost",
+          "max_error": 3.552713678800501e-15
+        },
+        {
+          "endpoint": "repeat",
+          "model": "logistic",
+          "max_error": 1.1102230246251565e-16
+        },
+        {
+          "endpoint": "repeat",
+          "model": "hist",
+          "max_error": 4.440892098500626e-16
+        },
+        {
+          "endpoint": "repeat",
+          "model": "hybrid_hard",
+          "max_error": 4.440892098500626e-16
+        },
+        {
+          "endpoint": "repeat",
+          "model": "hybrid_soft",
+          "max_error": 3.3306690738754696e-16
+        }
+      ]
+    },
+    {
+      "check": "source_tests",
+      "status": "passed",
+      "tests": 34,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "check": "fresh_installed_wheel_tests",
+      "status": "passed",
+      "tests": 34,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "check": "real_browser_desktop_mobile",
+      "status": "passed",
+      "evidence": {
+        "status": "passed",
+        "checks": [
+          "original_model_secure_overview",
+          "segments",
+          "customers",
+          "campaign",
+          "models",
+          "calibration",
+          "explain",
+          "subgroups",
+          "drift",
+          "batch",
+          "history",
+          "followup",
+          "retail_customer_change_and_trained_forecasts",
+          "retailv3",
+          "saved_arm_budget_policy_controls",
+          "causalv3",
+          "reader_aggregate_only_no_customer_profiles",
+          "retailv3_mobile_390",
+          "causalv3_mobile_390"
+        ],
+        "page_errors": [],
+        "screenshots": 4,
+        "transport": "HTTP loopback QA only; HTTPS/host semantics covered by API tests; no real TLS deployment claim"
+      }
+    },
+    {
+      "check": "fresh_environment_package_build",
+      "status": "passed",
+      "evidence": {
+        "status": "passed",
+        "fresh_environment_created": false,
+        "isolated_installed_wheel": true,
+        "wheel_sha256": "696549695583587df958895283a264ab08a9004d3f23cf3298f40ab7367c363c",
+        "checks": [
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Scripts\\python.exe",
+              "-m",
+              "pip",
+              "install",
+              "torch==2.15.0",
+              "--index-url",
+              "https://download.pytorch.org/whl/cpu"
+            ],
+            "exitcode": 0
+          },
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Scripts\\python.exe",
+              "-m",
+              "pip",
+              "install",
+              "-r",
+              "C:\\Users\\RR\\customer-segmentation-analysis\\requirements-phase3.lock"
+            ],
+            "exitcode": 0
+          },
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Scripts\\python.exe",
+              "-m",
+              "pip",
+              "install",
+              "--no-deps",
+              "--force-reinstall",
+              "C:\\Users\\RR\\customer-segmentation-analysis\\dist\\customeriq-0.3.0-py3-none-any.whl"
+            ],
+            "exitcode": 0
+          },
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Scripts\\python.exe",
+              "-m",
+              "pip",
+              "check"
+            ],
+            "exitcode": 0
+          },
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Scripts\\python.exe",
+              "-I",
+              "-c",
+              "import customeriq; assert '.v3env' in customeriq.__file__; assert customeriq.__version__=='0.3.0'; print('V3 isolated wheel verified')"
+            ],
+            "exitcode": 0
+          },
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Scripts\\python.exe",
+              "-I",
+              "-m",
+              "pytest",
+              "C:\\Users\\RR\\customer-segmentation-analysis\\tests",
+              "-q",
+              "--junitxml=C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v3\\clean_pytest.xml"
+            ],
+            "exitcode": 0
+          }
+        ]
+      }
+    },
+    {
+      "check": "probabilistic_value_models",
+      "status": "blocked",
+      "evidence": [
+        {
+          "model": "BG/NBD or Gamma-Gamma",
+          "status": "failed",
+          "error": "ValueError: Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions",
+          "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\RR\\customer-segmentation-analysis\\customeriq\\phase3\\retail.py\", line 86, in fit_models\n    raise ValueError('Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions')\nValueError: Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions\n"
+        }
+      ],
+      "interpretation": "Research/numerical model failure, not hidden or replaced by favorable tuning"
+    },
+    {
+      "check": "docker_runtime",
+      "status": "blocked",
+      "reason": "No local Docker executable"
+    },
+    {
+      "check": "joint_causal_finite_horizon_value_validation",
+      "status": "blocked",
+      "reason": "No jointly observed randomized transaction/customer dataset; separate studies cannot validate a joined pipeline"
+    },
+    {
+      "check": "actual_cpu_inference",
+      "status": "passed"
+    }
+  ],
+  "scope": "Current environment; archived private causal checks are not claimed freshly rerun when raw evidence is absent"
+}

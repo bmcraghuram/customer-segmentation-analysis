@@ -1,0 +1,22 @@
+{
+  "training_rows": 9627,
+  "training_unique_customers": 4241,
+  "evaluation_n": 2658,
+  "seconds": 12.770149399992079,
+  "training_cutoffs": [
+    "2010-09-01",
+    "2010-12-01",
+    "2011-03-01"
+  ],
+  "tag": "selection",
+  "segmentation_choice": "raw_kmeans_3",
+  "failures": [
+    {
+      "model": "BG/NBD or Gamma-Gamma",
+      "status": "failed",
+      "error": "ValueError: Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\RR\\customer-segmentation-analysis\\.v3env\\Lib\\site-packages\\customeriq\\phase3\\retail.py\", line 86, in fit_models\n    raise ValueError('Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions')\nValueError: Nonfinite official BG/NBD predictions; see recorded parameter boundary and failed predictions\n"
+    }
+  ],
+  "deferred_neural": "No incremental architecture evidence justified beyond V2; bounded classical value benchmarks prioritized"
+}

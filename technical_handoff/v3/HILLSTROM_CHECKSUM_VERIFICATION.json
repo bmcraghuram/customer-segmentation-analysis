@@ -1,0 +1,12 @@
+{
+  "dataset": "Hillstrom",
+  "computed_sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+  "published_official_tfds_sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+  "bytes": 3964977,
+  "match": true,
+  "official_maintainer": "TensorFlow Datasets",
+  "source_url": "https://raw.githubusercontent.com/tensorflow/datasets/master/tensorflow_datasets/recommendation/hillstrom/checksums.tsv",
+  "checksum_file_last_change_commit": "6ecc651e9519cb0c2a468f5eac4dea36819817f0",
+  "pinned_checksum_url": "https://raw.githubusercontent.com/tensorflow/datasets/6ecc651e9519cb0c2a468f5eac4dea36819817f0/tensorflow_datasets/recommendation/hillstrom/checksums.tsv",
+  "interpretation": "Original public HTTP bytes independently match the official TensorFlow Datasets checksum fetched over verified HTTPS. This strengthens byte provenance but grants no data redistribution or commercial license."
+}

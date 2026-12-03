@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "customeriq"
-version = "0.2.0"
+version = "0.3.0"
 description = "CPU customer intelligence research and decision support"
 requires-python = ">=3.11"
 dependencies = ["numpy>=1.26", "pandas>=2.0", "scipy>=1.11", "scikit-learn>=1.6", "duckdb>=1.1", "fastapi>=0.115", "uvicorn>=0.30", "python-multipart>=0.0.18", "pydantic>=2.9", "matplotlib>=3.8", "psutil>=6"]

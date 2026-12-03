@@ -75,7 +75,8 @@ def hillstrom():
     return frame,predictors
 
 if __name__=='__main__':
+    if (OUT/'retail_final_predictions.csv').exists():raise RuntimeError('V3 temporal features are archived after final evaluation; use a new research version')
     f=retail()
     for date in TRAIN+[VALID,FINAL,'2011-11-01']:
         s=snapshot(f,date,labels=date not in [FINAL,'2011-11-01']);csv(OUT/('retail_'+date+'.csv'),s);print('Temporal snapshot',date,len(s),'labels',date not in [FINAL,'2011-11-01'],flush=True)
-    h,_=hillstrom();csv(OUT/'hillstrom_partitions.csv',h[['customer','group','partition','segment']]);print('Hillstrom split identifiers saved',flush=True)
+    h,_=hillstrom();private=OUT/'hillstrom_private';private.mkdir(exist_ok=True);csv(private/'partitions.csv',h[['customer','group','partition','segment']]);print('Hillstrom split identifiers saved locally',flush=True)
