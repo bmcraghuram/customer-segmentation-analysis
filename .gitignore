@@ -5,3 +5,13 @@ __pycache__/
 venv/
 .env
 .DS_Store
+.deps/
+.neural_deps/
+.cleanenv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+runs/*.duckdb*
+*.log
+.browser/
