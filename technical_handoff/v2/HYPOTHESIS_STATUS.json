@@ -1,0 +1,26 @@
+{
+  "segmentation_incremental_benefit": {
+    "status": "inconclusive_across_these_bounded_benchmarks",
+    "reason": "Both separate benchmark hybrid-minus-logistic AP intervals contain zero; distinct targets, descriptive replication only"
+  },
+  "modern_neural_superiority": {
+    "status": "not_established",
+    "reason": "Development selected CatBoost on both additional datasets; fixed small CPU networks do not establish a general architecture ordering"
+  },
+  "cohort_selection_sensitivity": {
+    "status": "observed_descriptively",
+    "reason": "Policy prevalence, same-panel AP/Brier/targeting and segment ARI differ; no causal bias quantity identified"
+  },
+  "greedy_exact_equivalence": {
+    "status": "not_supported_on_all_instances",
+    "suboptimal_cases": 8,
+    "tested_instances": 27
+  },
+  "foundation_model_comparison": {
+    "status": "partially_blocked",
+    "completed_datasets": [
+      "marketing"
+    ],
+    "interpretation": "See matched group-bootstrap intervals; no universal superiority or confirmatory posttest claim"
+  }
+}

@@ -1,0 +1,96 @@
+INFO:     Started server process [14088]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+{"event": "request", "path": "/health", "status": 200, "milliseconds": 2.502}
+{"event": "request", "path": "/", "status": 200, "milliseconds": 171.612}
+{"event": "request", "path": "/assets/app.js", "status": 200, "milliseconds": 3.989}
+{"event": "request", "path": "/assets/style.css", "status": 200, "milliseconds": 7.034}
+{"event": "request", "path": "/health", "status": 200, "milliseconds": 1.569}
+{"event": "request", "path": "/favicon.ico", "status": 404, "milliseconds": 0.601}
+{"event": "request", "path": "/api/session", "status": 200, "milliseconds": 1.431}
+{"utc": 1796318466.7090335, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/session", "status": 200, "request_id": "a7b9327adb974b2dab4160bb43167b67", "previous_hash": "89118874441c4691d016d9a40a03b2297e33d480124726373a3522872a55fe73", "event_hash": "eb11a0c61b47597e9fe3804a81ad848eeb6c50cb7255d366a6c9d479b0b28aee"}
+{"event": "request", "path": "/api/research/models", "status": 200, "milliseconds": 61.342}
+{"utc": 1796318466.7862587, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/models", "status": 200, "request_id": "e977614241e548ea9c004a7169be9f0e", "previous_hash": "eb11a0c61b47597e9fe3804a81ad848eeb6c50cb7255d366a6c9d479b0b28aee", "event_hash": "d297b6b16c421f5a90c0a30fd8932523395d76cb6ac82b783266025f00debfb3"}
+{"event": "request", "path": "/api/research/campaign", "status": 200, "milliseconds": 65.336}
+{"utc": 1796318466.7878563, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/campaign", "status": 200, "request_id": "504e5e0968114063aa5895bae6fdd471", "previous_hash": "d297b6b16c421f5a90c0a30fd8932523395d76cb6ac82b783266025f00debfb3", "event_hash": "af216f3df4b23e15949036d74f3a4697402fc670acfc90e4a5d53a1f15035dd9"}
+{"event": "request", "path": "/api/research/campaign", "status": 200, "milliseconds": 14.351}
+{"utc": 1796318466.8073828, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/campaign", "status": 200, "request_id": "141ea8ce4f794bc9a8bbc270f044b722", "previous_hash": "af216f3df4b23e15949036d74f3a4697402fc670acfc90e4a5d53a1f15035dd9", "event_hash": "d4a859482e785a20f614f4d8f594e2650aa0deaf7c3208fb226c7819ccca8d54"}
+{"event": "request", "path": "/api/research/models", "status": 200, "milliseconds": 43.639}
+{"utc": 1796318466.835363, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/models", "status": 200, "request_id": "ed2b459aff414f0fbc8233b7f490fda4", "previous_hash": "d4a859482e785a20f614f4d8f594e2650aa0deaf7c3208fb226c7819ccca8d54", "event_hash": "a3d040ed38e056318a0265a89fd69eff34772c58871d4d395834f8d94ed77b2d"}
+{"event": "request", "path": "/api/overview", "status": 200, "milliseconds": 198.393}
+{"utc": 1796318466.9189239, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/overview", "status": 200, "request_id": "3a44d6da35b24c7bab99a57457afd64e", "previous_hash": "a3d040ed38e056318a0265a89fd69eff34772c58871d4d395834f8d94ed77b2d", "event_hash": "20288e1d4a73b023023f2186f9e0341b0522bf63d52a7ad99f5b02bb9260a7fc"}
+{"event": "request", "path": "/api/overview", "status": 200, "milliseconds": 112.852}
+{"utc": 1796318467.0341365, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/overview", "status": 200, "request_id": "ebf4e33f1f0440c39012c05529243907", "previous_hash": "20288e1d4a73b023023f2186f9e0341b0522bf63d52a7ad99f5b02bb9260a7fc", "event_hash": "791c5d5f6c43267761ea1a298f742881d6bbd134c77dbac3fc058a92830df480"}
+{"event": "request", "path": "/api/research/representations", "status": 200, "milliseconds": 15.821}
+{"utc": 1796318467.2542708, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/representations", "status": 200, "request_id": "5a5dd1b98efe48bbb5185101bf609887", "previous_hash": "791c5d5f6c43267761ea1a298f742881d6bbd134c77dbac3fc058a92830df480", "event_hash": "2fc79d6ef0136f9281fe9a201449d8ee94575a8a5177d0d518d4aadce125b27d"}
+{"event": "request", "path": "/api/research/stability", "status": 200, "milliseconds": 41.697}
+{"utc": 1796318467.2782338, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/stability", "status": 200, "request_id": "5ea032f6393840529251508054a685e8", "previous_hash": "2fc79d6ef0136f9281fe9a201449d8ee94575a8a5177d0d518d4aadce125b27d", "event_hash": "81f07fc253bf14e049cfb53873960b48528c47ac1ec343395e0f98ee56e481d9"}
+{"event": "request", "path": "/api/research/segmentation", "status": 200, "milliseconds": 59.942}
+{"utc": 1796318467.294499, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/segmentation", "status": 200, "request_id": "e765b8750a4340e4b0086f94d588b8f6", "previous_hash": "81f07fc253bf14e049cfb53873960b48528c47ac1ec343395e0f98ee56e481d9", "event_hash": "6d619039f7d7d0d8e305d0fc4d0301fb541ff08419f5ee42f865865e95b69550"}
+{"event": "request", "path": "/api/customers", "status": 200, "milliseconds": 104.702}
+{"utc": 1796318467.4789388, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/customers", "status": 200, "request_id": "2ee2499d321748f1a45420f1ac231422", "previous_hash": "6d619039f7d7d0d8e305d0fc4d0301fb541ff08419f5ee42f865865e95b69550", "event_hash": "c52a056b079c711e9a3fdebbf422a2b0a4422d7c1ce50617a090122305fafe20"}
+{"event": "request", "path": "/api/research/campaign", "status": 200, "milliseconds": 12.946}
+{"utc": 1796318467.6675491, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/campaign", "status": 200, "request_id": "bd3a340decfe450f9b586a465fdb4981", "previous_hash": "c52a056b079c711e9a3fdebbf422a2b0a4422d7c1ce50617a090122305fafe20", "event_hash": "30cdf438f68d8982ba687859c28529eca9c06608a3e45c87a7db981c1253e142"}
+{"event": "request", "path": "/api/targeting", "status": 200, "milliseconds": 104.299}
+{"utc": 1796318467.7888153, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/targeting", "status": 200, "request_id": "29cfb9d0935e4d63b8f4c62a2c9cc6b1", "previous_hash": "30cdf438f68d8982ba687859c28529eca9c06608a3e45c87a7db981c1253e142", "event_hash": "576db89023ed07549a640e57c0f50fda9d88d464791ec7c6b0522f522297caa6"}
+{"event": "request", "path": "/api/research/models", "status": 200, "milliseconds": 16.491}
+{"utc": 1796318468.0530145, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/models", "status": 200, "request_id": "c58ab3a687e24ac5ba18a26408594a71", "previous_hash": "576db89023ed07549a640e57c0f50fda9d88d464791ec7c6b0522f522297caa6", "event_hash": "12d23ef6c28743d4a9bfe8049bc37efa8114ad7ba25232c0733272144c3493b8"}
+{"event": "request", "path": "/api/research/foundation", "status": 200, "milliseconds": 11.772}
+{"utc": 1796318468.0742202, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/foundation", "status": 200, "request_id": "1d49f2d4c61f40a99a6981a38f065f94", "previous_hash": "12d23ef6c28743d4a9bfe8049bc37efa8114ad7ba25232c0733272144c3493b8", "event_hash": "22f080619318230708471aef0b3bfeb81104ddaeb73dd3c5ffac12ff0bdf0f64"}
+{"event": "request", "path": "/api/research/calibration", "status": 200, "milliseconds": 28.975}
+{"utc": 1796318468.2067482, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/calibration", "status": 200, "request_id": "f48cc3337b6b47ae8a73dbae2a384c7e", "previous_hash": "22f080619318230708471aef0b3bfeb81104ddaeb73dd3c5ffac12ff0bdf0f64", "event_hash": "5a945f3d8f169273a86432682ba70778c31c764cb460fb931803b8a53b2dd7b4"}
+{"event": "request", "path": "/api/research/campaign", "status": 200, "milliseconds": 47.549}
+{"utc": 1796318468.226424, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/campaign", "status": 200, "request_id": "a5016067b6934a92813136cccdbc35a2", "previous_hash": "5a945f3d8f169273a86432682ba70778c31c764cb460fb931803b8a53b2dd7b4", "event_hash": "a0fd94f490b3553836f90977e32f74763437c12be91ff378bb6d4e4529441d9a"}
+{"event": "request", "path": "/api/research/selective", "status": 200, "milliseconds": 47.687}
+{"utc": 1796318468.227663, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/selective", "status": 200, "request_id": "b78d96698b5647d7a96ef10baad1f758", "previous_hash": "a0fd94f490b3553836f90977e32f74763437c12be91ff378bb6d4e4529441d9a", "event_hash": "c2e5406e7be8e850b0d12e8717668db9cce30702b2db14af6b26017c8b7687f0"}
+{"event": "request", "path": "/api/explainability", "status": 200, "milliseconds": 22.454}
+{"utc": 1796318468.3445642, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/explainability", "status": 200, "request_id": "a0a5b0bbbb774d64a8b27cf005cfa0b4", "previous_hash": "c2e5406e7be8e850b0d12e8717668db9cce30702b2db14af6b26017c8b7687f0", "event_hash": "429d5dbdcec01234c5733273885c4ae01ea4f3758fbcca786deb9690568b2988"}
+{"event": "request", "path": "/api/research/subgroups", "status": 200, "milliseconds": 19.02}
+{"utc": 1796318468.4734185, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/subgroups", "status": 200, "request_id": "146fd8cc39c3450faefed42e282bac02", "previous_hash": "429d5dbdcec01234c5733273885c4ae01ea4f3758fbcca786deb9690568b2988", "event_hash": "bbd0fbfbc23ba33591c46a908baf2032661a96d2f399b1cb948e41c68c1e3bef"}
+{"event": "request", "path": "/api/monitoring", "status": 200, "milliseconds": 11.652}
+{"utc": 1796318468.5832753, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/monitoring", "status": 200, "request_id": "ac6ce6474e6c4970a10507b27ab59e48", "previous_hash": "bbd0fbfbc23ba33591c46a908baf2032661a96d2f399b1cb948e41c68c1e3bef", "event_hash": "1ea57eb8bacf843505eb60289c21fdd9b18624b1dd997fb25c4bbc57bbc8a6d1"}
+{"event": "request", "path": "/api/template.csv", "status": 200, "milliseconds": 86.874}
+{"utc": 1796318468.8389094, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/template.csv", "status": 200, "request_id": "9e7c6660638d4cdab02b5ad2dc59405c", "previous_hash": "1ea57eb8bacf843505eb60289c21fdd9b18624b1dd997fb25c4bbc57bbc8a6d1", "event_hash": "896babf4b4abbdf3ea6f7a777b0cb3e199299b76ca6a2ee21e66a83df116b65d"}
+{"event": "request", "path": "/api/batch", "status": 200, "milliseconds": 30.212}
+{"utc": 1796318469.265245, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/batch", "status": 200, "request_id": "156b1d40f16544dcb8f8521319ca63e4", "previous_hash": "896babf4b4abbdf3ea6f7a777b0cb3e199299b76ca6a2ee21e66a83df116b65d", "event_hash": "68466253c99ee81525c4a2b48e3d5d8796b7a6e65a60448c6ab777a1c8076e62"}
+{"event": "request", "path": "/api/research/experiments", "status": 200, "milliseconds": 65.359}
+{"utc": 1796318469.447408, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/research/experiments", "status": 200, "request_id": "6de5d4a4c43f45f792f306124c3bd3d9", "previous_hash": "68466253c99ee81525c4a2b48e3d5d8796b7a6e65a60448c6ab777a1c8076e62", "event_hash": "d5c760a737b3bc908b6766b77a215180b199b1fcc61906412f54a695a9452321"}
+{"event": "request", "path": "/api/followup", "status": 200, "milliseconds": 148.334}
+{"utc": 1796318469.8939083, "event": "request", "principal": "qa-admin", "role": "admin", "path": "/api/followup", "status": 200, "request_id": "c78316cd506c480da85501f73f9f4722", "previous_hash": "d5c760a737b3bc908b6766b77a215180b199b1fcc61906412f54a695a9452321", "event_hash": "6195668061691cdeea0e961df0ca297116dc1c06c2321d5bb1dd13b5844fec04"}
+{"event": "request", "path": "/api/session", "status": 200, "milliseconds": 0.858}
+{"utc": 1796318470.3509278, "event": "request", "principal": "qa-reader", "role": "reader", "path": "/api/session", "status": 200, "request_id": "aa6f6babdbd34ea7b98234f41d969986", "previous_hash": "6195668061691cdeea0e961df0ca297116dc1c06c2321d5bb1dd13b5844fec04", "event_hash": "3b886b0f7689754840e2f146739178b61f3b59089d616bc669ff36f2a0521c33"}
+{"event": "request", "path": "/api/research/campaign", "status": 200, "milliseconds": 19.935}
+{"utc": 1796318470.3875628, "event": "request", "principal": "qa-reader", "role": "reader", "path": "/api/research/campaign", "status": 200, "request_id": "1cbf3be78eac43ff8781154949b0573a", "previous_hash": "3b886b0f7689754840e2f146739178b61f3b59089d616bc669ff36f2a0521c33", "event_hash": "9eba85f00232bfac9db010ec1b53d318430481490c24654232b5892349ab0981"}
+{"event": "request", "path": "/api/research/models", "status": 200, "milliseconds": 62.407}
+{"utc": 1796318470.4309115, "event": "request", "principal": "qa-reader", "role": "reader", "path": "/api/research/models", "status": 200, "request_id": "55471fd2b50a403aa45078c345556b72", "previous_hash": "9eba85f00232bfac9db010ec1b53d318430481490c24654232b5892349ab0981", "event_hash": "a88144970e13737a06b4b7a05e06a0ecdf3eeca7e679c1a08f287f43dd73e24a"}
+{"event": "request", "path": "/api/research/campaign", "status": 200, "milliseconds": 37.567}
+{"utc": 1796318470.4467874, "event": "request", "principal": "qa-reader", "role": "reader", "path": "/api/research/campaign", "status": 200, "request_id": "7cece84bb201452bab6672553c3b66c4", "previous_hash": "a88144970e13737a06b4b7a05e06a0ecdf3eeca7e679c1a08f287f43dd73e24a", "event_hash": "f77b894b0d47824693551b343c3150ae447ae41c1b998aeb274165aedebf07b5"}
+{"event": "request", "path": "/api/research/models", "status": 200, "milliseconds": 32.439}
+{"utc": 1796318470.4697487, "event": "request", "principal": "qa-reader", "role": "reader", "path": "/api/research/models", "status": 200, "request_id": "8c357edb66e24f75935be32413e74fa2", "previous_hash": "f77b894b0d47824693551b343c3150ae447ae41c1b998aeb274165aedebf07b5", "event_hash": "4a210a3db2a62290d1e72fe518c7df6fe5e59e07972744b1a10e7af3d5ffbf80"}
+{"event": "request", "path": "/api/overview", "status": 200, "milliseconds": 138.162}
+{"utc": 1796318470.5047257, "event": "request", "principal": "qa-reader", "role": "reader", "path": "/api/overview", "status": 200, "request_id": "f78b93a8b42a4d238f06b7de2cfa9b06", "previous_hash": "4a210a3db2a62290d1e72fe518c7df6fe5e59e07972744b1a10e7af3d5ffbf80", "event_hash": "29d4ce42b64440cb3cd71db7bf780228cac5536118316f3f0dbfdd96afdec96f"}
+{"event": "request", "path": "/api/overview", "status": 200, "milliseconds": 102.996}
+{"utc": 1796318470.6102383, "event": "request", "principal": "qa-reader", "role": "reader", "path": "/api/overview", "status": 200, "request_id": "780eb1b3eb0f46c0ab06eb1044576081", "previous_hash": "29d4ce42b64440cb3cd71db7bf780228cac5536118316f3f0dbfdd96afdec96f", "event_hash": "3602408e74dfc4a354ec8b7d8fc5fe3624eb88d472f58abf0cc0c1e56e4c5067"}
+{"event": "request", "path": "/", "status": 200, "milliseconds": 2.873}
+{"event": "request", "path": "/assets/style.css", "status": 200, "milliseconds": 17.922}
+{"event": "request", "path": "/assets/app.js", "status": 200, "milliseconds": 15.226}
+{"event": "request", "path": "/health", "status": 200, "milliseconds": 1.558}
+{"event": "request", "path": "/api/session", "status": 200, "milliseconds": 1.063}
+{"utc": 1796318471.6035833, "event": "request", "principal": "qa-analyst", "role": "analyst", "path": "/api/session", "status": 200, "request_id": "a8cfe467e2ab4f11a71a16f04f611039", "previous_hash": "3602408e74dfc4a354ec8b7d8fc5fe3624eb88d472f58abf0cc0c1e56e4c5067", "event_hash": "a216c4a9433dcba54ed15658678e399e614defa67c0dbd331bbc521e16914d67"}
+{"event": "request", "path": "/api/research/campaign", "status": 200, "milliseconds": 19.137}
+{"utc": 1796318471.6367085, "event": "request", "principal": "qa-analyst", "role": "analyst", "path": "/api/research/campaign", "status": 200, "request_id": "19138eaf2dae4d0ba0bfdeceb1e60cc7", "previous_hash": "a216c4a9433dcba54ed15658678e399e614defa67c0dbd331bbc521e16914d67", "event_hash": "631061f14db41a97758b52ede03688b93dc860705d70bd8f1f4054658a0b6e68"}
+{"event": "request", "path": "/api/research/models", "status": 200, "milliseconds": 57.34}
+{"utc": 1796318471.676514, "event": "request", "principal": "qa-analyst", "role": "analyst", "path": "/api/research/models", "status": 200, "request_id": "16d7fa4d19ed45dfb55d77fd5b0883f9", "previous_hash": "631061f14db41a97758b52ede03688b93dc860705d70bd8f1f4054658a0b6e68", "event_hash": "7b1f4a56927f66acea6e48c326edcdb471ad2f2b0077d5ec9b85dba56e555b98"}
+{"event": "request", "path": "/api/research/campaign", "status": 200, "milliseconds": 21.811}
+{"utc": 1796318471.6973493, "event": "request", "principal": "qa-analyst", "role": "analyst", "path": "/api/research/campaign", "status": 200, "request_id": "a72fa23343ad4cc085130bc6b216d936", "previous_hash": "7b1f4a56927f66acea6e48c326edcdb471ad2f2b0077d5ec9b85dba56e555b98", "event_hash": "4d2221a5a974595d57dca394abb457f79204e0b2175b2683627f499acb434d73"}
+{"event": "request", "path": "/api/research/models", "status": 200, "milliseconds": 48.434}
+{"utc": 1796318471.7283998, "event": "request", "principal": "qa-analyst", "role": "analyst", "path": "/api/research/models", "status": 200, "request_id": "4b663d6fcc99464cbe1ce215c39aa4af", "previous_hash": "4d2221a5a974595d57dca394abb457f79204e0b2175b2683627f499acb434d73", "event_hash": "6d6e73341ab48857cc6416c31f12d02fdf91542a2b0075e5dfe51cff845f056b"}
+{"event": "request", "path": "/api/overview", "status": 200, "milliseconds": 144.165}
+{"utc": 1796318471.7603815, "event": "request", "principal": "qa-analyst", "role": "analyst", "path": "/api/overview", "status": 200, "request_id": "155b0c94a5f44127ad0686dcdf02b97f", "previous_hash": "6d6e73341ab48857cc6416c31f12d02fdf91542a2b0075e5dfe51cff845f056b", "event_hash": "6f883e4c7afbee3a33c266fd66f90bcc6c126e875d895beafd55491d69c1b904"}
+{"event": "request", "path": "/api/overview", "status": 200, "milliseconds": 112.786}
+{"utc": 1796318471.8759615, "event": "request", "principal": "qa-analyst", "role": "analyst", "path": "/api/overview", "status": 200, "request_id": "b60e12e806d243d8b7f383817cd6c613", "previous_hash": "6f883e4c7afbee3a33c266fd66f90bcc6c126e875d895beafd55491d69c1b904", "event_hash": "3effa1d3e6d01b9a46687e5e713c48f456a4abd55de5aeae196b2c8146c10d6e"}
+{"event": "request", "path": "/api/research/campaign", "status": 200, "milliseconds": 15.663}
+{"utc": 1796318472.297535, "event": "request", "principal": "qa-analyst", "role": "analyst", "path": "/api/research/campaign", "status": 200, "request_id": "3eef2104b368416f8acbdade21334645", "previous_hash": "3effa1d3e6d01b9a46687e5e713c48f456a4abd55de5aeae196b2c8146c10d6e", "event_hash": "291aeae4f5d11b8c0273be9ad49e68ac1cfa4e521875c1f6cafdd5803d92aed2"}
+{"event": "request", "path": "/api/targeting", "status": 200, "milliseconds": 82.993}
+{"utc": 1796318472.4020193, "event": "request", "principal": "qa-analyst", "role": "analyst", "path": "/api/targeting", "status": 200, "request_id": "478b06dae6c046069749a946176be8ce", "previous_hash": "291aeae4f5d11b8c0273be9ad49e68ac1cfa4e521875c1f6cafdd5803d92aed2", "event_hash": "ebfedb62af5612921304600394c6af5b3a63a36cb0aa8121d9b677c7b3cf8518"}

@@ -1,0 +1,6 @@
+{
+  "directory": "external/bank/models/segment_rate",
+  "system_sha256": "7c32cec831891083a15b39cd00966dddff3c6d2034976bc4cbe27b75cf609972",
+  "format": "heuristic",
+  "max_abs_reconstruction_error": 0.0
+}

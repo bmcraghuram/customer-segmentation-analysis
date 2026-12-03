@@ -1,0 +1,30 @@
+{
+  "dataset": "bank",
+  "pre_cap_development_n": 36169,
+  "bounded_development_n": 4000,
+  "test_n": 9042,
+  "purged_training_overlap_or_duplicates": 0,
+  "excluded_fields": [
+    "y",
+    "duration",
+    "campaign",
+    "contact",
+    "day",
+    "month"
+  ],
+  "same_profile_partition_overlap": 0,
+  "semantics": "term-deposit subscription",
+  "all_columns": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "balance",
+    "housing",
+    "loan",
+    "pdays",
+    "previous",
+    "poutcome"
+  ]
+}

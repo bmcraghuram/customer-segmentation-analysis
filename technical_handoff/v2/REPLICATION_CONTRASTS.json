@@ -1,0 +1,22 @@
+[
+  {
+    "dataset": "bank",
+    "contrast": "hard hybrid minus direct logistic AP",
+    "scope": "descriptive replication, distinct outcomes",
+    "difference": -0.0004763371244997372,
+    "lower": -0.006808375403569091,
+    "upper": 0.006016007316789823,
+    "draws": 1000,
+    "unit": "primary-covariate group"
+  },
+  {
+    "dataset": "coil",
+    "contrast": "hard hybrid minus direct logistic AP",
+    "scope": "descriptive replication, distinct outcomes",
+    "difference": -9.584350315888779e-05,
+    "lower": -0.002522824803207048,
+    "upper": 0.002201777531741896,
+    "draws": 1000,
+    "unit": "primary-covariate group"
+  }
+]

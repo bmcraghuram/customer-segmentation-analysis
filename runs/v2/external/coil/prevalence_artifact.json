@@ -1,0 +1,6 @@
+{
+  "directory": "external/coil/models/prevalence",
+  "system_sha256": "66903f48cbd54c5eee2f0894a78c42b10d3980e464b45dbac0e918e05a1f888f",
+  "format": "heuristic",
+  "max_abs_reconstruction_error": 0.0
+}

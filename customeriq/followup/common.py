@@ -19,6 +19,7 @@ def snapshot():
 def verify_preservation():
     baseline=snapshot();bad=[p for p,v in baseline['files'].items() if not (ROOT/p).exists() or sha(ROOT/p)!=v]
     result={'status':'passed' if not bad else 'failed','checked_files':len(baseline['files']),'mismatches':bad}
-    dump(DOC/'V1_PRESERVATION.json',result)
+    path=DOC/'V1_PRESERVATION.json'
+    if not path.exists() or read(path)!=result:dump(path,result)
     if bad:raise RuntimeError('Frozen evidence modified: '+str(bad))
     return result

@@ -16,3 +16,6 @@ runs/*.duckdb*
 runs/**/*.duckdb*
 *.log
 .browser/
+runs/v2/data/
+runs/v2/tabpfn_cache/
+runs/v2/tabpfn_benchmark/**/*.lock

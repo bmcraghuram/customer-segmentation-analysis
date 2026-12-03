@@ -1,0 +1,6 @@
+{
+  "directory": "external/bank/models/hybrid_hard",
+  "system_sha256": "ae93714d09aee8a3d501288c6944b738b3645e43b969a7e175462324150d5c85",
+  "format": "linear",
+  "max_abs_reconstruction_error": 0.0
+}

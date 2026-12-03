@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "name": "TabM",
+  "config": 0,
+  "seed": 17,
+  "base_rate": 0.11659893716786496,
+  "representation": {
+    "generic": true,
+    "numeric": [
+      "age",
+      "balance",
+      "pdays",
+      "previous"
+    ],
+    "categories": {
+      "job": [
+        "admin.",
+        "blue-collar",
+        "entrepreneur",
+        "housemaid",
+        "management",
+        "retired",
+        "self-employed",
+        "services",
+        "student",
+        "technician",
+        "unemployed"
+      ],
+      "marital": [
+        "divorced",
+        "married",
+        "single"
+      ],
+      "education": [
+        "primary",
+        "secondary",
+        "tertiary"
+      ],
+      "default": [
+        "no",
+        "yes"
+      ],
+      "housing": [
+        "no",
+        "yes"
+      ],
+      "loan": [
+        "no",
+        "yes"
+      ],
+      "poutcome": [
+        "failure",
+        "other",
+        "success"
+      ]
+    },
+    "columns": [
+      "age",
+      "job",
+      "marital",
+      "education",
+      "default",
+      "balance",
+      "housing",
+      "loan",
+      "pdays",
+      "previous",
+      "poutcome"
+    ],
+    "medians": [
+      39.0,
+      466.0,
+      -1.0,
+      0.0
+    ],
+    "center": [
+      40.989684276336355,
+      1233.1181619256017,
+      41.72585182869647,
+      0.5714285714285714
+    ],
+    "scale": [
+      10.570838457266657,
+      2429.8381428049265,
+      103.67507700389822,
+      1.8569865517217883
+    ]
+  },
+  "original_representation": null,
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1"
+  },
+  "files": {
+    "weights.safetensors": "3b6d0acb679526e6c3bef2dd85c828982885d95dd0f363d33a3683cf2d90025c"
+  },
+  "format": "torch",
+  "architecture": "TabM",
+  "input_dim": 30,
+  "weights": "weights.safetensors"
+}

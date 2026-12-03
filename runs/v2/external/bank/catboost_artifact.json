@@ -1,0 +1,6 @@
+{
+  "directory": "external/bank/models/catboost",
+  "system_sha256": "d3fa92a2cad88e8b85d57ba32e03e1e14663e25b2a36e9df91cc946c8cbed5d4",
+  "format": "catboost",
+  "max_abs_reconstruction_error": 1.1102230246251565e-16
+}

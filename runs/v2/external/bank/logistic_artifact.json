@@ -1,0 +1,6 @@
+{
+  "directory": "external/bank/models/logistic",
+  "system_sha256": "45ccd35f1d4c9745349f2d254a4173928b14662e74c84014c7a62d055311cbe7",
+  "format": "linear",
+  "max_abs_reconstruction_error": 0.0
+}

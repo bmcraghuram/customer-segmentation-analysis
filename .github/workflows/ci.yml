@@ -23,4 +23,7 @@ jobs:
         if: always()
         with:
           name: verification
-          path: technical_handoff/APPLICATION_TEST_RESULTS.json
+          path: |
+            technical_handoff/v2/APPLICATION_TEST_RESULTS.json
+            technical_handoff/v2/FINAL_VALIDATION_REPORT.md
+            technical_handoff/v2/V1_PRESERVATION.json

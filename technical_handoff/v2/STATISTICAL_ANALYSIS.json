@@ -1,0 +1,57 @@
+{
+  "original_holdout_analysis": "exploratory",
+  "replication_contrasts": [
+    {
+      "dataset": "bank",
+      "contrast": "hard hybrid minus direct logistic AP",
+      "scope": "descriptive replication, distinct outcomes",
+      "difference": -0.0004763371244997372,
+      "lower": -0.006808375403569091,
+      "upper": 0.006016007316789823,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    {
+      "dataset": "coil",
+      "contrast": "hard hybrid minus direct logistic AP",
+      "scope": "descriptive replication, distinct outcomes",
+      "difference": -9.584350315888779e-05,
+      "lower": -0.002522824803207048,
+      "upper": 0.002201777531741896,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    }
+  ],
+  "cohort_contrasts_file": "SENSITIVITY_PAIRED_CONTRASTS.csv",
+  "targeting_bootstrap_file": "TARGETING_UNCERTAINTY.csv",
+  "bootstrap_unit": "identical primary predictor profile group",
+  "draws": 1000,
+  "seed_policy": "report each seed separately; no repeated-customer pseudo-replication",
+  "multiple_comparisons": "All follow-up intervals descriptive/exploratory; no new confirmatory significance declarations",
+  "exact_solver_cases": 27,
+  "greedy_suboptimal_cases": 8,
+  "maximum_greedy_relative_gap": 0.08683766403348477,
+  "conditional_foundation_contrasts": [
+    {
+      "dataset": "marketing",
+      "contrast": "official TabPFN minus logistic AP",
+      "scope": "exploratory conditional comparison; one prediction per customer/group, not seed pooling",
+      "difference": 0.06233169387148774,
+      "lower": -0.017204962048382774,
+      "upper": 0.13276222483353822,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    {
+      "dataset": "marketing",
+      "contrast": "official TabPFN minus catboost AP",
+      "scope": "exploratory conditional comparison; one prediction per customer/group, not seed pooling",
+      "difference": 0.047021288903661085,
+      "lower": -0.030854781354310093,
+      "upper": 0.1017280223450448,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    }
+  ],
+  "conditional_foundation_scope": "Predeclared conditional comparison executed after initial holdout inspection; exploratory, original selections unchanged"
+}

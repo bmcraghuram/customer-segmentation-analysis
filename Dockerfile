@@ -1,5 +1,6 @@
 FROM python:3.14-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 CUSTOMERIQ_ROOT=/app OMP_NUM_THREADS=2 MKL_NUM_THREADS=2
+ENV CUSTOMERIQ_MODE=production
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*
 COPY pyproject.toml README.md LICENSE ./

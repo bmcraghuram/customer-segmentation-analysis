@@ -1,0 +1,6 @@
+{
+  "additional_conflict_quarantine_rows": 38,
+  "positive_outcomes_in_additional_quarantine": 19,
+  "quarantined_response_rate": 0.5,
+  "interpretation": "The consistency rule uses outcomes to condition inclusion. Equal predictors can legitimately have different outcomes. Same-panel paired policy contrasts estimate descriptive sensitivity, not a causal selection-bias effect. Exact duplicate removal also changes observation weights."
+}

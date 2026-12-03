@@ -1,0 +1,22 @@
+[
+  {
+    "dataset": "marketing",
+    "contrast": "official TabPFN minus logistic AP",
+    "scope": "exploratory conditional comparison; one prediction per customer/group, not seed pooling",
+    "difference": 0.06233169387148774,
+    "lower": -0.017204962048382774,
+    "upper": 0.13276222483353822,
+    "draws": 1000,
+    "unit": "primary-covariate group"
+  },
+  {
+    "dataset": "marketing",
+    "contrast": "official TabPFN minus catboost AP",
+    "scope": "exploratory conditional comparison; one prediction per customer/group, not seed pooling",
+    "difference": 0.047021288903661085,
+    "lower": -0.030854781354310093,
+    "upper": 0.1017280223450448,
+    "draws": 1000,
+    "unit": "primary-covariate group"
+  }
+]

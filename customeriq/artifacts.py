@@ -13,7 +13,7 @@ from .models import System
 from .neural import TorchBinary
 from .config import RUN
 
-def export(system,directory):
+def export(system,directory,root=RUN):
     directory=Path(directory);directory.mkdir(parents=True,exist_ok=True)
     m=system.model
     meta={"version":1,"name":system.name,"config":system.config,"seed":system.seed,"base_rate":system.base_rate,
@@ -62,6 +62,14 @@ def export(system,directory):
         meta.update(format="tabnet_dreamquark",input_dim=m.input_dim,output_dim=m.output_dim,weights=filename)
         meta["files"][filename]=sha(directory/filename)
     elif system.name=="RealMLP":
+        if root!=RUN:
+            from .realmlp_graph import export_graph
+            graph_sha=export_graph(m.alg_interface_.model.model,directory)
+            meta.update(format='realmlp_graph',graph='graph.json',graph_sha256=graph_sha)
+            meta['files']['graph.json']=graph_sha
+            meta['files']['weights.safetensors']=sha(directory/'weights.safetensors')
+            dump(directory/'system.json',meta)
+            return {'directory':directory.relative_to(root).as_posix(),'system_sha256':sha(directory/'system.json'),'format':meta['format']}
         # pytabkit object graph is not exported using executable serialization.
         from safetensors.torch import save_file
         network=m.alg_interface_.model
@@ -71,7 +79,7 @@ def export(system,directory):
         meta.update(format="research_only",weights=filename,state_tensor_shapes={k:list(v.shape) for k,v in network.state_dict().items()},reason="Official fitted object has no implemented data-only reconstruction adapter; learned tensors saved safely; saved predictions remain auditable")
     else:raise ValueError(f"Unsupported export {system.name}")
     dump(directory/"system.json",meta)
-    return {"directory":directory.relative_to(RUN).as_posix(),"system_sha256":sha(directory/"system.json"),"format":meta["format"]}
+    return {"directory":directory.relative_to(root).as_posix(),"system_sha256":sha(directory/"system.json"),"format":meta["format"]}
 
 def tree_predict(tree,x,hist=False):
     idx=np.zeros(len(x),dtype=int)
@@ -98,7 +106,10 @@ class PortableSystem:
             # Fixed local relative filenames; traversal and nested paths rejected.
             if Path(filename).name!=filename:raise ValueError("Unsafe artifact path")
             if sha(self.directory/filename)!=fingerprint:raise ValueError("Artifact checksum mismatch")
-        self.rep=Representation.restore(s["representation"])
+        if s['representation'].get('generic'):
+            from .followup.tabular import TabularRepresentation
+            self.rep=TabularRepresentation.restore(s['representation'])
+        else:self.rep=Representation.restore(s["representation"])
         self.original=Representation.restore(s["original_representation"]) if s["original_representation"] else None
         self.model=None
         kind=s["format"]
@@ -125,6 +136,9 @@ class PortableSystem:
             self.model.input_dim=s["input_dim"];self.model.output_dim=s["output_dim"]
             self.model._set_network();self.model.network.load_state_dict(load_file(str(self.directory/s["weights"])));self.model.classes_=np.array([0,1])
         elif kind=="research_only":raise ValueError(s["reason"])
+        elif kind=='realmlp_graph':
+            from .realmlp_graph import RealMLPGraph
+            self.model=RealMLPGraph(self.directory,s['graph_sha256'])
 
     def cluster(self,x):
         c=self.s["cluster"]

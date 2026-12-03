@@ -1,0 +1,71 @@
+{
+  "dataset": "coil",
+  "winner": "catboost",
+  "eligible": [
+    {
+      "model": "prevalence",
+      "mean_development_ap": 0.060249882560595165,
+      "mean_development_brier": 0.056619928065942765,
+      "mean_fit_seconds": 0.7519067500009745
+    },
+    {
+      "model": "logistic",
+      "mean_development_ap": 0.1606272718374916,
+      "mean_development_brier": 0.05484910365929225,
+      "mean_fit_seconds": 1.1113880666719826
+    },
+    {
+      "model": "hist_boost",
+      "mean_development_ap": 0.1576682805661643,
+      "mean_development_brier": 0.05449220213478589,
+      "mean_fit_seconds": 1.7456073499973475
+    },
+    {
+      "model": "catboost",
+      "mean_development_ap": 0.18565611506874072,
+      "mean_development_brier": 0.05329218280722531,
+      "mean_fit_seconds": 1.4455903333388658
+    },
+    {
+      "model": "TabM",
+      "mean_development_ap": 0.15702586804867458,
+      "mean_development_brier": 0.054317757402876206,
+      "mean_fit_seconds": 4.184651766661166
+    },
+    {
+      "model": "FTTransformer",
+      "mean_development_ap": 0.16953718944376542,
+      "mean_development_brier": 0.054655459552309216,
+      "mean_fit_seconds": 124.0800893666601
+    },
+    {
+      "model": "RealMLP",
+      "mean_development_ap": 0.1189850229821397,
+      "mean_development_brier": 0.0600986610886311,
+      "mean_fit_seconds": 11.935771200000696
+    },
+    {
+      "model": "segment_rate",
+      "mean_development_ap": 0.08025139515814532,
+      "mean_development_brier": 0.05606441751698913,
+      "mean_fit_seconds": 0.9720618499995908
+    },
+    {
+      "model": "hybrid_hard",
+      "mean_development_ap": 0.16006969031467114,
+      "mean_development_brier": 0.054912936840085046,
+      "mean_fit_seconds": 0.9629851166537264
+    },
+    {
+      "model": "hybrid_soft",
+      "mean_development_ap": 0.1618501052461808,
+      "mean_development_brier": 0.054802083230963854,
+      "mean_fit_seconds": 0.8772944499942241
+    }
+  ],
+  "protocol_sha256": "35e199e7e609509ce6430b98285507f81961872bc4e2e84efd303f5bda5f98b1",
+  "splits_sha256": "6774f1e401fc181de19c042123521dc7db42d357c980d6173820a2e902a80e21",
+  "calibration": "platt_from_seed17_oof",
+  "threshold": 0.5,
+  "created_utc": "2026-12-03T16:26:45.220645+00:00"
+}

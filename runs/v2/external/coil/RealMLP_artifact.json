@@ -1,0 +1,6 @@
+{
+  "directory": "external/coil/models/RealMLP",
+  "system_sha256": "d20cd075182c4540e19b4bda9a48ee0a0cd6cd3c51796f43a4619230dbd748a6",
+  "format": "realmlp_graph",
+  "max_abs_reconstruction_error": 2.60770320892334e-08
+}

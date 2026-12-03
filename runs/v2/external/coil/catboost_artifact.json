@@ -1,0 +1,6 @@
+{
+  "directory": "external/coil/models/catboost",
+  "system_sha256": "0cdd9107ff858df8308f9509291803351d911daac167e4b08b70f852bce74300",
+  "format": "catboost",
+  "max_abs_reconstruction_error": 8.326672684688674e-17
+}

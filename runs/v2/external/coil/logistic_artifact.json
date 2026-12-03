@@ -1,0 +1,6 @@
+{
+  "directory": "external/coil/models/logistic",
+  "system_sha256": "a217ee210947cd02ea38d40889a319294c3ec23c3a0808021be1014aa4d7cc2f",
+  "format": "linear",
+  "max_abs_reconstruction_error": 0.0
+}

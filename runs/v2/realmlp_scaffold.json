@@ -1,0 +1,412 @@
+[
+  {
+    "path": "",
+    "type": "SequentialLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.0",
+    "type": "ConcatParallelLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.0.layers.0",
+    "type": "SequentialLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.0.layers.0.tfms.0",
+    "type": "FilterTensorsLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "hp_manager": null,
+      "exclude_keys": null,
+      "include_keys": [
+        "x_cont"
+      ]
+    }
+  },
+  {
+    "path": "tfms.0.layers.0.tfms.1",
+    "type": "SequentialLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.0.layers.0.tfms.1.tfms.0",
+    "type": "RenameTensorLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "hp_manager": null,
+      "old_name": "x_one_hot",
+      "new_name": "x_cont"
+    }
+  },
+  {
+    "path": "tfms.0.layers.0.tfms.1.tfms.1",
+    "type": "BiasLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "factor": 1.0
+    }
+  },
+  {
+    "path": "tfms.0.layers.0.tfms.1.tfms.2",
+    "type": "ScaleLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.0.layers.0.tfms.1.tfms.3",
+    "type": "FunctionLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "function": "smooth_clip_func",
+      "function_kwargs": {
+        "max_abs_value": 3.0
+      }
+    }
+  },
+  {
+    "path": "tfms.0.layers.0.tfms.2",
+    "type": "PLREmbeddingsLayerCosBias",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "hp_manager": null,
+      "plr_act_name": "linear",
+      "plr_use_densenet": true
+    }
+  },
+  {
+    "path": "tfms.0.layers.1",
+    "type": "SequentialLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.0.layers.1.tfms.0",
+    "type": "FilterTensorsLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "hp_manager": null,
+      "include_keys": null,
+      "exclude_keys": [
+        "x_cont"
+      ]
+    }
+  },
+  {
+    "path": "tfms.0.layers.1.tfms.1",
+    "type": "SequentialLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.0.layers.1.tfms.1.tfms.0",
+    "type": "RenameTensorLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "hp_manager": null,
+      "old_name": "x_one_hot",
+      "new_name": "x_cont"
+    }
+  },
+  {
+    "path": "tfms.0.layers.1.tfms.1.tfms.1",
+    "type": "FunctionLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "function": "smooth_clip_func",
+      "function_kwargs": {
+        "max_abs_value": 3.0
+      }
+    }
+  },
+  {
+    "path": "tfms.1",
+    "type": "SequentialLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.1.tfms.0",
+    "type": "ToSoftLabelLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.1.tfms.1",
+    "type": "LabelSmoothingLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.2",
+    "type": "SequentialLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.2.tfms.0",
+    "type": "SequentialLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.2.tfms.0.tfms.0",
+    "type": "ScaleLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.2.tfms.0.tfms.1",
+    "type": "WeightLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "factor": 0.09805806756909202
+    }
+  },
+  {
+    "path": "tfms.2.tfms.0.tfms.2",
+    "type": "BiasLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "factor": 1.0
+    }
+  },
+  {
+    "path": "tfms.2.tfms.0.tfms.3",
+    "type": "ParametricActivationLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "function": "selu",
+      "function_kwargs": {}
+    }
+  },
+  {
+    "path": "tfms.2.tfms.0.tfms.4",
+    "type": "DropoutLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.2.tfms.1",
+    "type": "SequentialLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.2.tfms.1.tfms.0",
+    "type": "WeightLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "factor": 0.0625
+    }
+  },
+  {
+    "path": "tfms.2.tfms.1.tfms.1",
+    "type": "BiasLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "factor": 1.0
+    }
+  },
+  {
+    "path": "tfms.2.tfms.1.tfms.2",
+    "type": "ParametricActivationLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "function": "selu",
+      "function_kwargs": {}
+    }
+  },
+  {
+    "path": "tfms.2.tfms.1.tfms.3",
+    "type": "DropoutLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.2.tfms.2",
+    "type": "SequentialLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.2.tfms.2.tfms.0",
+    "type": "WeightLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "factor": 0.0625
+    }
+  },
+  {
+    "path": "tfms.2.tfms.2.tfms.1",
+    "type": "BiasLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "factor": 1.0
+    }
+  },
+  {
+    "path": "tfms.2.tfms.2.tfms.2",
+    "type": "ParametricActivationLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "function": "selu",
+      "function_kwargs": {}
+    }
+  },
+  {
+    "path": "tfms.2.tfms.2.tfms.3",
+    "type": "DropoutLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.2.tfms.3",
+    "type": "SequentialLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null
+    }
+  },
+  {
+    "path": "tfms.2.tfms.3.tfms.0",
+    "type": "WeightLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "factor": 0.0625
+    }
+  },
+  {
+    "path": "tfms.2.tfms.3.tfms.1",
+    "type": "BiasLayer",
+    "attrs": {
+      "training": true,
+      "remove_keys": null,
+      "fitter": null,
+      "hp_manager": null,
+      "factor": 1.0
+    }
+  }
+]

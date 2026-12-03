@@ -1,0 +1,6 @@
+{
+  "directory": "external/coil/models/hist_boost",
+  "system_sha256": "01005cf93a425513e7fcf02dcd1ae909f0a3f4e283cffcae706006deb0ac0aa6",
+  "format": "hist_boost",
+  "max_abs_reconstruction_error": 4.440892098500626e-16
+}

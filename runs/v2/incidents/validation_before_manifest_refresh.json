@@ -1,0 +1,402 @@
+{
+  "summary": {
+    "passed": 9,
+    "failed": 1,
+    "blocked": 2,
+    "not_run": 0
+  },
+  "checks": [
+    {
+      "check": "frozen_v1_evidence",
+      "status": "passed",
+      "checked_files": 927,
+      "mismatches": []
+    },
+    {
+      "check": "v2_manifest_integrity",
+      "status": "failed",
+      "checked_files": 748,
+      "mismatches": [
+        "customeriq/followup/validate.py"
+      ]
+    },
+    {
+      "check": "preserved_realmlp_data_only_reconstruction",
+      "status": "passed",
+      "evidence": {
+        "status": "passed",
+        "tolerance": 1e-05,
+        "cases": [
+          {
+            "case": "all_customers",
+            "n": 2020,
+            "max_abs_error": 2.384185791015625e-07
+          },
+          {
+            "case": "single_customer",
+            "n": 1,
+            "max_abs_error": 0.0
+          },
+          {
+            "case": "batch_32",
+            "n": 32,
+            "max_abs_error": 1.4901161193847656e-08
+          },
+          {
+            "case": "reversed",
+            "n": 2020,
+            "max_abs_error": 2.384185791015625e-07
+          },
+          {
+            "case": "perturbed_transformed_inputs",
+            "n": 2020,
+            "max_abs_error": 1.341104507446289e-07
+          }
+        ],
+        "graph_sha256": "8ce6bf996ddb0e0b14003875c131451e2d97e1d82f2d5359496ea5193be07693",
+        "preserved_weights_sha256": "daf37e9802295967eb31a34c60fc0556f5b6744bb4c025b46688ee18beae5ee5",
+        "original_csv_max_error": 2.4860382086266952e-08,
+        "scope": "numerical pytabkit 1.8.0 architecture; original frozen weights unchanged",
+        "frozen_tensor_values_exactly_preserved": true
+      }
+    },
+    {
+      "check": "all_followup_saved_metric_recomputation",
+      "status": "passed",
+      "external_discrepancies": [],
+      "sensitivity_max_error": 0.0,
+      "metric_rows": 328
+    },
+    {
+      "check": "external_model_safe_reconstruction",
+      "status": "passed",
+      "models": [
+        {
+          "dataset": "bank",
+          "model": "prevalence",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "dataset": "bank",
+          "model": "logistic",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "dataset": "bank",
+          "model": "hist_boost",
+          "status": "passed",
+          "max_abs_error": 7.771561172376096e-16
+        },
+        {
+          "dataset": "bank",
+          "model": "catboost",
+          "status": "passed",
+          "max_abs_error": 1.1102230246251565e-16
+        },
+        {
+          "dataset": "bank",
+          "model": "TabM",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "dataset": "bank",
+          "model": "FTTransformer",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "dataset": "bank",
+          "model": "RealMLP",
+          "status": "passed",
+          "max_abs_error": 1.7881393432617188e-07
+        },
+        {
+          "dataset": "bank",
+          "model": "segment_rate",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "dataset": "bank",
+          "model": "hybrid_hard",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "dataset": "bank",
+          "model": "hybrid_soft",
+          "status": "passed",
+          "max_abs_error": 6.938893903907228e-16
+        },
+        {
+          "dataset": "coil",
+          "model": "prevalence",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "dataset": "coil",
+          "model": "logistic",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "dataset": "coil",
+          "model": "hist_boost",
+          "status": "passed",
+          "max_abs_error": 6.106226635438361e-16
+        },
+        {
+          "dataset": "coil",
+          "model": "catboost",
+          "status": "passed",
+          "max_abs_error": 2.220446049250313e-16
+        },
+        {
+          "dataset": "coil",
+          "model": "TabM",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "dataset": "coil",
+          "model": "FTTransformer",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "dataset": "coil",
+          "model": "RealMLP",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "dataset": "coil",
+          "model": "segment_rate",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "dataset": "coil",
+          "model": "hybrid_hard",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "dataset": "coil",
+          "model": "hybrid_soft",
+          "status": "passed",
+          "max_abs_error": 5.551115123125783e-17
+        }
+      ],
+      "scope": "Current environment; archived parity remains available when raw acquisition is not present"
+    },
+    {
+      "check": "source_tests",
+      "status": "passed",
+      "tests": 26,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "check": "clean_installed_wheel_tests",
+      "status": "passed",
+      "tests": 26,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "check": "secure_browser_desktop_mobile",
+      "status": "passed",
+      "evidence": {
+        "status": "passed",
+        "checks": [
+          {
+            "case": "secure_login_and_real_model_overview",
+            "status": "passed"
+          },
+          {
+            "case": "segments",
+            "status": "passed"
+          },
+          {
+            "case": "customers",
+            "status": "passed"
+          },
+          {
+            "case": "campaign",
+            "status": "passed"
+          },
+          {
+            "case": "models",
+            "status": "passed"
+          },
+          {
+            "case": "calibration",
+            "status": "passed"
+          },
+          {
+            "case": "explain",
+            "status": "passed"
+          },
+          {
+            "case": "subgroups",
+            "status": "passed"
+          },
+          {
+            "case": "drift",
+            "status": "passed"
+          },
+          {
+            "case": "batch",
+            "status": "passed"
+          },
+          {
+            "case": "history",
+            "status": "passed"
+          },
+          {
+            "case": "followup",
+            "status": "passed"
+          },
+          {
+            "case": "reader_role_navigation_and_signout",
+            "status": "passed"
+          },
+          {
+            "case": "secure_mobile_390_navigation",
+            "status": "passed"
+          }
+        ],
+        "page_errors": [],
+        "tls_note": "HTTP loopback for QA only; HTTPS enforcement separately tested in API suite; no real certificate/reverse proxy claim",
+        "credential_persistence": "page memory only",
+        "screenshots": 6
+      }
+    },
+    {
+      "check": "package_and_clean_environment",
+      "status": "passed",
+      "evidence": {
+        "status": "passed",
+        "version": "0.2.0",
+        "build_exitcode": 0,
+        "wheel_sha256": "767082745c89f07a6f3f037670d5d9fe0848b5e8b33a6230855cb74dbca4a99d",
+        "required_members": [
+          "customeriq/security.py",
+          "customeriq/realmlp_graph.py",
+          "customeriq/followup/benchmark.py",
+          "customeriq/web/app.js",
+          "customeriq/web/style.css",
+          "customeriq/web/index.html",
+          "customeriq/web/reference.html"
+        ],
+        "isolated_imports": true,
+        "checks": [
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+              "-m",
+              "pip",
+              "install",
+              "-r",
+              "C:\\Users\\RR\\customer-segmentation-analysis\\requirements-cpu.lock"
+            ],
+            "returncode": 0,
+            "status": "passed"
+          },
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+              "-m",
+              "pip",
+              "install",
+              "--no-deps",
+              "--force-reinstall",
+              "C:\\Users\\RR\\customer-segmentation-analysis\\dist\\customeriq-0.2.0-py3-none-any.whl"
+            ],
+            "returncode": 0,
+            "status": "passed"
+          },
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+              "-m",
+              "pip",
+              "check"
+            ],
+            "returncode": 0,
+            "status": "passed"
+          },
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+              "-I",
+              "-c",
+              "import customeriq; assert '.cleanenv' in customeriq.__file__; assert customeriq.__version__=='0.2.0'; from fastapi.testclient import TestClient; from customeriq.api import app; print('installed wheel',customeriq.__version__); c=TestClient(app); c.__enter__(); assert c.get('/health').status_code==200; assert c.get('/api/overview').status_code==200; c.__exit__(None,None,None)"
+            ],
+            "returncode": 0,
+            "status": "passed"
+          },
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+              "-I",
+              "-m",
+              "pytest",
+              "C:\\Users\\RR\\customer-segmentation-analysis\\tests",
+              "-q",
+              "--junitxml=C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v2\\clean_pytest.xml"
+            ],
+            "returncode": 0,
+            "status": "passed"
+          }
+        ]
+      }
+    },
+    {
+      "check": "official_tabpfn",
+      "status": "blocked",
+      "evidence": {
+        "model": "TabPFN",
+        "official_package_version": "10.3.0",
+        "checkpoint_repo": "Prior-Labs/tabpfn_3_5",
+        "checkpoint": "tabpfn-v3.5-20260909.safetensors",
+        "device": "cpu",
+        "n_estimators": 2,
+        "model_card": "https://huggingface.co/Prior-Labs/tabpfn_3_5",
+        "license": "separate noncommercial model license; human acceptance required",
+        "numerical_comparison_eligible": false,
+        "official_repository_revision": "06bf2ba35c80a92a3b9abb436b99cf49e7a0365e",
+        "checkpoint_listed": true,
+        "status": "blocked",
+        "blocker": "TabPFNLicenseError: TabPFN requires a one-time license acceptance to download model weights\nfor local inference. Your datasets stay local and are never sent to Prior\nLabs, and TabPFN works offline once the weights are downloaded.\n\nBrowser login is disabled (TABPFN_NO_BROWSER is set).\n\nSet the TABPFN_TOKEN environment variable with a valid API key\nobtained from https://ux.priorlabs.ai"
+      }
+    },
+    {
+      "check": "docker_runtime",
+      "status": "blocked",
+      "reason": "Docker executable/engine unavailable"
+    },
+    {
+      "check": "cpu_graph_latency_and_rss",
+      "status": "passed",
+      "evidence": {
+        "model": "original RealMLP reconstructed graph",
+        "batch": 128,
+        "repeats": 20,
+        "median_ms": 2.7314999897498637,
+        "p95_ms": 3.160919983929489,
+        "rss_before_bytes": 585428992,
+        "rss_after_bytes": 586252288,
+        "note": "Process RSS includes libraries and verification workload; not an exact training peak or isolated cross-model speed comparison"
+      }
+    }
+  ],
+  "utc": "2026-12-03T16:32:59.186947+00:00"
+}

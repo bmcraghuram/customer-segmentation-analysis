@@ -1,0 +1,5 @@
+policy,n,development_n,policy_test_n,response_prevalence,excluded_n,excluded_prevalence,inclusion_uses_outcome_consistency
+v1_quarantine,2020,1616,404,0.14554455445544554,220,0.18181818181818182,True
+exact_dedup_retain_conflicts,2058,1648,410,0.152089407191448,182,0.11538461538461539,False
+grouped_all_records,2240,1794,446,0.14910714285714285,0,,False
+original_cleaning,2212,1771,441,0.15054249547920434,28,0.03571428571428571,False

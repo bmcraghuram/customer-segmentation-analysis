@@ -1,0 +1,6 @@
+{
+  "directory": "external/coil/models/hybrid_hard",
+  "system_sha256": "80c914cc56e59e0614aea37cfb791195fda91bfce55e7aff93c27b23a7167800",
+  "format": "linear",
+  "max_abs_reconstruction_error": 0.0
+}

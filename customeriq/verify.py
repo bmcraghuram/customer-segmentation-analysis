@@ -18,6 +18,7 @@ from .models import System
 from .research import grouped_split
 
 def verify():
+    if (ROOT/'runs/v2/v1_preservation.json').exists():raise RuntimeError('v1 validation is archived; run customeriq.followup.validate to preserve it')
     if not (RUN/"evaluation_complete.json").exists():raise RuntimeError("Complete real-data evaluation before release verification")
     results=[]
     def record(name,status,**evidence):results.append({"check":name,"status":status,**evidence})

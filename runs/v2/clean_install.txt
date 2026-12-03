@@ -1,0 +1,148 @@
+C:\Users\RR\customer-segmentation-analysis\.cleanenv\Scripts\python.exe -m pip install -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock
+Requirement already satisfied: aiohappyeyeballs==2.7.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 2)) (2.7.1)
+Requirement already satisfied: aiohttp==3.14.5 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 3)) (3.14.5)
+Requirement already satisfied: aiosignal==1.4.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 4)) (1.4.0)
+Requirement already satisfied: annotated-doc==0.0.7 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 5)) (0.0.7)
+Requirement already satisfied: annotated-types==0.8.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 6)) (0.8.0)
+Requirement already satisfied: anyio==4.16.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 7)) (4.16.0)
+Requirement already satisfied: attrs==26.1.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 8)) (26.1.0)
+Requirement already satisfied: build==1.6.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 9)) (1.6.1)
+Requirement already satisfied: catboost==1.2.10 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 10)) (1.2.10)
+Requirement already satisfied: certifi==2026.11.20 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 11)) (2026.11.20)
+Requirement already satisfied: charset-normalizer==3.5.3 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 12)) (3.5.3)
+Requirement already satisfied: click==8.5.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 13)) (8.5.1)
+Requirement already satisfied: cloudpickle==3.1.3 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 14)) (3.1.3)
+Requirement already satisfied: colorama==0.4.6 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 15)) (0.4.6)
+Requirement already satisfied: contourpy==1.4.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 16)) (1.4.0)
+Requirement already satisfied: cycler==0.12.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 17)) (0.12.1)
+Requirement already satisfied: duckdb==2.0.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 18)) (2.0.1)
+Requirement already satisfied: einops==0.8.2 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 19)) (0.8.2)
+Requirement already satisfied: fastapi==0.165.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 20)) (0.165.1)
+Requirement already satisfied: filelock==4.3.2 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 21)) (4.3.2)
+Requirement already satisfied: fonttools==4.69.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 22)) (4.69.1)
+Requirement already satisfied: frozenlist==1.8.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 23)) (1.8.0)
+Requirement already satisfied: fsspec==2026.9.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 24)) (2026.9.0)
+Requirement already satisfied: graphviz==0.21 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 25)) (0.21)
+Requirement already satisfied: greenlet==3.5.6 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 26)) (3.5.6)
+Requirement already satisfied: h11==0.16.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 27)) (0.16.0)
+Requirement already satisfied: hf-xet==1.8.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 28)) (1.8.0)
+Requirement already satisfied: httpcore2==2.17.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 29)) (2.17.0)
+Requirement already satisfied: httpx==0.28.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 30)) (0.28.1)
+Requirement already satisfied: httpx2==2.17.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 31)) (2.17.0)
+Requirement already satisfied: huggingface-hub==2.5.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 32)) (2.5.0)
+Requirement already satisfied: idna==3.20 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 33)) (3.20)
+Requirement already satisfied: iniconfig==2.3.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 34)) (2.3.1)
+Requirement already satisfied: interpret-core==0.7.8 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 35)) (0.7.8)
+Requirement already satisfied: jinja2==3.1.6 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 36)) (3.1.6)
+Requirement already satisfied: joblib==1.6.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 37)) (1.6.0)
+Requirement already satisfied: kiwisolver==1.5.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 38)) (1.5.1)
+Requirement already satisfied: lightgbm==4.7.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 39)) (4.7.0)
+Requirement already satisfied: lightning-utilities==0.15.3 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 40)) (0.15.3)
+Requirement already satisfied: markupsafe==3.0.4 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 41)) (3.0.4)
+Requirement already satisfied: matplotlib==3.11.2 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 42)) (3.11.2)
+Requirement already satisfied: mpmath==1.3.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 43)) (1.3.0)
+Requirement already satisfied: multidict==7.2.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 44)) (7.2.1)
+Requirement already satisfied: narwhals==2.30.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 45)) (2.30.0)
+Requirement already satisfied: networkx==3.7 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 46)) (3.7)
+Requirement already satisfied: numpy==2.5.5 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 47)) (2.5.5)
+Requirement already satisfied: opentelemetry-api==1.45.3 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 48)) (1.45.3)
+Requirement already satisfied: packaging==26.4 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 49)) (26.4)
+Requirement already satisfied: pandas==3.1.2 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 50)) (3.1.2)
+Requirement already satisfied: pillow==13.0.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 51)) (13.0.0)
+Requirement already satisfied: playwright==1.65.3 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 52)) (1.65.3)
+Requirement already satisfied: plotly==7.2.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 53)) (7.2.0)
+Requirement already satisfied: pluggy==1.7.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 54)) (1.7.0)
+Requirement already satisfied: propcache==0.5.4 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 55)) (0.5.4)
+Requirement already satisfied: psutil==7.2.2 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 56)) (7.2.2)
+Requirement already satisfied: pydantic==2.14.4 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 57)) (2.14.4)
+Requirement already satisfied: pydantic-core==2.50.5 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 58)) (2.50.5)
+Requirement already satisfied: pydantic-settings==2.16.4 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 59)) (2.16.4)
+Requirement already satisfied: pydot==4.0.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 60)) (4.0.1)
+Requirement already satisfied: pygments==2.21.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 61)) (2.21.0)
+Requirement already satisfied: pyparsing==3.3.3 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 62)) (3.3.3)
+Requirement already satisfied: pyproject-hooks==1.3.3 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 63)) (1.3.3)
+Requirement already satisfied: pytabkit==1.8.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 64)) (1.8.0)
+Requirement already satisfied: pytest==9.2.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 65)) (9.2.0)
+Requirement already satisfied: python-dateutil==4.0.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 66)) (4.0.0)
+Requirement already satisfied: python-dotenv==1.2.4 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 67)) (1.2.4)
+Requirement already satisfied: python-multipart==0.0.34 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 68)) (0.0.34)
+Requirement already satisfied: pytorch-lightning==2.6.6 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 69)) (2.6.6)
+Requirement already satisfied: pytorch-tabnet==4.1.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 70)) (4.1.0)
+Requirement already satisfied: pyyaml==6.0.4 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 71)) (6.0.4)
+Requirement already satisfied: requests==2.34.2 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 72)) (2.34.2)
+Requirement already satisfied: rtdl-num-embeddings==0.0.12 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 73)) (0.0.12)
+Requirement already satisfied: rtdl-revisiting-models==0.0.2 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 74)) (0.0.2)
+Requirement already satisfied: safetensors==0.8.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 75)) (0.8.0)
+Requirement already satisfied: scikit-learn==1.9.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 76)) (1.9.1)
+Requirement already satisfied: scipy==1.18.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 77)) (1.18.1)
+Requirement already satisfied: setuptools==84.2.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 78)) (84.2.1)
+Requirement already satisfied: six==1.17.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 79)) (1.17.0)
+Requirement already satisfied: skrub==0.10.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 80)) (0.10.1)
+Requirement already satisfied: starlette==1.10.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 81)) (1.10.0)
+Requirement already satisfied: sympy==1.14.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 82)) (1.14.0)
+Requirement already satisfied: tabm==0.0.3 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 83)) (0.0.3)
+Requirement already satisfied: tabpfn==10.3.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 84)) (10.3.0)
+Requirement already satisfied: threadpoolctl==3.8.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 85)) (3.8.0)
+Requirement already satisfied: torch==2.15.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 86)) (2.15.0)
+Requirement already satisfied: torchmetrics==1.9.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 87)) (1.9.0)
+Requirement already satisfied: tqdm==4.70.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 88)) (4.70.1)
+Requirement already satisfied: truststore==0.10.5 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 89)) (0.10.5)
+Requirement already satisfied: typing-extensions==4.16.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 90)) (4.16.0)
+Requirement already satisfied: typing-inspection==0.4.5 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 91)) (0.4.5)
+Requirement already satisfied: tzdata==2026.6 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 92)) (2026.6)
+Requirement already satisfied: urllib3==2.8.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 93)) (2.8.0)
+Requirement already satisfied: uvicorn==0.55.0 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 94)) (0.55.0)
+Requirement already satisfied: xgboost==3.4.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 95)) (3.4.1)
+Requirement already satisfied: yarl==1.25.1 in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from -r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 96)) (1.25.1)
+Requirement already satisfied: httpcore==1.* in C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages (from httpx==0.28.1->-r C:\Users\RR\customer-segmentation-analysis\requirements-cpu.lock (line 30)) (1.0.9)
+
+
+[notice] A new release of pip is available: 26.2.1 -> 26.3
+[notice] To update, run: C:\Users\RR\customer-segmentation-analysis\.cleanenv\Scripts\python.exe -m pip install --upgrade pip
+
+C:\Users\RR\customer-segmentation-analysis\.cleanenv\Scripts\python.exe -m pip install --no-deps --force-reinstall C:\Users\RR\customer-segmentation-analysis\dist\customeriq-0.2.0-py3-none-any.whl
+Processing C:\Users\RR\customer-segmentation-analysis\dist\customeriq-0.2.0-py3-none-any.whl
+Installing collected packages: customeriq
+  Attempting uninstall: customeriq
+    Found existing installation: customeriq 0.2.0
+    Uninstalling customeriq-0.2.0:
+      Successfully uninstalled customeriq-0.2.0
+Successfully installed customeriq-0.2.0
+
+
+[notice] A new release of pip is available: 26.2.1 -> 26.3
+[notice] To update, run: C:\Users\RR\customer-segmentation-analysis\.cleanenv\Scripts\python.exe -m pip install --upgrade pip
+
+C:\Users\RR\customer-segmentation-analysis\.cleanenv\Scripts\python.exe -m pip check
+No broken requirements found.
+
+
+C:\Users\RR\customer-segmentation-analysis\.cleanenv\Scripts\python.exe -I -c import customeriq; assert '.cleanenv' in customeriq.__file__; assert customeriq.__version__=='0.2.0'; from fastapi.testclient import TestClient; from customeriq.api import app; print('installed wheel',customeriq.__version__); c=TestClient(app); c.__enter__(); assert c.get('/health').status_code==200; assert c.get('/api/overview').status_code==200; c.__exit__(None,None,None)
+installed wheel 0.2.0
+
+{"event": "request", "path": "/health", "status": 200, "milliseconds": 2.497}
+HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+{"event": "request", "path": "/api/overview", "status": 200, "milliseconds": 115.398}
+{"utc": 1796318503.467754, "event": "request", "principal": "local-development", "role": "admin", "path": "/api/overview", "status": 200, "request_id": "6b2f62bda01f4aae9040cb630e654fae", "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000", "event_hash": "889b7ec2673d592483629d9101ee3429520cb1d41cd50af57153c4c524e370d4"}
+HTTP Request: GET http://testserver/api/overview "HTTP/1.1 200 OK"
+
+C:\Users\RR\customer-segmentation-analysis\.cleanenv\Scripts\python.exe -I -m pytest C:\Users\RR\customer-segmentation-analysis\tests -q --junitxml=C:\Users\RR\customer-segmentation-analysis\runs\v2\clean_pytest.xml
+..........................                                               [100%]
+============================== warnings summary ===============================
+tests/test_customeriq.py::test_primary_covariates_cannot_cross_holdout
+tests/test_customeriq.py::test_frozen_audit_preserves_archived_bytes
+tests/test_followup.py::test_realmlp_safe_graph_parity_and_rejection
+  C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages\customeriq\data.py:47: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+    keys = predictor.fillna("<missing>").astype(str).agg("|".join, axis=1).map(lambda s: hashlib.sha256(s.encode()).hexdigest())
+
+tests/test_customeriq.py::test_real_model_reconstruction
+  C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages\interpret\glassbox\_ebm\_json.py:425: UserWarning: JSON formats are in beta. The JSON format may change in a future version without compatibility between releases.
+    warn(
+
+tests/test_customeriq.py::test_real_model_reconstruction
+  C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages\pytorch_tabnet\multiclass_utils.py:13: DeprecationWarning: Please import `spmatrix` from the `scipy.sparse` namespace; the `scipy.sparse.base` namespace is deprecated and will be removed in SciPy 2.0.0.
+    from scipy.sparse.base import spmatrix
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+26 passed, 5 warnings in 19.75s
+

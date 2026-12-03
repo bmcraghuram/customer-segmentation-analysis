@@ -1,0 +1,6 @@
+{
+  "directory": "external/bank/models/prevalence",
+  "system_sha256": "6d4a58e69ccb1e74436b32a8fb4fb83348d74016f61c132ca991e4237f2c0bc1",
+  "format": "heuristic",
+  "max_abs_reconstruction_error": 0.0
+}

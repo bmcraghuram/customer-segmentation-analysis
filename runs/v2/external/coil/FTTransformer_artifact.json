@@ -1,0 +1,6 @@
+{
+  "directory": "external/coil/models/FTTransformer",
+  "system_sha256": "9ce2055fd3c31b056451cc897f22da5b940e453dda46ef34ecca72844efaf8ab",
+  "format": "torch",
+  "max_abs_reconstruction_error": 0.0
+}

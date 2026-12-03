@@ -14,19 +14,29 @@ def main():
         from .research import freeze
         freeze()
     elif args.command=="segment":
+        from .config import ROOT
+        if (ROOT/'runs/v2/v1_preservation.json').exists():raise RuntimeError('v1 segmentation is archived; use follow-up studies for new work')
         from .segmentation import run
         run()
     elif args.command=="evaluate":
         from .evaluation import evaluate
         evaluate()
     elif args.command=="report":
-        from .report import report
+        from .config import ROOT
+        if (ROOT/'runs/v2/v1_preservation.json').exists():
+            from .followup.report import report
+        else:from .report import report
         report()
     elif args.command=="verify":
-        from .verify import verify
-        verify()
+        from .config import ROOT
+        if (ROOT/'runs/v2/v1_preservation.json').exists():
+            from .followup.validate import validate
+            validate()
+        else:
+            from .verify import verify
+            verify()
     else:
         import uvicorn
-        uvicorn.run("customeriq.api:app",host="127.0.0.1",port=8000)
+        uvicorn.run("customeriq.api:app",host="127.0.0.1",port=8000,access_log=False)
 
 if __name__=="__main__":main()

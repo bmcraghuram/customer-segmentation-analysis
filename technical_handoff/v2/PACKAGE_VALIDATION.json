@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "version": "0.2.0",
+  "build_exitcode": 0,
+  "wheel_sha256": "d2046b6b21a32a8ac3aa86d2d7d301dd67d8c40978e543624c92a155131d76ce",
+  "required_members": [
+    "customeriq/security.py",
+    "customeriq/realmlp_graph.py",
+    "customeriq/followup/benchmark.py",
+    "customeriq/web/app.js",
+    "customeriq/web/style.css",
+    "customeriq/web/index.html",
+    "customeriq/web/reference.html"
+  ],
+  "isolated_imports": true,
+  "checks": [
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "-r",
+        "C:\\Users\\RR\\customer-segmentation-analysis\\requirements-cpu.lock"
+      ],
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "--no-deps",
+        "--force-reinstall",
+        "C:\\Users\\RR\\customer-segmentation-analysis\\dist\\customeriq-0.2.0-py3-none-any.whl"
+      ],
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+        "-I",
+        "-c",
+        "import customeriq; assert '.cleanenv' in customeriq.__file__; assert customeriq.__version__=='0.2.0'; from fastapi.testclient import TestClient; from customeriq.api import app; print('installed wheel',customeriq.__version__); c=TestClient(app); c.__enter__(); assert c.get('/health').status_code==200; assert c.get('/api/overview').status_code==200; c.__exit__(None,None,None)"
+      ],
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+        "-I",
+        "-m",
+        "pytest",
+        "C:\\Users\\RR\\customer-segmentation-analysis\\tests",
+        "-q",
+        "--junitxml=C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v2\\clean_pytest.xml"
+      ],
+      "returncode": 0,
+      "status": "passed"
+    }
+  ]
+}

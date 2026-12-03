@@ -1,0 +1,247 @@
+running egg_info
+writing customeriq.egg-info\PKG-INFO
+writing dependency_links to customeriq.egg-info\dependency_links.txt
+writing entry points to customeriq.egg-info\entry_points.txt
+writing requirements to customeriq.egg-info\requires.txt
+writing top-level names to customeriq.egg-info\top_level.txt
+reading manifest file 'customeriq.egg-info\SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'customeriq.egg-info\SOURCES.txt'
+running sdist
+running egg_info
+writing customeriq.egg-info\PKG-INFO
+writing dependency_links to customeriq.egg-info\dependency_links.txt
+writing entry points to customeriq.egg-info\entry_points.txt
+writing requirements to customeriq.egg-info\requires.txt
+writing top-level names to customeriq.egg-info\top_level.txt
+reading manifest file 'customeriq.egg-info\SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'customeriq.egg-info\SOURCES.txt'
+running check
+creating customeriq-0.2.0
+creating customeriq-0.2.0\customeriq
+creating customeriq-0.2.0\customeriq.egg-info
+creating customeriq-0.2.0\customeriq\followup
+creating customeriq-0.2.0\customeriq\web
+creating customeriq-0.2.0\tests
+copying files to customeriq-0.2.0...
+copying LICENSE -> customeriq-0.2.0
+copying README.md -> customeriq-0.2.0
+copying pyproject.toml -> customeriq-0.2.0
+copying customeriq\__init__.py -> customeriq-0.2.0\customeriq
+copying customeriq\api.py -> customeriq-0.2.0\customeriq
+copying customeriq\artifacts.py -> customeriq-0.2.0\customeriq
+copying customeriq\calibration.py -> customeriq-0.2.0\customeriq
+copying customeriq\cli.py -> customeriq-0.2.0\customeriq
+copying customeriq\config.py -> customeriq-0.2.0\customeriq
+copying customeriq\data.py -> customeriq-0.2.0\customeriq
+copying customeriq\evaluation.py -> customeriq-0.2.0\customeriq
+copying customeriq\io.py -> customeriq-0.2.0\customeriq
+copying customeriq\metrics.py -> customeriq-0.2.0\customeriq
+copying customeriq\model_audit.py -> customeriq-0.2.0\customeriq
+copying customeriq\models.py -> customeriq-0.2.0\customeriq
+copying customeriq\neural.py -> customeriq-0.2.0\customeriq
+copying customeriq\optimization.py -> customeriq-0.2.0\customeriq
+copying customeriq\realmlp_graph.py -> customeriq-0.2.0\customeriq
+copying customeriq\report.py -> customeriq-0.2.0\customeriq
+copying customeriq\representation.py -> customeriq-0.2.0\customeriq
+copying customeriq\research.py -> customeriq-0.2.0\customeriq
+copying customeriq\security.py -> customeriq-0.2.0\customeriq
+copying customeriq\segmentation.py -> customeriq-0.2.0\customeriq
+copying customeriq\verify.py -> customeriq-0.2.0\customeriq
+copying customeriq.egg-info\PKG-INFO -> customeriq-0.2.0\customeriq.egg-info
+copying customeriq.egg-info\SOURCES.txt -> customeriq-0.2.0\customeriq.egg-info
+copying customeriq.egg-info\dependency_links.txt -> customeriq-0.2.0\customeriq.egg-info
+copying customeriq.egg-info\entry_points.txt -> customeriq-0.2.0\customeriq.egg-info
+copying customeriq.egg-info\requires.txt -> customeriq-0.2.0\customeriq.egg-info
+copying customeriq.egg-info\top_level.txt -> customeriq-0.2.0\customeriq.egg-info
+copying customeriq\followup\__init__.py -> customeriq-0.2.0\customeriq\followup
+copying customeriq\followup\acquire.py -> customeriq-0.2.0\customeriq\followup
+copying customeriq\followup\benchmark.py -> customeriq-0.2.0\customeriq\followup
+copying customeriq\followup\browser.py -> customeriq-0.2.0\customeriq\followup
+copying customeriq\followup\common.py -> customeriq-0.2.0\customeriq\followup
+copying customeriq\followup\decision.py -> customeriq-0.2.0\customeriq\followup
+copying customeriq\followup\foundation_report.py -> customeriq-0.2.0\customeriq\followup
+copying customeriq\followup\package.py -> customeriq-0.2.0\customeriq\followup
+copying customeriq\followup\realmlp.py -> customeriq-0.2.0\customeriq\followup
+copying customeriq\followup\report.py -> customeriq-0.2.0\customeriq\followup
+copying customeriq\followup\tabpfn.py -> customeriq-0.2.0\customeriq\followup
+copying customeriq\followup\tabular.py -> customeriq-0.2.0\customeriq\followup
+copying customeriq\followup\validate.py -> customeriq-0.2.0\customeriq\followup
+copying customeriq\web\app.js -> customeriq-0.2.0\customeriq\web
+copying customeriq\web\index.html -> customeriq-0.2.0\customeriq\web
+copying customeriq\web\reference.html -> customeriq-0.2.0\customeriq\web
+copying customeriq\web\style.css -> customeriq-0.2.0\customeriq\web
+copying tests\test_customeriq.py -> customeriq-0.2.0\tests
+copying tests\test_followup.py -> customeriq-0.2.0\tests
+Writing customeriq-0.2.0\setup.cfg
+Creating tar archive
+removing 'customeriq-0.2.0' (and everything under it)
+running egg_info
+writing customeriq.egg-info\PKG-INFO
+writing dependency_links to customeriq.egg-info\dependency_links.txt
+writing entry points to customeriq.egg-info\entry_points.txt
+writing requirements to customeriq.egg-info\requires.txt
+writing top-level names to customeriq.egg-info\top_level.txt
+reading manifest file 'customeriq.egg-info\SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'customeriq.egg-info\SOURCES.txt'
+running bdist_wheel
+running build
+running build_py
+creating build\lib\customeriq
+copying customeriq\api.py -> build\lib\customeriq
+copying customeriq\artifacts.py -> build\lib\customeriq
+copying customeriq\calibration.py -> build\lib\customeriq
+copying customeriq\cli.py -> build\lib\customeriq
+copying customeriq\config.py -> build\lib\customeriq
+copying customeriq\data.py -> build\lib\customeriq
+copying customeriq\evaluation.py -> build\lib\customeriq
+copying customeriq\io.py -> build\lib\customeriq
+copying customeriq\metrics.py -> build\lib\customeriq
+copying customeriq\models.py -> build\lib\customeriq
+copying customeriq\model_audit.py -> build\lib\customeriq
+copying customeriq\neural.py -> build\lib\customeriq
+copying customeriq\optimization.py -> build\lib\customeriq
+copying customeriq\realmlp_graph.py -> build\lib\customeriq
+copying customeriq\report.py -> build\lib\customeriq
+copying customeriq\representation.py -> build\lib\customeriq
+copying customeriq\research.py -> build\lib\customeriq
+copying customeriq\security.py -> build\lib\customeriq
+copying customeriq\segmentation.py -> build\lib\customeriq
+copying customeriq\verify.py -> build\lib\customeriq
+copying customeriq\__init__.py -> build\lib\customeriq
+creating build\lib\customeriq\followup
+copying customeriq\followup\acquire.py -> build\lib\customeriq\followup
+copying customeriq\followup\benchmark.py -> build\lib\customeriq\followup
+copying customeriq\followup\browser.py -> build\lib\customeriq\followup
+copying customeriq\followup\common.py -> build\lib\customeriq\followup
+copying customeriq\followup\decision.py -> build\lib\customeriq\followup
+copying customeriq\followup\foundation_report.py -> build\lib\customeriq\followup
+copying customeriq\followup\package.py -> build\lib\customeriq\followup
+copying customeriq\followup\realmlp.py -> build\lib\customeriq\followup
+copying customeriq\followup\report.py -> build\lib\customeriq\followup
+copying customeriq\followup\tabpfn.py -> build\lib\customeriq\followup
+copying customeriq\followup\tabular.py -> build\lib\customeriq\followup
+copying customeriq\followup\validate.py -> build\lib\customeriq\followup
+copying customeriq\followup\__init__.py -> build\lib\customeriq\followup
+running egg_info
+writing customeriq.egg-info\PKG-INFO
+writing dependency_links to customeriq.egg-info\dependency_links.txt
+writing entry points to customeriq.egg-info\entry_points.txt
+writing requirements to customeriq.egg-info\requires.txt
+writing top-level names to customeriq.egg-info\top_level.txt
+reading manifest file 'customeriq.egg-info\SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'customeriq.egg-info\SOURCES.txt'
+creating build\lib\customeriq\web
+copying customeriq\web\app.js -> build\lib\customeriq\web
+copying customeriq\web\index.html -> build\lib\customeriq\web
+copying customeriq\web\reference.html -> build\lib\customeriq\web
+copying customeriq\web\style.css -> build\lib\customeriq\web
+copying customeriq\web\app.js -> build\lib\customeriq\web
+copying customeriq\web\index.html -> build\lib\customeriq\web
+copying customeriq\web\reference.html -> build\lib\customeriq\web
+copying customeriq\web\style.css -> build\lib\customeriq\web
+installing to build\bdist.win-amd64\wheel
+running install
+running install_lib
+creating build\bdist.win-amd64\wheel
+creating build\bdist.win-amd64\wheel\customeriq
+copying build\lib\customeriq\api.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\artifacts.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\calibration.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\cli.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\config.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\data.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\evaluation.py -> build\bdist.win-amd64\wheel\.\customeriq
+creating build\bdist.win-amd64\wheel\customeriq\followup
+copying build\lib\customeriq\followup\acquire.py -> build\bdist.win-amd64\wheel\.\customeriq\followup
+copying build\lib\customeriq\followup\benchmark.py -> build\bdist.win-amd64\wheel\.\customeriq\followup
+copying build\lib\customeriq\followup\browser.py -> build\bdist.win-amd64\wheel\.\customeriq\followup
+copying build\lib\customeriq\followup\common.py -> build\bdist.win-amd64\wheel\.\customeriq\followup
+copying build\lib\customeriq\followup\decision.py -> build\bdist.win-amd64\wheel\.\customeriq\followup
+copying build\lib\customeriq\followup\foundation_report.py -> build\bdist.win-amd64\wheel\.\customeriq\followup
+copying build\lib\customeriq\followup\package.py -> build\bdist.win-amd64\wheel\.\customeriq\followup
+copying build\lib\customeriq\followup\realmlp.py -> build\bdist.win-amd64\wheel\.\customeriq\followup
+copying build\lib\customeriq\followup\report.py -> build\bdist.win-amd64\wheel\.\customeriq\followup
+copying build\lib\customeriq\followup\tabpfn.py -> build\bdist.win-amd64\wheel\.\customeriq\followup
+copying build\lib\customeriq\followup\tabular.py -> build\bdist.win-amd64\wheel\.\customeriq\followup
+copying build\lib\customeriq\followup\validate.py -> build\bdist.win-amd64\wheel\.\customeriq\followup
+copying build\lib\customeriq\followup\__init__.py -> build\bdist.win-amd64\wheel\.\customeriq\followup
+copying build\lib\customeriq\io.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\metrics.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\models.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\model_audit.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\neural.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\optimization.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\realmlp_graph.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\report.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\representation.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\research.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\security.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\segmentation.py -> build\bdist.win-amd64\wheel\.\customeriq
+copying build\lib\customeriq\verify.py -> build\bdist.win-amd64\wheel\.\customeriq
+creating build\bdist.win-amd64\wheel\customeriq\web
+copying build\lib\customeriq\web\app.js -> build\bdist.win-amd64\wheel\.\customeriq\web
+copying build\lib\customeriq\web\index.html -> build\bdist.win-amd64\wheel\.\customeriq\web
+copying build\lib\customeriq\web\reference.html -> build\bdist.win-amd64\wheel\.\customeriq\web
+copying build\lib\customeriq\web\style.css -> build\bdist.win-amd64\wheel\.\customeriq\web
+copying build\lib\customeriq\__init__.py -> build\bdist.win-amd64\wheel\.\customeriq
+running install_egg_info
+Copying customeriq.egg-info to build\bdist.win-amd64\wheel\.\customeriq-0.2.0-py3.14.egg-info
+running install_scripts
+creating build\bdist.win-amd64\wheel\customeriq-0.2.0.dist-info\WHEEL
+creating 'C:\\Users\\RR\\customer-segmentation-analysis\\dist\\.tmp-m3asd_01\\customeriq-0.2.0-py3-none-any.whl' and adding 'build\\bdist.win-amd64\\wheel' to it
+adding 'customeriq/__init__.py'
+adding 'customeriq/api.py'
+adding 'customeriq/artifacts.py'
+adding 'customeriq/calibration.py'
+adding 'customeriq/cli.py'
+adding 'customeriq/config.py'
+adding 'customeriq/data.py'
+adding 'customeriq/evaluation.py'
+adding 'customeriq/io.py'
+adding 'customeriq/metrics.py'
+adding 'customeriq/model_audit.py'
+adding 'customeriq/models.py'
+adding 'customeriq/neural.py'
+adding 'customeriq/optimization.py'
+adding 'customeriq/realmlp_graph.py'
+adding 'customeriq/report.py'
+adding 'customeriq/representation.py'
+adding 'customeriq/research.py'
+adding 'customeriq/security.py'
+adding 'customeriq/segmentation.py'
+adding 'customeriq/verify.py'
+adding 'customeriq/followup/__init__.py'
+adding 'customeriq/followup/acquire.py'
+adding 'customeriq/followup/benchmark.py'
+adding 'customeriq/followup/browser.py'
+adding 'customeriq/followup/common.py'
+adding 'customeriq/followup/decision.py'
+adding 'customeriq/followup/foundation_report.py'
+adding 'customeriq/followup/package.py'
+adding 'customeriq/followup/realmlp.py'
+adding 'customeriq/followup/report.py'
+adding 'customeriq/followup/tabpfn.py'
+adding 'customeriq/followup/tabular.py'
+adding 'customeriq/followup/validate.py'
+adding 'customeriq/web/app.js'
+adding 'customeriq/web/index.html'
+adding 'customeriq/web/reference.html'
+adding 'customeriq/web/style.css'
+adding 'customeriq-0.2.0.dist-info/licenses/LICENSE'
+adding 'customeriq-0.2.0.dist-info/METADATA'
+adding 'customeriq-0.2.0.dist-info/WHEEL'
+adding 'customeriq-0.2.0.dist-info/entry_points.txt'
+adding 'customeriq-0.2.0.dist-info/top_level.txt'
+adding 'customeriq-0.2.0.dist-info/RECORD'
+removing build\bdist.win-amd64\wheel
+Successfully built customeriq-0.2.0.tar.gz and customeriq-0.2.0-py3-none-any.whl
+
+* Getting build dependencies for sdist...
+* Building sdist...
+* Building wheel from sdist
+* Getting build dependencies for wheel...
+* Building wheel...

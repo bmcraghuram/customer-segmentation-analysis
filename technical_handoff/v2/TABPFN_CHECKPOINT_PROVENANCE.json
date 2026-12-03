@@ -1,0 +1,12 @@
+{
+  "official_repository": "Prior-Labs/tabpfn_3_5",
+  "revision": "06bf2ba35c80a92a3b9abb436b99cf49e7a0365e",
+  "checkpoint": "tabpfn-v3.5-20260909.safetensors",
+  "bytes": 876027932,
+  "computed_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3",
+  "published_lfs_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3",
+  "hash_matches_official": true,
+  "human_license_verified": true,
+  "cpu_sample_limit_observed": 5000,
+  "training_provenance": "Official model card states synthetic tabular tasks; not independently audited; common benchmark design overlap possible"
+}

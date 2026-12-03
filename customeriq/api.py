@@ -21,6 +21,7 @@ from .calibration import Calibrator
 from .optimization import Scenario,optimize
 from .representation import Representation
 from .metrics import drift
+from .security import Security,Principal
 
 log=logging.getLogger("customeriq");logging.basicConfig(level=logging.INFO,format="%(message)s")
 lock=threading.RLock();state={"ready":False,"error":"Research artifacts not generated"}
@@ -41,17 +42,40 @@ def initialize():
 
 @asynccontextmanager
 async def lifespan(app):
+    app.state.security=Security()
     initialize();yield;state.clear()
 
-app=FastAPI(title="CustomerIQ",version="0.1.0",description="Retrospective response intelligence; hypothetical decision scenarios.",lifespan=lifespan,docs_url=None,redoc_url=None)
+app=FastAPI(title="CustomerIQ",version="0.2.0",description="Retrospective response intelligence; hypothetical decision scenarios.",lifespan=lifespan,docs_url=None,redoc_url=None)
+
+def secured_openapi():
+    from fastapi.openapi.utils import get_openapi
+    if app.openapi_schema:return app.openapi_schema
+    schema=get_openapi(title=app.title,version=app.version,routes=app.routes)
+    schema.setdefault('components',{}).setdefault('securitySchemes',{})['BearerAuth']={'type':'http','scheme':'bearer','description':'Required in production mode; locally issued high-entropy credential. Roles enforced by middleware.'}
+    for path,operations in schema['paths'].items():
+        if path.startswith('/api/'):
+            for operation in operations.values():
+                if isinstance(operation,dict):operation['security']=[{'BearerAuth':[]}]
+    app.openapi_schema=schema;return schema
+
+app.openapi=secured_openapi
 
 @app.middleware("http")
 async def limits_and_logging(request:Request,call_next):
     start=time.perf_counter()
+    security=getattr(app.state,'security',None)
+    if security is None:return JSONResponse({'detail':'Service initialization incomplete'},503)
+    rejection=security.guard(request)
+    if rejection:
+        status,message=rejection
+        return JSONResponse({'detail':message},status,headers={'Retry-After':'60'} if status==429 else {'WWW-Authenticate':'Bearer'} if status==401 else {})
     try:
         length=int(request.headers.get("content-length","0"))
     except ValueError:return JSONResponse({"detail":"Invalid content length"},400)
-    if length>SETTINGS.upload_bytes:return JSONResponse({"detail":"Request exceeds 2 MB limit"},413)
+    if length<0:return JSONResponse({'detail':'Invalid content length'},400)
+    if length>SETTINGS.upload_bytes:
+        security.audit('request_rejected',getattr(request.state,'principal',None),request.url.path,413,request.state.request_id)
+        return JSONResponse({"detail":"Request exceeds 2 MB limit"},413)
     if request.method in ["POST","PUT","PATCH"]:
         chunks=[];size=0
         async for chunk in request.stream():
@@ -64,8 +88,15 @@ async def limits_and_logging(request:Request,call_next):
         log.error('{"event":"request_failed","error_type":"%s"}',type(exc).__name__)
         return JSONResponse({"detail":"Request could not be completed"},500)
     response.headers["X-Content-Type-Options"]="nosniff"
+    response.headers['Cache-Control']='no-store'
+    response.headers['Referrer-Policy']='no-referrer'
+    response.headers['X-Request-ID']=request.state.request_id
+    if security.production:response.headers['Strict-Transport-Security']='max-age=31536000'
     response.headers["Content-Security-Policy"]="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'"
-    log.info(json.dumps({"event":"request","path":request.url.path[:200],"status":response.status_code,"milliseconds":round((time.perf_counter()-start)*1000,3)}))
+    path='/api/customer/{redacted}' if request.url.path.startswith('/api/customer/') else request.url.path[:200]
+    log.info(json.dumps({"event":"request","path":path,"status":response.status_code,"milliseconds":round((time.perf_counter()-start)*1000,3)}))
+    if request.url.path.startswith('/api/'):
+        security.audit('request',getattr(request.state,'principal',None) or Principal('local-development','admin'),request.url.path,response.status_code,request.state.request_id)
     return response
 
 def ready():
@@ -136,7 +167,28 @@ def asset(name:str):
     return FileResponse(WEB/name)
 
 @app.get("/health")
-def health():return {"status":"ready" if state.get("ready") else "unavailable","model":state.get("name"),"version":"0.1.0"}
+def health():return {"status":"ready" if state.get("ready") else "unavailable","model":state.get("name"),"version":"0.2.0","authentication_required":app.state.security.production}
+
+@app.get('/api/session')
+def session(request:Request):
+    principal=getattr(request.state,'principal',None) or Principal('local-development','admin')
+    return {'principal':principal.identity,'role':principal.role}
+
+@app.get('/api/admin/security-status')
+def security_status():
+    sec=app.state.security
+    with sec.lock:events=dict(sec.counters)
+    return {'mode':'production' if sec.production else 'development','audit_enabled':sec.audit_path is not None,'https_required':sec.require_https,'events':events,'limiter_scope':'single worker; shared external limiter required for distributed deployment'}
+
+@app.get('/api/followup')
+def followup():
+    folder=HANDOFF/'v2'
+    def load_csv(name):
+        path=folder/name
+        if not path.exists():return []
+        df=pd.read_csv(path).replace([np.inf,-np.inf],np.nan)
+        return df.astype(object).where(pd.notnull(df),None).to_dict('records')
+    return {'cross_dataset':load_csv('CROSS_DATASET_MODEL_RESULTS.csv'),'cohort_sensitivity':load_csv('DATASET_SENSITIVITY_RESULTS.csv'),'cohorts':load_csv('COHORT_INVENTORY.csv'),'targeting_uncertainty':load_csv('TARGETING_UNCERTAINTY.csv'),'exact_optimization':load_csv('EXACT_VS_GREEDY_OPTIMIZATION.csv'),'foundation':load_csv('TABPFN_MODEL_RESULTS.csv'),'foundation_status':read(folder/'TABPFN_STATUS.json').get('status','pending') if (folder/'TABPFN_STATUS.json').exists() else 'pending','realmlp':read(folder/'REALMLP_RECONSTRUCTION.json') if (folder/'REALMLP_RECONSTRUCTION.json').exists() else {'status':'pending'},'scope':'Original holdout extensions are exploratory. Bank subscription and COIL ownership are distinct benchmark outcomes. Original deployed v1 model is preserved.'}
 
 @app.get("/api/overview")
 def overview():
@@ -194,7 +246,15 @@ async def batch(file:UploadFile=File(...)):
     content=await file.read(SETTINGS.upload_bytes+1)
     if len(content)>SETTINGS.upload_bytes:raise HTTPException(413,"CSV exceeds size limit")
     try:
-        df=pd.read_csv(io.StringIO(content.decode("utf-8-sig")),nrows=SETTINGS.batch_limit+1)
+        import csv as csv_module
+        text=content.decode('utf-8-sig')
+        if '\x00' in text:raise ValueError('NUL byte')
+        parsed=csv_module.reader(io.StringIO(text),strict=True);header=next(parsed)
+        if len(header)!=len(set(header)) or len(header)>len(BEHAVIOR+DEMOGRAPHIC):raise ValueError('Invalid header')
+        for index,row in enumerate(parsed):
+            if len(row)!=len(header):raise ValueError('Inconsistent row width')
+            if index>=SETTINGS.batch_limit:raise ValueError('Batch limit exceeded')
+        df=pd.read_csv(io.StringIO(text),nrows=SETTINGS.batch_limit+1)
         records=df.astype(object).where(pd.notnull(df),None).to_dict("records")
     except Exception:raise HTTPException(422,"Invalid UTF-8 CSV")
     return {"predictions":score_frame(validate_records(records)),"uploaded_rows":len(records),"stored":False}
