@@ -101,7 +101,7 @@ def sample(data):
 
 def test_health_and_evidence_endpoints(client):
     assert client.get('/health').json()["status"]=="ready"
-    for endpoint in ['/','/assets/app.js','/assets/style.css','/api/overview','/api/research/models','/api/monitoring','/api/explainability','/api/customers','/api/template.csv']:
+    for endpoint in ['/','/docs','/openapi.json','/assets/app.js','/assets/style.css','/api/overview','/api/research/models','/api/monitoring','/api/explainability','/api/customers','/api/template.csv']:
         assert client.get(endpoint).status_code==200,endpoint
     assert client.get('/assets/secrets').status_code==404
     assert client.get('/api/research/unknown').status_code==404
@@ -126,6 +126,8 @@ def test_invalid_inputs_and_uploads(client,sample):
     row=sample[0].copy();row['Response']=1
     assert client.post('/api/score',json={"customers":[row]}).status_code==422
     row=sample[0].copy();row['MntWines']=-1
+    assert client.post('/api/score',json={"customers":[row]}).status_code==422
+    row=sample[0].copy();row['MntWines']=True
     assert client.post('/api/score',json={"customers":[row]}).status_code==422
     assert client.post('/api/score',json={"customers":sample*668}).status_code==422
     assert client.post('/api/batch',files={"file":('evil.pkl',b'not a model','application/octet-stream')}).status_code==422

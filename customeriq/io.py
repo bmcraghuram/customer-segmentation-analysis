@@ -26,7 +26,10 @@ def dump(path, value):
 def csv(path, rows, columns=None):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    pd.DataFrame(rows, columns=columns).to_csv(path, index=False)
+    frame=pd.DataFrame(rows,columns=columns)
+    # Preserve float32 probabilities exactly in a round-trippable decimal CSV.
+    for col in frame.select_dtypes(include=["float32"]).columns:frame[col]=frame[col].astype("float64")
+    frame.to_csv(path,index=False)
 
 def read(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))

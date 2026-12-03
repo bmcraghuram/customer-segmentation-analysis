@@ -1,0 +1,23 @@
+{
+  "thresholds": {
+    "Recency": [
+      32.0,
+      65.0
+    ],
+    "purchase_frequency": [
+      7.0,
+      16.0
+    ],
+    "total_spend": [
+      109.99999999999977,
+      815.6666666666665
+    ]
+  },
+  "sum_cutoffs": [
+    2,
+    5
+  ],
+  "reverse_recency": true,
+  "status": "executed_development_only",
+  "interpretation": "operational heuristic; no campaign outcomes used to fit rules"
+}

@@ -1,0 +1,4 @@
+# Preserve exact evidence bytes (JSON/CSV/native weights) for SHA256 validation.
+# Text diffs remain enabled; only automatic line-ending conversion is disabled.
+* -text
+LICENSE text eol=crlf

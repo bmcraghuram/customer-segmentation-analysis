@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "required_handoff_files": 32,
+  "missing": [],
+  "pretest_freeze_semantics_unchanged": true,
+  "freeze_commit": "e81fa79",
+  "baseline_dataset_bytes_unchanged": true,
+  "original_capstone_content_unchanged": true,
+  "figures": {
+    "png": 10,
+    "svg": 10,
+    "pdf": 10
+  },
+  "screenshots": 8,
+  "byte_preservation_note": "gitattributes disables automatic text conversion for evidence SHA256; earlier freeze commit may differ only in CRLF serialization; parsed semantic equality explicitly verified"
+}

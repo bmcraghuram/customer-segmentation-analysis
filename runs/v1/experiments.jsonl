@@ -1,0 +1,356 @@
+{"event": "development_fit", "utc": "2026-12-03T14:44:05.368462+00:00", "name": "logistic", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.05}
+{"event": "development_fit", "utc": "2026-12-03T14:44:05.722439+00:00", "name": "logistic", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.05}
+{"event": "development_fit", "utc": "2026-12-03T14:44:06.048692+00:00", "name": "logistic", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:44:06.611589+00:00", "name": "logistic", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:44:06.915826+00:00", "name": "logistic", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:44:07.226887+00:00", "name": "logistic", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:44:07.776379+00:00", "name": "logistic", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:44:08.078441+00:00", "name": "logistic", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:44:08.385308+00:00", "name": "logistic", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:44:08.901466+00:00", "name": "logistic", "config": 1, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:44:09.211971+00:00", "name": "logistic", "config": 1, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:44:09.581646+00:00", "name": "logistic", "config": 1, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.05}
+{"event": "development_fit", "utc": "2026-12-03T14:44:10.132201+00:00", "name": "logistic", "config": 1, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:44:10.446514+00:00", "name": "logistic", "config": 1, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:44:10.760255+00:00", "name": "logistic", "config": 1, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:44:11.288331+00:00", "name": "logistic", "config": 1, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.05}
+{"event": "development_fit", "utc": "2026-12-03T14:44:11.626059+00:00", "name": "logistic", "config": 1, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.05}
+{"event": "development_fit", "utc": "2026-12-03T14:44:11.967390+00:00", "name": "logistic", "config": 1, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.06}
+{"event": "development_fit", "utc": "2026-12-03T14:44:12.581476+00:00", "name": "elastic_net", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.11}
+{"event": "development_fit", "utc": "2026-12-03T14:44:12.951404+00:00", "name": "elastic_net", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.08}
+{"event": "development_fit", "utc": "2026-12-03T14:44:13.357226+00:00", "name": "elastic_net", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.12}
+{"event": "development_fit", "utc": "2026-12-03T14:44:13.972792+00:00", "name": "elastic_net", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.11}
+{"event": "development_fit", "utc": "2026-12-03T14:44:14.415049+00:00", "name": "elastic_net", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.14}
+{"event": "development_fit", "utc": "2026-12-03T14:44:14.748803+00:00", "name": "elastic_net", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.07}
+{"event": "development_fit", "utc": "2026-12-03T14:44:15.347118+00:00", "name": "elastic_net", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.12}
+{"event": "development_fit", "utc": "2026-12-03T14:44:15.675974+00:00", "name": "elastic_net", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.07}
+{"event": "development_fit", "utc": "2026-12-03T14:44:16.030229+00:00", "name": "elastic_net", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.08}
+{"event": "development_fit", "utc": "2026-12-03T14:44:16.817733+00:00", "name": "elastic_net", "config": 1, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.31}
+{"event": "development_fit", "utc": "2026-12-03T14:44:17.291772+00:00", "name": "elastic_net", "config": 1, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.21}
+{"event": "development_fit", "utc": "2026-12-03T14:44:18.199854+00:00", "name": "elastic_net", "config": 1, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.6}
+{"event": "development_fit", "utc": "2026-12-03T14:44:18.948931+00:00", "name": "elastic_net", "config": 1, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.23}
+{"event": "development_fit", "utc": "2026-12-03T14:44:19.521602+00:00", "name": "elastic_net", "config": 1, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.24}
+{"event": "development_fit", "utc": "2026-12-03T14:44:20.018376+00:00", "name": "elastic_net", "config": 1, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.2}
+{"event": "development_fit", "utc": "2026-12-03T14:44:20.940490+00:00", "name": "elastic_net", "config": 1, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.28}
+{"event": "development_fit", "utc": "2026-12-03T14:44:21.599480+00:00", "name": "elastic_net", "config": 1, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.25}
+{"event": "development_fit", "utc": "2026-12-03T14:44:22.191129+00:00", "name": "elastic_net", "config": 1, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.28}
+{"event": "development_fit", "utc": "2026-12-03T14:44:23.533511+00:00", "name": "random_forest", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.78}
+{"event": "development_fit", "utc": "2026-12-03T14:44:24.625160+00:00", "name": "random_forest", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.8}
+{"event": "development_fit", "utc": "2026-12-03T14:44:25.719447+00:00", "name": "random_forest", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.78}
+{"event": "development_fit", "utc": "2026-12-03T14:44:27.328159+00:00", "name": "random_forest", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 1.05}
+{"event": "development_fit", "utc": "2026-12-03T14:44:28.961619+00:00", "name": "random_forest", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 1.1}
+{"event": "development_fit", "utc": "2026-12-03T14:44:30.687159+00:00", "name": "random_forest", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 1.18}
+{"event": "development_fit", "utc": "2026-12-03T14:44:32.807740+00:00", "name": "random_forest", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 1.07}
+{"event": "development_fit", "utc": "2026-12-03T14:44:34.050952+00:00", "name": "random_forest", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.87}
+{"event": "development_fit", "utc": "2026-12-03T14:44:35.224645+00:00", "name": "random_forest", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.83}
+{"event": "development_fit", "utc": "2026-12-03T14:44:36.514722+00:00", "name": "random_forest", "config": 1, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.72}
+{"event": "development_fit", "utc": "2026-12-03T14:44:37.600152+00:00", "name": "random_forest", "config": 1, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.77}
+{"event": "development_fit", "utc": "2026-12-03T14:44:38.997962+00:00", "name": "random_forest", "config": 1, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.93}
+{"event": "development_fit", "utc": "2026-12-03T14:44:40.521257+00:00", "name": "random_forest", "config": 1, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.83}
+{"event": "development_fit", "utc": "2026-12-03T14:44:41.643249+00:00", "name": "random_forest", "config": 1, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.79}
+{"event": "development_fit", "utc": "2026-12-03T14:44:42.706560+00:00", "name": "random_forest", "config": 1, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.76}
+{"event": "development_fit", "utc": "2026-12-03T14:44:43.972275+00:00", "name": "random_forest", "config": 1, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.72}
+{"event": "development_fit", "utc": "2026-12-03T14:44:45.008766+00:00", "name": "random_forest", "config": 1, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.72}
+{"event": "development_fit", "utc": "2026-12-03T14:44:46.036938+00:00", "name": "random_forest", "config": 1, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.71}
+{"event": "development_fit", "utc": "2026-12-03T14:44:47.055574+00:00", "name": "extra_trees", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.47}
+{"event": "development_fit", "utc": "2026-12-03T14:44:47.809793+00:00", "name": "extra_trees", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.45}
+{"event": "development_fit", "utc": "2026-12-03T14:44:48.590492+00:00", "name": "extra_trees", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.46}
+{"event": "development_fit", "utc": "2026-12-03T14:44:49.591339+00:00", "name": "extra_trees", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.44}
+{"event": "development_fit", "utc": "2026-12-03T14:44:50.348885+00:00", "name": "extra_trees", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.45}
+{"event": "development_fit", "utc": "2026-12-03T14:44:51.102036+00:00", "name": "extra_trees", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.44}
+{"event": "development_fit", "utc": "2026-12-03T14:44:52.098347+00:00", "name": "extra_trees", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.44}
+{"event": "development_fit", "utc": "2026-12-03T14:44:53.024034+00:00", "name": "extra_trees", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.48}
+{"event": "development_fit", "utc": "2026-12-03T14:44:53.791388+00:00", "name": "extra_trees", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.46}
+{"event": "development_fit", "utc": "2026-12-03T14:44:54.727902+00:00", "name": "extra_trees", "config": 1, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.4}
+{"event": "development_fit", "utc": "2026-12-03T14:44:55.438270+00:00", "name": "extra_trees", "config": 1, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.41}
+{"event": "development_fit", "utc": "2026-12-03T14:44:56.156522+00:00", "name": "extra_trees", "config": 1, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.41}
+{"event": "development_fit", "utc": "2026-12-03T14:44:57.158651+00:00", "name": "extra_trees", "config": 1, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.41}
+{"event": "development_fit", "utc": "2026-12-03T14:44:57.881779+00:00", "name": "extra_trees", "config": 1, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.42}
+{"event": "development_fit", "utc": "2026-12-03T14:44:58.603379+00:00", "name": "extra_trees", "config": 1, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.42}
+{"event": "development_fit", "utc": "2026-12-03T14:44:59.557678+00:00", "name": "extra_trees", "config": 1, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.41}
+{"event": "development_fit", "utc": "2026-12-03T14:45:00.400951+00:00", "name": "extra_trees", "config": 1, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.54}
+{"event": "development_fit", "utc": "2026-12-03T14:45:01.616290+00:00", "name": "extra_trees", "config": 1, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.6}
+{"event": "development_fit", "utc": "2026-12-03T14:45:02.710783+00:00", "name": "hist_boost", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.21}
+{"event": "development_fit", "utc": "2026-12-03T14:45:03.273469+00:00", "name": "hist_boost", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.23}
+{"event": "development_fit", "utc": "2026-12-03T14:45:03.836513+00:00", "name": "hist_boost", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.25}
+{"event": "development_fit", "utc": "2026-12-03T14:45:04.647503+00:00", "name": "hist_boost", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.21}
+{"event": "development_fit", "utc": "2026-12-03T14:45:05.217284+00:00", "name": "hist_boost", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.24}
+{"event": "development_fit", "utc": "2026-12-03T14:45:05.857112+00:00", "name": "hist_boost", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.28}
+{"event": "development_fit", "utc": "2026-12-03T14:45:06.700346+00:00", "name": "hist_boost", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.21}
+{"event": "development_fit", "utc": "2026-12-03T14:45:07.317192+00:00", "name": "hist_boost", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.24}
+{"event": "development_fit", "utc": "2026-12-03T14:45:08.053635+00:00", "name": "hist_boost", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.29}
+{"event": "development_fit", "utc": "2026-12-03T14:45:09.071714+00:00", "name": "hist_boost", "config": 1, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.35}
+{"event": "development_fit", "utc": "2026-12-03T14:45:09.820437+00:00", "name": "hist_boost", "config": 1, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.35}
+{"event": "development_fit", "utc": "2026-12-03T14:45:10.475081+00:00", "name": "hist_boost", "config": 1, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.33}
+{"event": "development_fit", "utc": "2026-12-03T14:45:11.355138+00:00", "name": "hist_boost", "config": 1, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.32}
+{"event": "development_fit", "utc": "2026-12-03T14:45:12.012316+00:00", "name": "hist_boost", "config": 1, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.34}
+{"event": "development_fit", "utc": "2026-12-03T14:45:12.653015+00:00", "name": "hist_boost", "config": 1, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.34}
+{"event": "development_fit", "utc": "2026-12-03T14:45:13.631265+00:00", "name": "hist_boost", "config": 1, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.32}
+{"event": "development_fit", "utc": "2026-12-03T14:45:14.260756+00:00", "name": "hist_boost", "config": 1, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.34}
+{"event": "development_fit", "utc": "2026-12-03T14:45:14.906983+00:00", "name": "hist_boost", "config": 1, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.34}
+{"event": "development_fit", "utc": "2026-12-03T14:46:12.827701+00:00", "name": "xgboost", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.28}
+{"event": "development_fit", "utc": "2026-12-03T14:46:13.399674+00:00", "name": "xgboost", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.29}
+{"event": "development_fit", "utc": "2026-12-03T14:46:13.997882+00:00", "name": "xgboost", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.31}
+{"event": "development_fit", "utc": "2026-12-03T14:46:14.908496+00:00", "name": "xgboost", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.37}
+{"event": "development_fit", "utc": "2026-12-03T14:46:15.713422+00:00", "name": "xgboost", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.38}
+{"event": "development_fit", "utc": "2026-12-03T14:46:16.533431+00:00", "name": "xgboost", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.38}
+{"event": "development_fit", "utc": "2026-12-03T14:46:17.585740+00:00", "name": "xgboost", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.38}
+{"event": "development_fit", "utc": "2026-12-03T14:46:18.410373+00:00", "name": "xgboost", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.4}
+{"event": "development_fit", "utc": "2026-12-03T14:46:19.201622+00:00", "name": "xgboost", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.37}
+{"event": "development_fit", "utc": "2026-12-03T14:46:20.345807+00:00", "name": "xgboost", "config": 1, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.44}
+{"event": "development_fit", "utc": "2026-12-03T14:46:21.602464+00:00", "name": "xgboost", "config": 1, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.7}
+{"event": "development_fit", "utc": "2026-12-03T14:46:22.747540+00:00", "name": "xgboost", "config": 1, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.67}
+{"event": "development_fit", "utc": "2026-12-03T14:46:24.070158+00:00", "name": "xgboost", "config": 1, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.57}
+{"event": "development_fit", "utc": "2026-12-03T14:46:25.173338+00:00", "name": "xgboost", "config": 1, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.57}
+{"event": "development_fit", "utc": "2026-12-03T14:46:26.443785+00:00", "name": "xgboost", "config": 1, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.68}
+{"event": "development_fit", "utc": "2026-12-03T14:46:28.461146+00:00", "name": "xgboost", "config": 1, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.74}
+{"event": "development_fit", "utc": "2026-12-03T14:46:29.571165+00:00", "name": "xgboost", "config": 1, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.52}
+{"event": "development_fit", "utc": "2026-12-03T14:46:30.791027+00:00", "name": "xgboost", "config": 1, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.65}
+{"event": "development_fit", "utc": "2026-12-03T14:46:32.247547+00:00", "name": "lightgbm", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.32}
+{"event": "development_fit", "utc": "2026-12-03T14:46:33.238150+00:00", "name": "lightgbm", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.22}
+{"event": "development_fit", "utc": "2026-12-03T14:46:34.104847+00:00", "name": "lightgbm", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.19}
+{"event": "development_fit", "utc": "2026-12-03T14:46:35.343526+00:00", "name": "lightgbm", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.18}
+{"event": "development_fit", "utc": "2026-12-03T14:46:36.083659+00:00", "name": "lightgbm", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.16}
+{"event": "development_fit", "utc": "2026-12-03T14:46:36.802248+00:00", "name": "lightgbm", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.17}
+{"event": "development_fit", "utc": "2026-12-03T14:46:38.267122+00:00", "name": "lightgbm", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.22}
+{"event": "development_fit", "utc": "2026-12-03T14:46:39.202545+00:00", "name": "lightgbm", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.21}
+{"event": "development_fit", "utc": "2026-12-03T14:46:39.908592+00:00", "name": "lightgbm", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.14}
+{"event": "development_fit", "utc": "2026-12-03T14:46:41.177296+00:00", "name": "lightgbm", "config": 1, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.19}
+{"event": "development_fit", "utc": "2026-12-03T14:46:41.835704+00:00", "name": "lightgbm", "config": 1, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.16}
+{"event": "development_fit", "utc": "2026-12-03T14:46:42.629720+00:00", "name": "lightgbm", "config": 1, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.23}
+{"event": "development_fit", "utc": "2026-12-03T14:46:43.698706+00:00", "name": "lightgbm", "config": 1, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.15}
+{"event": "development_fit", "utc": "2026-12-03T14:46:44.269677+00:00", "name": "lightgbm", "config": 1, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.15}
+{"event": "development_fit", "utc": "2026-12-03T14:46:44.886315+00:00", "name": "lightgbm", "config": 1, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.15}
+{"event": "development_fit", "utc": "2026-12-03T14:46:45.847182+00:00", "name": "lightgbm", "config": 1, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.15}
+{"event": "development_fit", "utc": "2026-12-03T14:46:46.319350+00:00", "name": "lightgbm", "config": 1, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.16}
+{"event": "development_fit", "utc": "2026-12-03T14:46:46.844035+00:00", "name": "lightgbm", "config": 1, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.18}
+{"event": "development_fit", "utc": "2026-12-03T14:46:51.004849+00:00", "name": "catboost", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 3.04}
+{"event": "development_fit", "utc": "2026-12-03T14:46:51.988235+00:00", "name": "catboost", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.47}
+{"event": "development_fit", "utc": "2026-12-03T14:46:52.971519+00:00", "name": "catboost", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.46}
+{"event": "development_fit", "utc": "2026-12-03T14:46:54.486238+00:00", "name": "catboost", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.48}
+{"event": "development_fit", "utc": "2026-12-03T14:46:55.494606+00:00", "name": "catboost", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.47}
+{"event": "development_fit", "utc": "2026-12-03T14:46:56.540609+00:00", "name": "catboost", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.52}
+{"event": "development_fit", "utc": "2026-12-03T14:46:58.043301+00:00", "name": "catboost", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.49}
+{"event": "development_fit", "utc": "2026-12-03T14:46:59.112245+00:00", "name": "catboost", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.5}
+{"event": "development_fit", "utc": "2026-12-03T14:47:00.432320+00:00", "name": "catboost", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.69}
+{"event": "development_fit", "utc": "2026-12-03T14:47:02.622566+00:00", "name": "catboost", "config": 1, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.89}
+{"event": "development_fit", "utc": "2026-12-03T14:47:03.990506+00:00", "name": "catboost", "config": 1, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.88}
+{"event": "development_fit", "utc": "2026-12-03T14:47:05.266716+00:00", "name": "catboost", "config": 1, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.78}
+{"event": "development_fit", "utc": "2026-12-03T14:47:06.960092+00:00", "name": "catboost", "config": 1, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.81}
+{"event": "development_fit", "utc": "2026-12-03T14:47:08.290746+00:00", "name": "catboost", "config": 1, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.8}
+{"event": "development_fit", "utc": "2026-12-03T14:47:09.567567+00:00", "name": "catboost", "config": 1, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.76}
+{"event": "development_fit", "utc": "2026-12-03T14:47:11.355554+00:00", "name": "catboost", "config": 1, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.92}
+{"event": "development_fit", "utc": "2026-12-03T14:47:12.902663+00:00", "name": "catboost", "config": 1, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.82}
+{"event": "development_fit", "utc": "2026-12-03T14:47:14.336234+00:00", "name": "catboost", "config": 1, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.83}
+{"event": "development_fit", "utc": "2026-12-03T14:47:23.425281+00:00", "name": "ebm", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 7.99}
+{"event": "development_fit", "utc": "2026-12-03T14:47:26.151164+00:00", "name": "ebm", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 2.01}
+{"event": "development_fit", "utc": "2026-12-03T14:47:29.467900+00:00", "name": "ebm", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 2.81}
+{"event": "development_fit", "utc": "2026-12-03T14:47:32.293948+00:00", "name": "ebm", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 1.75}
+{"event": "development_fit", "utc": "2026-12-03T14:47:34.539474+00:00", "name": "ebm", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 1.71}
+{"event": "development_fit", "utc": "2026-12-03T14:47:37.968383+00:00", "name": "ebm", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 2.79}
+{"event": "development_fit", "utc": "2026-12-03T14:47:40.881814+00:00", "name": "ebm", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 1.82}
+{"event": "development_fit", "utc": "2026-12-03T14:47:43.133425+00:00", "name": "ebm", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 1.68}
+{"event": "development_fit", "utc": "2026-12-03T14:47:45.244887+00:00", "name": "ebm", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 1.52}
+{"event": "development_fit", "utc": "2026-12-03T14:47:53.133788+00:00", "name": "ebm", "config": 1, "seed": 17, "fold": 0, "status": "passed", "seconds": 6.9}
+{"event": "development_fit", "utc": "2026-12-03T14:47:57.391015+00:00", "name": "ebm", "config": 1, "seed": 17, "fold": 1, "status": "passed", "seconds": 3.97}
+{"event": "development_fit", "utc": "2026-12-03T14:48:01.781839+00:00", "name": "ebm", "config": 1, "seed": 17, "fold": 2, "status": "passed", "seconds": 4.1}
+{"event": "development_fit", "utc": "2026-12-03T14:48:06.840013+00:00", "name": "ebm", "config": 1, "seed": 43, "fold": 0, "status": "passed", "seconds": 4.55}
+{"event": "development_fit", "utc": "2026-12-03T14:48:11.106813+00:00", "name": "ebm", "config": 1, "seed": 43, "fold": 1, "status": "passed", "seconds": 3.97}
+{"event": "development_fit", "utc": "2026-12-03T14:48:16.567495+00:00", "name": "ebm", "config": 1, "seed": 43, "fold": 2, "status": "passed", "seconds": 5.18}
+{"event": "development_fit", "utc": "2026-12-03T14:48:20.656673+00:00", "name": "ebm", "config": 1, "seed": 89, "fold": 0, "status": "passed", "seconds": 3.58}
+{"event": "development_fit", "utc": "2026-12-03T14:48:24.989441+00:00", "name": "ebm", "config": 1, "seed": 89, "fold": 1, "status": "passed", "seconds": 4.05}
+{"event": "development_fit", "utc": "2026-12-03T14:48:29.009086+00:00", "name": "ebm", "config": 1, "seed": 89, "fold": 2, "status": "passed", "seconds": 3.52}
+{"event": "development_fit", "utc": "2026-12-03T14:48:44.470482+00:00", "name": "FTTransformer", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 14.95}
+{"event": "development_fit", "utc": "2026-12-03T14:48:52.223112+00:00", "name": "FTTransformer", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 7.44}
+{"event": "development_fit", "utc": "2026-12-03T14:49:00.683592+00:00", "name": "FTTransformer", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 8.15}
+{"event": "development_fit", "utc": "2026-12-03T14:49:15.272892+00:00", "name": "FTTransformer", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 13.97}
+{"event": "development_fit", "utc": "2026-12-03T14:49:27.307089+00:00", "name": "FTTransformer", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 11.73}
+{"event": "development_fit", "utc": "2026-12-03T14:49:34.994886+00:00", "name": "FTTransformer", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 7.37}
+{"event": "development_fit", "utc": "2026-12-03T14:49:50.543327+00:00", "name": "FTTransformer", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 15.0}
+{"event": "development_fit", "utc": "2026-12-03T14:50:00.337455+00:00", "name": "FTTransformer", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 9.46}
+{"event": "development_fit", "utc": "2026-12-03T14:50:10.301572+00:00", "name": "FTTransformer", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 9.61}
+{"event": "development_fit", "utc": "2026-12-03T14:50:13.494675+00:00", "name": "TabM", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 2.63}
+{"event": "development_fit", "utc": "2026-12-03T14:50:16.626786+00:00", "name": "TabM", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 2.74}
+{"event": "development_fit", "utc": "2026-12-03T14:50:19.693716+00:00", "name": "TabM", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 2.74}
+{"event": "development_fit", "utc": "2026-12-03T14:50:22.973740+00:00", "name": "TabM", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 2.59}
+{"event": "development_fit", "utc": "2026-12-03T14:50:25.566253+00:00", "name": "TabM", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 2.23}
+{"event": "development_fit", "utc": "2026-12-03T14:50:28.248545+00:00", "name": "TabM", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 2.33}
+{"event": "development_fit", "utc": "2026-12-03T14:50:31.170690+00:00", "name": "TabM", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 2.36}
+{"event": "development_fit", "utc": "2026-12-03T14:50:34.334808+00:00", "name": "TabM", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 2.84}
+{"event": "development_fit", "utc": "2026-12-03T14:50:37.819171+00:00", "name": "TabM", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 3.14}
+{"event": "development_fit", "utc": "2026-12-03T14:50:44.847561+00:00", "name": "RealMLP", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 6.23}
+{"event": "development_fit", "utc": "2026-12-03T14:50:49.219220+00:00", "name": "RealMLP", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 4.05}
+{"event": "development_fit", "utc": "2026-12-03T14:50:54.766313+00:00", "name": "RealMLP", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 4.99}
+{"event": "development_fit", "utc": "2026-12-03T14:51:01.289366+00:00", "name": "RealMLP", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 5.27}
+{"event": "development_fit", "utc": "2026-12-03T14:51:06.967700+00:00", "name": "RealMLP", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 4.89}
+{"event": "development_fit", "utc": "2026-12-03T14:51:12.174332+00:00", "name": "RealMLP", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 4.59}
+{"event": "development_fit", "utc": "2026-12-03T14:51:19.533401+00:00", "name": "RealMLP", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 6.48}
+{"event": "development_fit", "utc": "2026-12-03T14:51:26.595830+00:00", "name": "RealMLP", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 6.35}
+{"event": "development_fit", "utc": "2026-12-03T14:51:33.115192+00:00", "name": "RealMLP", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 5.8}
+{"event": "development_fit", "utc": "2026-12-03T14:56:52.206843+00:00", "name": "TabNet", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 9.36}
+{"event": "development_fit", "utc": "2026-12-03T14:56:55.830578+00:00", "name": "TabNet", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 3.29}
+{"event": "development_fit", "utc": "2026-12-03T14:57:00.272367+00:00", "name": "TabNet", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 4.11}
+{"event": "development_fit", "utc": "2026-12-03T14:57:05.658932+00:00", "name": "TabNet", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 4.8}
+{"event": "development_fit", "utc": "2026-12-03T14:57:11.517484+00:00", "name": "TabNet", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 5.56}
+{"event": "development_fit", "utc": "2026-12-03T14:57:16.064335+00:00", "name": "TabNet", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 4.21}
+{"event": "development_fit", "utc": "2026-12-03T14:57:29.066136+00:00", "name": "TabNet", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 12.07}
+{"event": "development_fit", "utc": "2026-12-03T14:57:33.661742+00:00", "name": "TabNet", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 4.13}
+{"event": "development_fit", "utc": "2026-12-03T14:57:40.026236+00:00", "name": "TabNet", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 6.02}
+{"event": "development_fit", "utc": "2026-12-03T14:57:41.956776+00:00", "name": "ResidualMLP", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 1.3}
+{"event": "development_fit", "utc": "2026-12-03T14:57:43.454730+00:00", "name": "ResidualMLP", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 1.0}
+{"event": "development_fit", "utc": "2026-12-03T14:57:44.812677+00:00", "name": "ResidualMLP", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.88}
+{"event": "development_fit", "utc": "2026-12-03T14:57:46.462218+00:00", "name": "ResidualMLP", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.85}
+{"event": "development_fit", "utc": "2026-12-03T14:57:47.737870+00:00", "name": "ResidualMLP", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.79}
+{"event": "development_fit", "utc": "2026-12-03T14:57:48.903307+00:00", "name": "ResidualMLP", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.69}
+{"event": "development_fit", "utc": "2026-12-03T14:57:50.583997+00:00", "name": "ResidualMLP", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.77}
+{"event": "development_fit", "utc": "2026-12-03T14:57:52.978925+00:00", "name": "ResidualMLP", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 1.81}
+{"event": "development_fit", "utc": "2026-12-03T14:57:54.636346+00:00", "name": "ResidualMLP", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 1.16}
+{"event": "development_fit", "utc": "2026-12-03T14:57:55.510492+00:00", "name": "prevalence", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.05}
+{"event": "development_fit", "utc": "2026-12-03T14:57:56.049040+00:00", "name": "prevalence", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:57:56.641969+00:00", "name": "prevalence", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.07}
+{"event": "development_fit", "utc": "2026-12-03T14:57:57.635511+00:00", "name": "prevalence", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.06}
+{"event": "development_fit", "utc": "2026-12-03T14:57:58.191308+00:00", "name": "prevalence", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.06}
+{"event": "development_fit", "utc": "2026-12-03T14:57:58.774345+00:00", "name": "prevalence", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.08}
+{"event": "development_fit", "utc": "2026-12-03T14:57:59.824308+00:00", "name": "prevalence", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.06}
+{"event": "development_fit", "utc": "2026-12-03T14:58:00.527440+00:00", "name": "prevalence", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.08}
+{"event": "development_fit", "utc": "2026-12-03T14:58:01.182382+00:00", "name": "prevalence", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.07}
+{"event": "development_fit", "utc": "2026-12-03T14:58:02.226384+00:00", "name": "rfm", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.05}
+{"event": "development_fit", "utc": "2026-12-03T14:58:02.842995+00:00", "name": "rfm", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.06}
+{"event": "development_fit", "utc": "2026-12-03T14:58:03.407558+00:00", "name": "rfm", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.07}
+{"event": "development_fit", "utc": "2026-12-03T14:58:04.395111+00:00", "name": "rfm", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.06}
+{"event": "development_fit", "utc": "2026-12-03T14:58:04.871901+00:00", "name": "rfm", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.05}
+{"event": "development_fit", "utc": "2026-12-03T14:58:05.316665+00:00", "name": "rfm", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:58:05.946706+00:00", "name": "rfm", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:58:06.288747+00:00", "name": "rfm", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:58:06.667683+00:00", "name": "rfm", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:58:07.397203+00:00", "name": "segment_rate", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.14}
+{"event": "development_fit", "utc": "2026-12-03T14:58:07.817118+00:00", "name": "segment_rate", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.09}
+{"event": "development_fit", "utc": "2026-12-03T14:58:08.224554+00:00", "name": "segment_rate", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.08}
+{"event": "development_fit", "utc": "2026-12-03T14:58:08.910976+00:00", "name": "segment_rate", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.1}
+{"event": "development_fit", "utc": "2026-12-03T14:58:09.326715+00:00", "name": "segment_rate", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.08}
+{"event": "development_fit", "utc": "2026-12-03T14:58:09.746088+00:00", "name": "segment_rate", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.1}
+{"event": "development_fit", "utc": "2026-12-03T14:58:10.434771+00:00", "name": "segment_rate", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.07}
+{"event": "development_fit", "utc": "2026-12-03T14:58:10.825089+00:00", "name": "segment_rate", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.07}
+{"event": "development_fit", "utc": "2026-12-03T14:58:11.222197+00:00", "name": "segment_rate", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.08}
+{"event": "development_fit", "utc": "2026-12-03T14:58:11.901341+00:00", "name": "hybrid_hard", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.09}
+{"event": "development_fit", "utc": "2026-12-03T14:58:12.317745+00:00", "name": "hybrid_hard", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.1}
+{"event": "development_fit", "utc": "2026-12-03T14:58:12.726622+00:00", "name": "hybrid_hard", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.09}
+{"event": "development_fit", "utc": "2026-12-03T14:58:13.395283+00:00", "name": "hybrid_hard", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.08}
+{"event": "development_fit", "utc": "2026-12-03T14:58:13.809657+00:00", "name": "hybrid_hard", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.08}
+{"event": "development_fit", "utc": "2026-12-03T14:58:14.258459+00:00", "name": "hybrid_hard", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.11}
+{"event": "development_fit", "utc": "2026-12-03T14:58:14.907951+00:00", "name": "hybrid_hard", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.08}
+{"event": "development_fit", "utc": "2026-12-03T14:58:15.346575+00:00", "name": "hybrid_hard", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.11}
+{"event": "development_fit", "utc": "2026-12-03T14:58:15.763718+00:00", "name": "hybrid_hard", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.08}
+{"event": "development_fit", "utc": "2026-12-03T14:58:16.413253+00:00", "name": "hybrid_soft", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.06}
+{"event": "development_fit", "utc": "2026-12-03T14:58:16.803614+00:00", "name": "hybrid_soft", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.07}
+{"event": "development_fit", "utc": "2026-12-03T14:58:17.231207+00:00", "name": "hybrid_soft", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.08}
+{"event": "development_fit", "utc": "2026-12-03T14:58:17.866007+00:00", "name": "hybrid_soft", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.07}
+{"event": "development_fit", "utc": "2026-12-03T14:58:18.273571+00:00", "name": "hybrid_soft", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.08}
+{"event": "development_fit", "utc": "2026-12-03T14:58:18.720062+00:00", "name": "hybrid_soft", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.07}
+{"event": "development_fit", "utc": "2026-12-03T14:58:19.374285+00:00", "name": "hybrid_soft", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.07}
+{"event": "development_fit", "utc": "2026-12-03T14:58:19.758926+00:00", "name": "hybrid_soft", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.07}
+{"event": "development_fit", "utc": "2026-12-03T14:58:20.135176+00:00", "name": "hybrid_soft", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.07}
+{"event": "development_fit", "utc": "2026-12-03T14:58:21.401777+00:00", "name": "hybrid_embedding", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.69}
+{"event": "development_fit", "utc": "2026-12-03T14:58:22.559791+00:00", "name": "hybrid_embedding", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.8}
+{"event": "development_fit", "utc": "2026-12-03T14:58:23.681629+00:00", "name": "hybrid_embedding", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.68}
+{"event": "development_fit", "utc": "2026-12-03T14:58:25.026224+00:00", "name": "hybrid_embedding", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.74}
+{"event": "development_fit", "utc": "2026-12-03T14:58:26.101191+00:00", "name": "hybrid_embedding", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.72}
+{"event": "development_fit", "utc": "2026-12-03T14:58:27.182211+00:00", "name": "hybrid_embedding", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.72}
+{"event": "development_fit", "utc": "2026-12-03T14:58:28.514068+00:00", "name": "hybrid_embedding", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.7}
+{"event": "development_fit", "utc": "2026-12-03T14:58:29.588508+00:00", "name": "hybrid_embedding", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.73}
+{"event": "development_fit", "utc": "2026-12-03T14:58:30.640237+00:00", "name": "hybrid_embedding", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.7}
+{"event": "development_fit", "utc": "2026-12-03T14:58:31.299154+00:00", "name": "rfm_logistic", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:58:31.662692+00:00", "name": "rfm_logistic", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:58:32.019425+00:00", "name": "rfm_logistic", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.05}
+{"event": "development_fit", "utc": "2026-12-03T14:58:32.624661+00:00", "name": "rfm_logistic", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:58:32.974225+00:00", "name": "rfm_logistic", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:58:33.325083+00:00", "name": "rfm_logistic", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:58:33.929675+00:00", "name": "rfm_logistic", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:58:34.278775+00:00", "name": "rfm_logistic", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:58:34.623555+00:00", "name": "rfm_logistic", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.04}
+{"event": "development_fit", "utc": "2026-12-03T14:58:35.306361+00:00", "name": "mixed_logistic", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.09}
+{"event": "development_fit", "utc": "2026-12-03T14:58:35.668294+00:00", "name": "mixed_logistic", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.06}
+{"event": "development_fit", "utc": "2026-12-03T14:58:36.023423+00:00", "name": "mixed_logistic", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.05}
+{"event": "development_fit", "utc": "2026-12-03T14:58:36.676091+00:00", "name": "mixed_logistic", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.05}
+{"event": "development_fit", "utc": "2026-12-03T14:58:37.027049+00:00", "name": "mixed_logistic", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.05}
+{"event": "development_fit", "utc": "2026-12-03T14:58:37.392428+00:00", "name": "mixed_logistic", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.06}
+{"event": "development_fit", "utc": "2026-12-03T14:58:38.022268+00:00", "name": "mixed_logistic", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.06}
+{"event": "development_fit", "utc": "2026-12-03T14:58:38.433067+00:00", "name": "mixed_logistic", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.06}
+{"event": "development_fit", "utc": "2026-12-03T14:58:38.783619+00:00", "name": "mixed_logistic", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.06}
+{"event": "development_fit", "utc": "2026-12-03T14:58:40.195514+00:00", "name": "ResidualMLP_weighted", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.85}
+{"event": "development_fit", "utc": "2026-12-03T14:58:41.028252+00:00", "name": "ResidualMLP_weighted", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.47}
+{"event": "development_fit", "utc": "2026-12-03T14:58:42.269460+00:00", "name": "ResidualMLP_weighted", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.89}
+{"event": "development_fit", "utc": "2026-12-03T14:58:43.764416+00:00", "name": "ResidualMLP_weighted", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.84}
+{"event": "development_fit", "utc": "2026-12-03T14:58:44.911313+00:00", "name": "ResidualMLP_weighted", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 0.8}
+{"event": "development_fit", "utc": "2026-12-03T14:58:46.122071+00:00", "name": "ResidualMLP_weighted", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 0.84}
+{"event": "development_fit", "utc": "2026-12-03T14:58:47.764898+00:00", "name": "ResidualMLP_weighted", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 1.01}
+{"event": "development_fit", "utc": "2026-12-03T14:58:49.397736+00:00", "name": "ResidualMLP_weighted", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 1.25}
+{"event": "development_fit", "utc": "2026-12-03T14:58:50.304019+00:00", "name": "ResidualMLP_weighted", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.56}
+{"event": "development_fit", "utc": "2026-12-03T14:58:52.456325+00:00", "name": "ResidualMLP_focal", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 1.53}
+{"event": "development_fit", "utc": "2026-12-03T14:58:54.407910+00:00", "name": "ResidualMLP_focal", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 1.6}
+{"event": "development_fit", "utc": "2026-12-03T14:58:56.331986+00:00", "name": "ResidualMLP_focal", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 1.57}
+{"event": "development_fit", "utc": "2026-12-03T14:58:58.346682+00:00", "name": "ResidualMLP_focal", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 1.4}
+{"event": "development_fit", "utc": "2026-12-03T14:58:59.980627+00:00", "name": "ResidualMLP_focal", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 1.27}
+{"event": "development_fit", "utc": "2026-12-03T14:59:02.075919+00:00", "name": "ResidualMLP_focal", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 1.65}
+{"event": "development_fit", "utc": "2026-12-03T14:59:04.572034+00:00", "name": "ResidualMLP_focal", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 1.87}
+{"event": "development_fit", "utc": "2026-12-03T14:59:06.720127+00:00", "name": "ResidualMLP_focal", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 1.57}
+{"event": "development_fit", "utc": "2026-12-03T14:59:08.079552+00:00", "name": "ResidualMLP_focal", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 1.02}
+{"event": "development_fit", "utc": "2026-12-03T14:59:09.525505+00:00", "name": "ResidualMLP_balanced_sampling", "config": 0, "seed": 17, "fold": 0, "status": "passed", "seconds": 0.83}
+{"event": "development_fit", "utc": "2026-12-03T14:59:10.690010+00:00", "name": "ResidualMLP_balanced_sampling", "config": 0, "seed": 17, "fold": 1, "status": "passed", "seconds": 0.71}
+{"event": "development_fit", "utc": "2026-12-03T14:59:12.121272+00:00", "name": "ResidualMLP_balanced_sampling", "config": 0, "seed": 17, "fold": 2, "status": "passed", "seconds": 0.87}
+{"event": "development_fit", "utc": "2026-12-03T14:59:14.123948+00:00", "name": "ResidualMLP_balanced_sampling", "config": 0, "seed": 43, "fold": 0, "status": "passed", "seconds": 0.97}
+{"event": "development_fit", "utc": "2026-12-03T14:59:15.730170+00:00", "name": "ResidualMLP_balanced_sampling", "config": 0, "seed": 43, "fold": 1, "status": "passed", "seconds": 1.04}
+{"event": "development_fit", "utc": "2026-12-03T14:59:17.617712+00:00", "name": "ResidualMLP_balanced_sampling", "config": 0, "seed": 43, "fold": 2, "status": "passed", "seconds": 1.28}
+{"event": "development_fit", "utc": "2026-12-03T14:59:19.328639+00:00", "name": "ResidualMLP_balanced_sampling", "config": 0, "seed": 89, "fold": 0, "status": "passed", "seconds": 0.56}
+{"event": "development_fit", "utc": "2026-12-03T14:59:20.342852+00:00", "name": "ResidualMLP_balanced_sampling", "config": 0, "seed": 89, "fold": 1, "status": "passed", "seconds": 0.6}
+{"event": "development_fit", "utc": "2026-12-03T14:59:21.105413+00:00", "name": "ResidualMLP_balanced_sampling", "config": 0, "seed": 89, "fold": 2, "status": "passed", "seconds": 0.43}
+{"event": "development_complete", "utc": "2026-12-03T14:59:22.133145+00:00", "eligible_configurations": 34, "fits": 306, "failed": 0}
+{"event": "selection_frozen", "utc": "2026-12-03T15:00:41.184396+00:00", "winner": "mixed_logistic", "config": 0, "calibration": "beta"}
+{"event": "final_fit", "utc": "2026-12-03T15:01:27.247717+00:00", "name": "mixed_logistic", "seconds": 0.04}
+{"event": "final_fit", "utc": "2026-12-03T15:01:35.104831+00:00", "name": "TabM", "seconds": 7.84}
+{"event": "final_fit", "utc": "2026-12-03T15:01:36.809170+00:00", "name": "catboost", "seconds": 1.69}
+{"event": "final_fit", "utc": "2026-12-03T15:01:37.940849+00:00", "name": "ResidualMLP_balanced_sampling", "seconds": 1.12}
+{"event": "final_fit", "utc": "2026-12-03T15:01:38.458641+00:00", "name": "xgboost", "seconds": 0.5}
+{"event": "final_fit", "utc": "2026-12-03T15:01:47.608478+00:00", "name": "ebm", "seconds": 9.01}
+{"event": "final_fit", "utc": "2026-12-03T15:01:48.743018+00:00", "name": "ResidualMLP", "seconds": 1.13}
+{"event": "final_fit", "utc": "2026-12-03T15:01:50.146089+00:00", "name": "ResidualMLP_weighted", "seconds": 1.39}
+{"event": "final_fit", "utc": "2026-12-03T15:01:50.595130+00:00", "name": "hist_boost", "seconds": 0.38}
+{"event": "final_fit", "utc": "2026-12-03T15:01:51.356993+00:00", "name": "extra_trees", "seconds": 0.6}
+{"event": "final_fit", "utc": "2026-12-03T15:01:51.483949+00:00", "name": "lightgbm", "seconds": 0.11}
+{"event": "final_fit", "utc": "2026-12-03T15:02:06.062514+00:00", "name": "FTTransformer", "seconds": 14.51}
+{"event": "final_fit", "utc": "2026-12-03T15:02:13.022780+00:00", "name": "RealMLP", "seconds": 6.95}
+{"event": "final_fit", "utc": "2026-12-03T15:02:14.191924+00:00", "name": "hybrid_embedding", "seconds": 1.16}
+{"event": "final_fit", "utc": "2026-12-03T15:02:14.232638+00:00", "name": "logistic", "seconds": 0.04}
+{"event": "final_fit", "utc": "2026-12-03T15:02:14.489212+00:00", "name": "hybrid_hard", "seconds": 0.25}
+{"event": "final_fit", "utc": "2026-12-03T15:02:14.576797+00:00", "name": "hybrid_soft", "seconds": 0.08}
+{"event": "final_fit", "utc": "2026-12-03T15:02:15.189025+00:00", "name": "elastic_net", "seconds": 0.61}
+{"event": "final_fit", "utc": "2026-12-03T15:02:17.608708+00:00", "name": "ResidualMLP_focal", "seconds": 2.41}
+{"event": "final_fit", "utc": "2026-12-03T15:02:18.887172+00:00", "name": "random_forest", "seconds": 1.14}
+{"event": "final_fit", "utc": "2026-12-03T15:02:18.918160+00:00", "name": "rfm_logistic", "seconds": 0.03}
+{"event": "final_fit", "utc": "2026-12-03T15:02:18.940386+00:00", "name": "rfm", "seconds": 0.02}
+{"event": "final_fit", "utc": "2026-12-03T15:06:18.979510+00:00", "name": "mixed_logistic", "seconds": 0.03}
+{"event": "final_fit", "utc": "2026-12-03T15:06:26.347899+00:00", "name": "TabM", "seconds": 7.35}
+{"event": "final_fit", "utc": "2026-12-03T15:06:27.807165+00:00", "name": "catboost", "seconds": 1.45}
+{"event": "final_fit", "utc": "2026-12-03T15:06:28.883125+00:00", "name": "ResidualMLP_balanced_sampling", "seconds": 1.07}
+{"event": "final_fit", "utc": "2026-12-03T15:06:29.358951+00:00", "name": "xgboost", "seconds": 0.46}
+{"event": "final_fit", "utc": "2026-12-03T15:06:37.466623+00:00", "name": "ebm", "seconds": 7.97}
+{"event": "final_fit", "utc": "2026-12-03T15:06:38.447901+00:00", "name": "ResidualMLP", "seconds": 0.97}
+{"event": "final_fit", "utc": "2026-12-03T15:06:39.803167+00:00", "name": "ResidualMLP_weighted", "seconds": 1.34}
+{"event": "final_fit", "utc": "2026-12-03T15:06:40.236868+00:00", "name": "hist_boost", "seconds": 0.37}
+{"event": "final_fit", "utc": "2026-12-03T15:06:41.029460+00:00", "name": "extra_trees", "seconds": 0.59}
+{"event": "final_fit", "utc": "2026-12-03T15:06:41.175442+00:00", "name": "lightgbm", "seconds": 0.12}
+{"event": "final_fit", "utc": "2026-12-03T15:06:56.522343+00:00", "name": "FTTransformer", "seconds": 15.29}
+{"event": "final_fit", "utc": "2026-12-03T15:07:04.139090+00:00", "name": "RealMLP", "seconds": 7.61}
+{"event": "final_fit", "utc": "2026-12-03T15:07:05.108438+00:00", "name": "hybrid_embedding", "seconds": 0.96}
+{"event": "final_fit", "utc": "2026-12-03T15:07:05.139887+00:00", "name": "logistic", "seconds": 0.03}
+{"event": "final_fit", "utc": "2026-12-03T15:07:05.400459+00:00", "name": "hybrid_hard", "seconds": 0.25}
+{"event": "final_fit", "utc": "2026-12-03T15:07:05.483813+00:00", "name": "hybrid_soft", "seconds": 0.08}
+{"event": "final_fit", "utc": "2026-12-03T15:07:06.072907+00:00", "name": "elastic_net", "seconds": 0.58}
+{"event": "final_fit", "utc": "2026-12-03T15:07:08.364255+00:00", "name": "ResidualMLP_focal", "seconds": 2.28}
+{"event": "final_fit", "utc": "2026-12-03T15:07:09.559293+00:00", "name": "random_forest", "seconds": 1.08}
+{"event": "final_fit", "utc": "2026-12-03T15:07:09.576589+00:00", "name": "rfm_logistic", "seconds": 0.01}
+{"event": "final_fit", "utc": "2026-12-03T15:07:09.589472+00:00", "name": "rfm", "seconds": 0.01}
+{"event": "final_fit", "utc": "2026-12-03T15:07:14.550721+00:00", "name": "TabNet", "seconds": 4.89}
+{"event": "final_fit", "utc": "2026-12-03T15:07:14.727014+00:00", "name": "segment_rate", "seconds": 0.16}
+{"event": "final_fit", "utc": "2026-12-03T15:07:14.761369+00:00", "name": "prevalence", "seconds": 0.02}
+{"event": "holdout_postprocessing_complete", "utc": "2026-12-03T15:09:53.222097+00:00", "winner": "mixed_logistic", "n": 404}

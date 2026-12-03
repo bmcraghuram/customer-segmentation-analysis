@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "name": "rfm",
+  "config": 0,
+  "seed": 17,
+  "base_rate": 0.14551083591331268,
+  "representation": {
+    "feature_set": "rfm",
+    "kind": "standard",
+    "category_weight": 1.0,
+    "seed": 17,
+    "numeric": [
+      "Recency",
+      "purchase_frequency",
+      "total_spend"
+    ],
+    "categories": {},
+    "medians": [
+      49.0,
+      12.0,
+      381.0
+    ],
+    "center": [
+      48.89473684210526,
+      12.485294117647058,
+      593.4334365325077
+    ],
+    "scale": [
+      28.853662008633442,
+      7.168295380327518,
+      591.2983008210196
+    ],
+    "projection": null,
+    "encoder": null,
+    "reconstruction_loss": null
+  },
+  "original_representation": null,
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1"
+  },
+  "files": {},
+  "format": "heuristic"
+}

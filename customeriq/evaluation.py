@@ -21,6 +21,8 @@ def entropy(p):
 def evaluate():
     frozen=freeze()
     if (RUN/"evaluation_complete.json").exists():raise RuntimeError("Holdout already evaluated; regenerate reports only, do not tune")
+    if (RUN/"holdout_opening.json").exists():
+        return resume_postprocessing(frozen)
     data=audit_and_split();dev=data[data.partition=="development"].reset_index(drop=True);test=data[data.partition=="holdout"].reset_index(drop=True)
     train_idx,stop_idx=grouped_split(dev,17)
     train,stop=dev.iloc[train_idx],dev.iloc[stop_idx]
@@ -129,7 +131,7 @@ def perturbations(df):
     rng=np.random.default_rng(873)
     yield "original",df.copy()
     for rate in [.1,.3,.5]:
-        x=df.copy();mask=rng.random((len(x),len(BEHAVIOR)))<rate;x.loc[:,BEHAVIOR]=x[BEHAVIOR].astype(float).mask(mask)
+        x=df.copy();mask=rng.random((len(x),len(BEHAVIOR)))<rate;x[BEHAVIOR]=x[BEHAVIOR].astype(float).mask(mask)
         yield f"MCAR_{rate}",engineer(x)
     for mechanism in ["MAR","MNAR"]:
         x=df.copy();prob=.1+.4*(df.total_spend>df.total_spend.median()).to_numpy() if mechanism=="MAR" else .1+.4*(df.MntWines>df.MntWines.median()).to_numpy()
@@ -151,7 +153,7 @@ def robustness(dev,test,systems,predictions,frozen):
     boosters=[r for r in frozen["eligible_models"] if r["name"] in ["xgboost","lightgbm","catboost","hist_boost"]]
     bestbooster=max(boosters,key=lambda r:r["mean_development_ap"])["name"]
     shortlist=list(dict.fromkeys(["logistic",bestbooster,frozen["winner"]]))
-    if "mixed_logistic" in systems:shortlist.append("mixed_logistic")
+    if "mixed_logistic" in systems and "mixed_logistic" not in shortlist:shortlist.append("mixed_logistic")
     rows=[];drifts=[]
     for shift,x in perturbations(test):
         ari=float(adjusted_rand_score(original_assignment,assign(x)))
@@ -225,3 +227,21 @@ def segment_holdout(test):
     for label in range(3):
         part=test[labels==label];rows.append({"segment":label,"n":len(part),"mean_spend":float(part.total_spend.mean()),"mean_recency":float(part.Recency.mean()),"mean_frequency":float(part.purchase_frequency.mean()),"response_rate":float(part.Response.mean()),**metrics(part.Response,p[labels==label])})
     csv(RUN/"heldout_segment_profiles.csv",rows)
+
+def resume_postprocessing(frozen):
+    """Resume software-failed postprocessing without retraining/reselecting models."""
+    if not (HANDOFF/"STATISTICAL_ANALYSIS.json").exists():raise RuntimeError("Interrupted before statistical checkpoint; inspect release, do not retune")
+    data=audit_and_split();dev=data[data.partition=="development"].reset_index(drop=True);test=data[data.partition=="holdout"].reset_index(drop=True)
+    registry=read(RUN/"registry.json");systems={};predictions={}
+    for name,entry in registry["models"].items():
+        saved=pd.read_csv(RUN/"predictions"/(name+".csv")).set_index("row_key").loc[test.row_key]
+        predictions[name]=saved.p.to_numpy()
+        if entry["format"]!="research_only":systems[name]=PortableSystem(RUN/entry["directory"],entry["system_sha256"])
+    predictions["primary_calibrated"]=pd.read_csv(RUN/"predictions"/"primary_calibrated.csv").set_index("row_key").loc[test.row_key].p.to_numpy()
+    robustness(dev,test,systems,predictions,frozen)
+    explain_and_subgroups(dev,test,systems,predictions,frozen["winner"])
+    segment_holdout(test)
+    y=test.Response.to_numpy();contrasts=["rfm_logistic","mixed_logistic","hybrid_hard","hybrid_soft","hybrid_embedding","ResidualMLP_weighted","ResidualMLP_focal","ResidualMLP_balanced_sampling"]
+    csv(HANDOFF/"ABLATION_RESULTS.csv",[{"comparison":name+" vs logistic","scope":"fixed holdout exploratory","ap_delta":float(average_precision_score(y,predictions[name])-average_precision_score(y,predictions["logistic"])),"brier_delta":float(brier_score_loss(y,predictions[name])-brier_score_loss(y,predictions["logistic"]))} for name in contrasts if name in predictions])
+    dump(RUN/"evaluation_complete.json",{"winner":frozen["winner"],"holdout_n":len(test),"models":list(registry["models"]),"completed_utc":pd.Timestamp.now(tz="UTC").isoformat(),"resume_note":"Postprocessing resumed after pandas 3 strict integer-column assignment failed in MCAR perturbation generation; original frozen holdout predictions unchanged"})
+    events("holdout_postprocessing_complete",winner=frozen["winner"],n=len(test))

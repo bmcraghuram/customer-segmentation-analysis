@@ -28,7 +28,7 @@ def export(system,directory):
         meta.update(format="linear",coef=m.coef_[0],intercept=float(m.intercept_[0]))
     elif isinstance(m,TorchBinary):
         from safetensors.torch import save_file
-        filename="weights.safetensors";save_file({k:v.contiguous() for k,v in m.model.state_dict().items()},str(directory/filename))
+        filename="weights.safetensors";save_file({k:v.detach().contiguous().clone() for k,v in m.model.state_dict().items()},str(directory/filename))
         meta.update(format="torch",architecture=m.architecture,input_dim=m.input_dim,weights=filename)
         meta["files"][filename]=sha(directory/filename)
     elif system.name=="catboost":
@@ -58,15 +58,20 @@ def export(system,directory):
         meta.update(format="hist_boost",trees=trees,baseline=float(m._baseline_prediction[0,0]))
     elif system.name=="TabNet":
         from safetensors.torch import save_file
-        filename="weights.safetensors";save_file({k:v.contiguous() for k,v in m.network.state_dict().items()},str(directory/filename))
+        filename="weights.safetensors";save_file({k:v.detach().contiguous().clone() for k,v in m.network.state_dict().items()},str(directory/filename))
         meta.update(format="tabnet_dreamquark",input_dim=m.input_dim,output_dim=m.output_dim,weights=filename)
         meta["files"][filename]=sha(directory/filename)
     elif system.name=="RealMLP":
         # pytabkit object graph is not exported using executable serialization.
-        meta.update(format="research_only",reason="Official fitted object has no implemented data-only reconstruction adapter; saved predictions remain auditable")
+        from safetensors.torch import save_file
+        network=m.alg_interface_.model
+        filename="weights.safetensors"
+        save_file({k:v.detach().contiguous().clone() for k,v in network.state_dict().items()},str(directory/filename))
+        meta["files"][filename]=sha(directory/filename)
+        meta.update(format="research_only",weights=filename,state_tensor_shapes={k:list(v.shape) for k,v in network.state_dict().items()},reason="Official fitted object has no implemented data-only reconstruction adapter; learned tensors saved safely; saved predictions remain auditable")
     else:raise ValueError(f"Unsupported export {system.name}")
     dump(directory/"system.json",meta)
-    return {"directory":str(directory.relative_to(RUN)),"system_sha256":sha(directory/"system.json"),"format":meta["format"]}
+    return {"directory":directory.relative_to(RUN).as_posix(),"system_sha256":sha(directory/"system.json"),"format":meta["format"]}
 
 def tree_predict(tree,x,hist=False):
     idx=np.zeros(len(x),dtype=int)

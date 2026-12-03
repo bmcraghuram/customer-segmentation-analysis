@@ -1,0 +1,33 @@
+{
+  "winner": "mixed_logistic",
+  "holdout_n": 404,
+  "models": [
+    "mixed_logistic",
+    "TabM",
+    "catboost",
+    "ResidualMLP_balanced_sampling",
+    "xgboost",
+    "ebm",
+    "ResidualMLP",
+    "ResidualMLP_weighted",
+    "hist_boost",
+    "extra_trees",
+    "lightgbm",
+    "FTTransformer",
+    "RealMLP",
+    "hybrid_embedding",
+    "logistic",
+    "hybrid_hard",
+    "hybrid_soft",
+    "elastic_net",
+    "ResidualMLP_focal",
+    "random_forest",
+    "rfm_logistic",
+    "rfm",
+    "TabNet",
+    "segment_rate",
+    "prevalence"
+  ],
+  "completed_utc": "2026-12-03T15:09:53.219502+00:00",
+  "resume_note": "Postprocessing resumed after pandas 3 strict integer-column assignment failed in MCAR perturbation generation; original frozen holdout predictions unchanged"
+}

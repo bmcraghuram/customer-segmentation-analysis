@@ -1,0 +1,289 @@
+{
+  "version": 1,
+  "primary_model": "mixed_logistic",
+  "models": {
+    "mixed_logistic": {
+      "directory": "models/mixed_logistic",
+      "system_sha256": "78988f43259f455ee389bee070153b47c917b5e825808a7a7b495f3ce95d731e",
+      "format": "linear",
+      "name": "mixed_logistic",
+      "config": 0,
+      "fit_seconds": 0.030464200011920184,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "TabM": {
+      "directory": "models/TabM",
+      "system_sha256": "a4ce2dbee2301639fd718a85c21d5de46bf6f5c31806f22ca8f521030c14967a",
+      "format": "torch",
+      "name": "TabM",
+      "config": 0,
+      "fit_seconds": 7.35347410000395,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "catboost": {
+      "directory": "models/catboost",
+      "system_sha256": "28e0f519898819fe5d517a083823c758de990ad773a900938e4a6e419180660f",
+      "format": "catboost",
+      "name": "catboost",
+      "config": 1,
+      "fit_seconds": 1.4451410000037868,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "ResidualMLP_balanced_sampling": {
+      "directory": "models/ResidualMLP_balanced_sampling",
+      "system_sha256": "17ae040920309cf2893fdc76136531d7da366a3dbc1f15fd118347e15656a892",
+      "format": "torch",
+      "name": "ResidualMLP_balanced_sampling",
+      "config": 0,
+      "fit_seconds": 1.0683215000026394,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "xgboost": {
+      "directory": "models/xgboost",
+      "system_sha256": "6d67b2440049e92b1ed63660f9a5c37acc2a9d7005a5073650489cbf0feb70b2",
+      "format": "xgboost",
+      "name": "xgboost",
+      "config": 1,
+      "fit_seconds": 0.4587679999822285,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "ebm": {
+      "directory": "models/ebm",
+      "system_sha256": "c93b8a90580bccfd78a633a97222aaecd0f21c18234cfced2a5de1ffafa3e66a",
+      "format": "ebm",
+      "name": "ebm",
+      "config": 1,
+      "fit_seconds": 7.972050300013507,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "ResidualMLP": {
+      "directory": "models/ResidualMLP",
+      "system_sha256": "334aa39a178e4aed58b70a2cf4035a089499be63021295d73a350da2e7fb563d",
+      "format": "torch",
+      "name": "ResidualMLP",
+      "config": 0,
+      "fit_seconds": 0.970616999984486,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "ResidualMLP_weighted": {
+      "directory": "models/ResidualMLP_weighted",
+      "system_sha256": "6133c38e374261e7dc7a3f717694cb449cec925b6afcdbc90ff7a58cd8a38e63",
+      "format": "torch",
+      "name": "ResidualMLP_weighted",
+      "config": 0,
+      "fit_seconds": 1.3447949000110384,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "hist_boost": {
+      "directory": "models/hist_boost",
+      "system_sha256": "405682dde65f783331b5aa2047e1d68fd2fa3669214374c0af4d5c809979e6bd",
+      "format": "hist_boost",
+      "name": "hist_boost",
+      "config": 0,
+      "fit_seconds": 0.3655344000144396,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "extra_trees": {
+      "directory": "models/extra_trees",
+      "system_sha256": "3269e5112f01d6b01eebf14ce617c68b96f134910cad6ad0f1d9063dd5eaaa0c",
+      "format": "forest",
+      "name": "extra_trees",
+      "config": 0,
+      "fit_seconds": 0.591212400002405,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "lightgbm": {
+      "directory": "models/lightgbm",
+      "system_sha256": "a8c4c792e8da4db45e832b535a33512e8023c285bc438bcb58ec722a30ad2d27",
+      "format": "lightgbm",
+      "name": "lightgbm",
+      "config": 0,
+      "fit_seconds": 0.11837369998102076,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "FTTransformer": {
+      "directory": "models/FTTransformer",
+      "system_sha256": "6d94cc27ea2ded3bc202533ce435153685fe2295c29b895a869237fea30a6b3b",
+      "format": "torch",
+      "name": "FTTransformer",
+      "config": 0,
+      "fit_seconds": 15.287116999999853,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "RealMLP": {
+      "directory": "models/RealMLP",
+      "system_sha256": "2b3eab4c48206dd3e58d1950efd11c8bdcb6d56d24f9841e5425555dbe260e2f",
+      "format": "research_only",
+      "name": "RealMLP",
+      "config": 0,
+      "fit_seconds": 7.61197909998009,
+      "warnings": [
+        "`isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.",
+        "`torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`."
+      ],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "hybrid_embedding": {
+      "directory": "models/hybrid_embedding",
+      "system_sha256": "20a9131b5180a8572d449f1ad15ad3e13729c83f54ae10a6b43a763340e9e29f",
+      "format": "linear",
+      "name": "hybrid_embedding",
+      "config": 0,
+      "fit_seconds": 0.9612956999917515,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "logistic": {
+      "directory": "models/logistic",
+      "system_sha256": "572ee4fef08072076ac094e24c9cb7c74479cda4480d6fc490989d3937b1d3f6",
+      "format": "linear",
+      "name": "logistic",
+      "config": 0,
+      "fit_seconds": 0.026553700008662418,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "hybrid_hard": {
+      "directory": "models/hybrid_hard",
+      "system_sha256": "e63fb69a05f290fdcd33ce256f547749d964ec4318babbbbe59bf9a369cd75cb",
+      "format": "linear",
+      "name": "hybrid_hard",
+      "config": 0,
+      "fit_seconds": 0.25249620000249706,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "hybrid_soft": {
+      "directory": "models/hybrid_soft",
+      "system_sha256": "27e913bada5fb1c60cec3cbcc0db03f1a0baae5901c7768fb6157c6e3b43e53f",
+      "format": "linear",
+      "name": "hybrid_soft",
+      "config": 0,
+      "fit_seconds": 0.07593120000092313,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "elastic_net": {
+      "directory": "models/elastic_net",
+      "system_sha256": "1b259e3805d94a5f3b30901cdccc7a53a3265e829954b6e89b6c57378e4daf6b",
+      "format": "linear",
+      "name": "elastic_net",
+      "config": 1,
+      "fit_seconds": 0.5846675999928266,
+      "warnings": [
+        "'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratio' or 'C' instead. Use l1_ratio=0 instead of penalty='l2', l1_ratio=1 instead of penalty='l1', l1_ratio set to a float between 0 and 1 instead of penalty='elasticnet', and C=np.inf instead of penalty=None."
+      ],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "ResidualMLP_focal": {
+      "directory": "models/ResidualMLP_focal",
+      "system_sha256": "1bfb015e6657e90c3961ec6103abeab3b9d55892cf97db3cc55cb229854e303d",
+      "format": "torch",
+      "name": "ResidualMLP_focal",
+      "config": 0,
+      "fit_seconds": 2.282764000003226,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "random_forest": {
+      "directory": "models/random_forest",
+      "system_sha256": "c84a3754e4488aea57459ed89dcce75c4e955ce5ce861d8a59845b2e464841d8",
+      "format": "forest",
+      "name": "random_forest",
+      "config": 0,
+      "fit_seconds": 1.076414700015448,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "rfm_logistic": {
+      "directory": "models/rfm_logistic",
+      "system_sha256": "3c846b3f22d928c01cbc1b962ffd390fae037f49e825420428804313733c1f86",
+      "format": "linear",
+      "name": "rfm_logistic",
+      "config": 0,
+      "fit_seconds": 0.012636999977985397,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "rfm": {
+      "directory": "models/rfm",
+      "system_sha256": "5c0c61f11daf819d1433484c69add46ab4f88f6cd480a141be2a713be2b94698",
+      "format": "heuristic",
+      "name": "rfm",
+      "config": 0,
+      "fit_seconds": 0.008757100004004315,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "TabNet": {
+      "directory": "models/TabNet",
+      "system_sha256": "3ce35603bc9516ff51fe2b4ca0f78768ff7eef04d3a83503b1a976e4b302b135",
+      "format": "tabnet_dreamquark",
+      "name": "TabNet",
+      "config": 0,
+      "fit_seconds": 4.887886700016679,
+      "warnings": [
+        "Best weights from best epoch are automatically used!"
+      ],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "segment_rate": {
+      "directory": "models/segment_rate",
+      "system_sha256": "9684f8c60c1c35297bc6c69722dd94fa9392cf7a0262498c191a541b76ca630d",
+      "format": "heuristic",
+      "name": "segment_rate",
+      "config": 0,
+      "fit_seconds": 0.16181029999279417,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    },
+    "prevalence": {
+      "directory": "models/prevalence",
+      "system_sha256": "32eebcf421ffaaca389fce03432f9aed855dadeb4e48f7dd6114a7de65745124",
+      "format": "heuristic",
+      "name": "prevalence",
+      "config": 0,
+      "fit_seconds": 0.023746499995468184,
+      "warnings": [],
+      "train_n": 1292,
+      "stop_n": 324
+    }
+  },
+  "freeze_sha256": "7ff085dd4061033539a9a146ac37b4e23238b76d5e6ed9d50ffd1eddef772732"
+}

@@ -1,6 +1,7 @@
 """Local decision-support API. Only trusted registry artifacts can be loaded."""
 from contextlib import asynccontextmanager
 import io
+import json
 import logging
 import math
 import threading
@@ -11,7 +12,7 @@ import numpy as np
 import pandas as pd
 from fastapi import FastAPI,HTTPException,UploadFile,File,Request
 from fastapi.responses import FileResponse,Response,JSONResponse
-from pydantic import BaseModel,Field,ConfigDict
+from pydantic import BaseModel,Field,ConfigDict,StrictFloat,StrictInt
 from .config import RUN,HANDOFF,SETTINGS
 from .data import BEHAVIOR,DEMOGRAPHIC,engineer
 from .io import read,sha
@@ -42,7 +43,7 @@ def initialize():
 async def lifespan(app):
     initialize();yield;state.clear()
 
-app=FastAPI(title="CustomerIQ",version="0.1.0",description="Retrospective response intelligence; hypothetical decision scenarios.",lifespan=lifespan)
+app=FastAPI(title="CustomerIQ",version="0.1.0",description="Retrospective response intelligence; hypothetical decision scenarios.",lifespan=lifespan,docs_url=None,redoc_url=None)
 
 @app.middleware("http")
 async def limits_and_logging(request:Request,call_next):
@@ -64,7 +65,7 @@ async def limits_and_logging(request:Request,call_next):
         return JSONResponse({"detail":"Request could not be completed"},500)
     response.headers["X-Content-Type-Options"]="nosniff"
     response.headers["Content-Security-Policy"]="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'"
-    log.info('{"event":"request","path":"%s","status":%s,"milliseconds":%.3f}',request.url.path,response.status_code,(time.perf_counter()-start)*1000)
+    log.info(json.dumps({"event":"request","path":request.url.path[:200],"status":response.status_code,"milliseconds":round((time.perf_counter()-start)*1000,3)}))
     return response
 
 def ready():
@@ -89,7 +90,7 @@ def query(sql,parameters=None):
 
 class ScoreRequest(BaseModel):
     model_config=ConfigDict(extra="forbid")
-    customers:list[dict[str,float|str|None]]=Field(min_length=1,max_length=2000)
+    customers:list[dict[str,StrictFloat|StrictInt|str|None]]=Field(min_length=1,max_length=2000)
 
 def validate_records(records):
     if not records or len(records)>SETTINGS.batch_limit:raise HTTPException(422,"Batch must contain 1–2000 customers")
@@ -125,6 +126,9 @@ def score_frame(frame):
 
 @app.get("/",include_in_schema=False)
 def index():return FileResponse(WEB/"index.html")
+
+@app.get("/docs",include_in_schema=False)
+def docs():return FileResponse(WEB/"reference.html")
 
 @app.get("/assets/{name}",include_in_schema=False)
 def asset(name:str):

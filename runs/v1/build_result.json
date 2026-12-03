@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "returncode": 0,
+  "wheel": "customeriq-0.1.0-py3-none-any.whl",
+  "sha256": "7a515852ba1789b8343728aa4720413e1c7f66f8da8296bf2a5e110f6fc04dcf",
+  "dashboard_assets": [
+    "customeriq/web/app.js",
+    "customeriq/web/index.html",
+    "customeriq/web/reference.html",
+    "customeriq/web/style.css"
+  ],
+  "sdist_exists": true
+}

@@ -1,0 +1,88 @@
+{
+  "status": "passed",
+  "browser": "installed Google Chrome via Playwright",
+  "headless": true,
+  "checks": [
+    {
+      "view": "overview",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "status": "passed"
+    },
+    {
+      "view": "segments",
+      "status": "passed"
+    },
+    {
+      "view": "customers",
+      "status": "passed"
+    },
+    {
+      "view": "campaign",
+      "status": "passed"
+    },
+    {
+      "view": "models",
+      "status": "passed"
+    },
+    {
+      "view": "calibration",
+      "status": "passed"
+    },
+    {
+      "view": "explain",
+      "status": "passed"
+    },
+    {
+      "view": "subgroups",
+      "status": "passed"
+    },
+    {
+      "view": "drift",
+      "status": "passed"
+    },
+    {
+      "view": "batch",
+      "status": "passed"
+    },
+    {
+      "interaction": "valid_and_invalid_batch_upload",
+      "status": "passed"
+    },
+    {
+      "view": "history",
+      "status": "passed"
+    },
+    {
+      "interaction": "responsive_layout_and_navigation",
+      "viewport": [
+        390,
+        844
+      ],
+      "horizontal_overflow": false,
+      "status": "passed"
+    },
+    {
+      "interaction": "responsive_layout_and_navigation",
+      "viewport": [
+        768,
+        844
+      ],
+      "horizontal_overflow": false,
+      "status": "passed"
+    }
+  ],
+  "page_errors": [],
+  "screenshots": [
+    "technical_handoff\\screenshots\\calibration-desktop.png",
+    "technical_handoff\\screenshots\\campaign-desktop.png",
+    "technical_handoff\\screenshots\\campaign-mobile.png",
+    "technical_handoff\\screenshots\\models-desktop.png",
+    "technical_handoff\\screenshots\\overview-390.png",
+    "technical_handoff\\screenshots\\overview-768.png",
+    "technical_handoff\\screenshots\\overview-desktop.png",
+    "technical_handoff\\screenshots\\segments-desktop.png"
+  ]
+}

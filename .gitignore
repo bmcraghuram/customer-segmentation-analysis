@@ -13,5 +13,6 @@ dist/
 *.egg-info/
 .pytest_cache/
 runs/*.duckdb*
+runs/**/*.duckdb*
 *.log
 .browser/

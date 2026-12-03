@@ -1,0 +1,399 @@
+{
+  "summary": {
+    "passed": 9,
+    "failed": 0,
+    "blocked": 5,
+    "not_run": 1,
+    "skipped": 0
+  },
+  "checks": [
+    {
+      "check": "artifact_manifest_integrity",
+      "status": "passed",
+      "checked_files": 968,
+      "mismatches": []
+    },
+    {
+      "check": "all_saved_metric_recomputation",
+      "status": "passed",
+      "max_abs_error": 0.0,
+      "models": 26
+    },
+    {
+      "check": "safe_model_reconstruction",
+      "status": "passed",
+      "models": [
+        {
+          "model": "mixed_logistic",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "model": "TabM",
+          "status": "passed",
+          "max_abs_error": 2.4864196812579564e-08
+        },
+        {
+          "model": "catboost",
+          "status": "passed",
+          "max_abs_error": 1.6653345369377348e-16
+        },
+        {
+          "model": "ResidualMLP_balanced_sampling",
+          "status": "passed",
+          "max_abs_error": 2.9800415024539006e-08
+        },
+        {
+          "model": "xgboost",
+          "status": "passed",
+          "max_abs_error": 2.924270625648262e-08
+        },
+        {
+          "model": "ebm",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "model": "ResidualMLP",
+          "status": "passed",
+          "max_abs_error": 2.7410125724713907e-08
+        },
+        {
+          "model": "ResidualMLP_weighted",
+          "status": "passed",
+          "max_abs_error": 2.9683685287551498e-08
+        },
+        {
+          "model": "hist_boost",
+          "status": "passed",
+          "max_abs_error": 3.885780586188048e-16
+        },
+        {
+          "model": "extra_trees",
+          "status": "passed",
+          "max_abs_error": 1.1102230246251565e-16
+        },
+        {
+          "model": "lightgbm",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "model": "FTTransformer",
+          "status": "passed",
+          "max_abs_error": 2.9013061508820215e-08
+        },
+        {
+          "model": "RealMLP",
+          "status": "blocked",
+          "reason": "ValueError: Official fitted object has no implemented data-only reconstruction adapter; learned tensors saved safely; saved predictions remain auditable"
+        },
+        {
+          "model": "hybrid_embedding",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "model": "logistic",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "model": "hybrid_hard",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "model": "hybrid_soft",
+          "status": "passed",
+          "max_abs_error": 3.3306690738754696e-16
+        },
+        {
+          "model": "elastic_net",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "model": "ResidualMLP_focal",
+          "status": "passed",
+          "max_abs_error": 2.8995513878804502e-08
+        },
+        {
+          "model": "random_forest",
+          "status": "passed",
+          "max_abs_error": 1.1102230246251565e-16
+        },
+        {
+          "model": "rfm_logistic",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "model": "rfm",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "model": "TabNet",
+          "status": "passed",
+          "max_abs_error": 1.233716011017627e-07
+        },
+        {
+          "model": "segment_rate",
+          "status": "passed",
+          "max_abs_error": 0.0
+        },
+        {
+          "model": "prevalence",
+          "status": "passed",
+          "max_abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "check": "RealMLP_data_only_reconstruction",
+      "status": "blocked",
+      "reason": "ValueError: Official fitted object has no implemented data-only reconstruction adapter; learned tensors saved safely; saved predictions remain auditable"
+    },
+    {
+      "check": "cpu_latency_and_memory",
+      "status": "passed",
+      "evidence": "runs/v1/cpu_benchmark.json"
+    },
+    {
+      "check": "repeated_real_data_training",
+      "status": "passed",
+      "models": [
+        {
+          "model": "logistic",
+          "max_abs_probability_difference": 0.0,
+          "status": "passed",
+          "scope": "same fixed development split; independent repeated fit"
+        },
+        {
+          "model": "catboost",
+          "max_abs_probability_difference": 0.0,
+          "status": "passed",
+          "scope": "same fixed development split; independent repeated fit"
+        },
+        {
+          "model": "TabM",
+          "max_abs_probability_difference": 0.0,
+          "status": "passed",
+          "scope": "same fixed development split; independent repeated fit"
+        }
+      ]
+    },
+    {
+      "check": "unit_integration_api_concurrency_upload_tests",
+      "status": "passed",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "check": "real_browser_desktop_mobile",
+      "status": "passed",
+      "evidence": {
+        "status": "passed",
+        "browser": "installed Google Chrome via Playwright",
+        "headless": true,
+        "checks": [
+          {
+            "view": "overview",
+            "viewport": [
+              1440,
+              1000
+            ],
+            "status": "passed"
+          },
+          {
+            "view": "segments",
+            "status": "passed"
+          },
+          {
+            "view": "customers",
+            "status": "passed"
+          },
+          {
+            "view": "campaign",
+            "status": "passed"
+          },
+          {
+            "view": "models",
+            "status": "passed"
+          },
+          {
+            "view": "calibration",
+            "status": "passed"
+          },
+          {
+            "view": "explain",
+            "status": "passed"
+          },
+          {
+            "view": "subgroups",
+            "status": "passed"
+          },
+          {
+            "view": "drift",
+            "status": "passed"
+          },
+          {
+            "view": "batch",
+            "status": "passed"
+          },
+          {
+            "interaction": "valid_and_invalid_batch_upload",
+            "status": "passed"
+          },
+          {
+            "view": "history",
+            "status": "passed"
+          },
+          {
+            "interaction": "responsive_layout_and_navigation",
+            "viewport": [
+              390,
+              844
+            ],
+            "horizontal_overflow": false,
+            "status": "passed"
+          },
+          {
+            "interaction": "responsive_layout_and_navigation",
+            "viewport": [
+              768,
+              844
+            ],
+            "horizontal_overflow": false,
+            "status": "passed"
+          }
+        ],
+        "page_errors": [],
+        "screenshots": [
+          "technical_handoff\\screenshots\\calibration-desktop.png",
+          "technical_handoff\\screenshots\\campaign-desktop.png",
+          "technical_handoff\\screenshots\\campaign-mobile.png",
+          "technical_handoff\\screenshots\\models-desktop.png",
+          "technical_handoff\\screenshots\\overview-390.png",
+          "technical_handoff\\screenshots\\overview-768.png",
+          "technical_handoff\\screenshots\\overview-desktop.png",
+          "technical_handoff\\screenshots\\segments-desktop.png"
+        ]
+      }
+    },
+    {
+      "check": "package_build",
+      "status": "passed",
+      "evidence": {
+        "status": "passed",
+        "returncode": 0,
+        "wheel": "customeriq-0.1.0-py3-none-any.whl",
+        "sha256": "7a515852ba1789b8343728aa4720413e1c7f66f8da8296bf2a5e110f6fc04dcf",
+        "dashboard_assets": [
+          "customeriq/web/app.js",
+          "customeriq/web/index.html",
+          "customeriq/web/reference.html",
+          "customeriq/web/style.css"
+        ],
+        "sdist_exists": true
+      }
+    },
+    {
+      "check": "clean_environment_installation",
+      "status": "passed",
+      "evidence": {
+        "status": "passed",
+        "isolated_import_check": true,
+        "research_pythonpath_cleared": true,
+        "working_directory": "C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v1\\clean_work",
+        "checks": [
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+              "-m",
+              "pip",
+              "install",
+              "--no-deps",
+              "--force-reinstall",
+              "C:\\Users\\RR\\customer-segmentation-analysis\\dist\\customeriq-0.1.0-py3-none-any.whl"
+            ],
+            "returncode": 0,
+            "status": "passed"
+          },
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+              "-m",
+              "pip",
+              "check"
+            ],
+            "returncode": 0,
+            "status": "passed"
+          },
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+              "-I",
+              "-c",
+              "import customeriq\nfrom pathlib import Path\nassert '.cleanenv' in str(Path(customeriq.__file__))\nprint('installed', customeriq.__file__)\nfrom fastapi.testclient import TestClient\nfrom customeriq.api import app\nwith TestClient(app) as c:\n    assert c.get('/health').json()['status']=='ready'\n    assert c.get('/api/overview').status_code==200\n    assert c.get('/api/research/models').status_code==200\nprint('installed-wheel API passed')\n"
+            ],
+            "returncode": 0,
+            "status": "passed"
+          },
+          {
+            "command": [
+              "C:\\Users\\RR\\customer-segmentation-analysis\\.cleanenv\\Scripts\\python.exe",
+              "-I",
+              "-m",
+              "pytest",
+              "C:\\Users\\RR\\customer-segmentation-analysis\\tests",
+              "-q",
+              "--junitxml=C:\\Users\\RR\\customer-segmentation-analysis\\runs\\v1\\clean_pytest.xml"
+            ],
+            "returncode": 0,
+            "status": "passed"
+          }
+        ]
+      }
+    },
+    {
+      "check": "docker_runtime",
+      "status": "blocked",
+      "reason": "Docker executable/engine not available"
+    },
+    {
+      "check": "tabpfn_official_checkpoint",
+      "status": "blocked",
+      "reason": "TabPFNLicenseError: TabPFN requires a one-time license acceptance to download model weights\nfor local inference. Your datasets stay local and are never sent to Prior\nLabs, and TabPFN works offline once the weights are downloaded.\n\nBrowser login is disabled (TABPFN_NO_BROWSER is set).\n\nSet the TABPFN_TOKEN environment variable with a valid API key\nobtained from https://ux.priorlabs.ai"
+    },
+    {
+      "check": "original_google_tabnet",
+      "status": "blocked",
+      "evidence": {
+        "status": "blocked",
+        "tensorflow_version": "2.22.0-rc0",
+        "missing_required_apis": [
+          "variable_scope",
+          "layers",
+          "contrib"
+        ],
+        "official_source": "https://github.com/google-research/google-research/blob/master/tabnet/tabnet_model.py",
+        "reproduction_is_separate": true
+      }
+    },
+    {
+      "check": "external_or_temporal_validation",
+      "status": "blocked",
+      "reason": "No audited compatible independent customer outcome dataset or valid campaign timestamps"
+    },
+    {
+      "check": "independent_human_review",
+      "status": "not_run",
+      "reason": "Pull request prepared for review; no claim of completed independent review"
+    }
+  ],
+  "run_utc": "2026-12-03T15:28:25.426708+00:00"
+}

@@ -1,0 +1,455 @@
+{
+  "primary_contrast": "hybrid_hard minus direct logistic",
+  "inference_scope": "single public retrospective dataset; grouped paired bootstrap; secondary contrasts exploratory",
+  "multiple_testing": "Only H1 designated confirmatory; other questions descriptive/exploratory, no unadjusted multiple significance claims",
+  "contrasts": {
+    "mixed_logistic": {
+      "difference": 0.037503775835084185,
+      "lower": -0.00756073889663891,
+      "upper": 0.08366282288537213,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "TabM": {
+      "difference": 0.035031977979360696,
+      "lower": -0.028005571152184734,
+      "upper": 0.0860567969034659,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "catboost": {
+      "difference": 0.01318740801775925,
+      "lower": -0.06964917292832422,
+      "upper": 0.0970601619098611,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "ResidualMLP_balanced_sampling": {
+      "difference": -0.0022606189090051965,
+      "lower": -0.08532804154941218,
+      "upper": 0.08168067359436469,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "xgboost": {
+      "difference": 0.012830497565084253,
+      "lower": -0.08283299004225689,
+      "upper": 0.09221153594211519,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "ebm": {
+      "difference": 0.02171292478667669,
+      "lower": -0.05417444244676336,
+      "upper": 0.09335153186614384,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "ResidualMLP": {
+      "difference": 0.035310769565226,
+      "lower": -0.02633015530924616,
+      "upper": 0.10193341531644633,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "ResidualMLP_weighted": {
+      "difference": 0.021691346883629725,
+      "lower": -0.06537193773343153,
+      "upper": 0.10656237538017671,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "hist_boost": {
+      "difference": -0.002188888027760072,
+      "lower": -0.0865436335494066,
+      "upper": 0.08026335683455657,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "extra_trees": {
+      "difference": 0.007319504249909181,
+      "lower": -0.0815737431311731,
+      "upper": 0.0905908255946378,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "lightgbm": {
+      "difference": 0.008098653580146553,
+      "lower": -0.07849440794342473,
+      "upper": 0.09527737225090739,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "FTTransformer": {
+      "difference": 0.07470860098822502,
+      "lower": 0.007113961678517913,
+      "upper": 0.13023019837842031,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "RealMLP": {
+      "difference": 0.07774524216127054,
+      "lower": 0.010553883821337633,
+      "upper": 0.13621639424286688,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "hybrid_embedding": {
+      "difference": 0.004581437713375491,
+      "lower": -0.0019100242092534787,
+      "upper": 0.013048964841794596,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "hybrid_hard": {
+      "difference": 0.002239054663923268,
+      "lower": -0.0072643444559680505,
+      "upper": 0.011020500889119166,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "hybrid_soft": {
+      "difference": -0.00016990860791599172,
+      "lower": -0.007127603906040163,
+      "upper": 0.00809805685225483,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "elastic_net": {
+      "difference": 0.00614124214225148,
+      "lower": -0.013049600233277614,
+      "upper": 0.026823337974085253,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "ResidualMLP_focal": {
+      "difference": 0.037786031282683596,
+      "lower": -0.05676117155592704,
+      "upper": 0.13151671640912432,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "random_forest": {
+      "difference": -0.021716178386093632,
+      "lower": -0.09874711156008886,
+      "upper": 0.05473390122850567,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "rfm_logistic": {
+      "difference": -0.0059632517956748066,
+      "lower": -0.10181971184896602,
+      "upper": 0.08795044686929494,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "rfm": {
+      "difference": -0.07139310273564398,
+      "lower": -0.15965995947017275,
+      "upper": 0.005817786611589902,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "TabNet": {
+      "difference": 0.007840875908799227,
+      "lower": -0.08494500116542981,
+      "upper": 0.11073941381801602,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "segment_rate": {
+      "difference": -0.16599213698702162,
+      "lower": -0.2821500893187837,
+      "upper": -0.08905175453952059,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "prevalence": {
+      "difference": -0.22265951042756435,
+      "lower": -0.3413526633707077,
+      "upper": -0.1472322388271705,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    },
+    "primary_calibrated": {
+      "difference": 0.03306471207398648,
+      "lower": -0.012775439189793295,
+      "upper": 0.08084898437599942,
+      "draws": 1000,
+      "unit": "primary-covariate group"
+    }
+  },
+  "primary_model_intervals": {
+    "average_precision": {
+      "lower": 0.304279461178412,
+      "upper": 0.5366485143001547,
+      "draws": 1000
+    },
+    "roc_auc": {
+      "lower": 0.7923497455009703,
+      "upper": 0.8806380870441486,
+      "draws": 1000
+    },
+    "brier": {
+      "lower": 0.0829348307706954,
+      "upper": 0.11990427818366133,
+      "draws": 1000
+    }
+  },
+  "calibration_brier_delta": -0.003319192165696025,
+  "development_seed_variability": {
+    "interpretation": "Repeated seeds share the same customers and overlapping training folds; descriptive spread, not three independent population samples or valid n=3 significance test",
+    "models": [
+      {
+        "model": "FTTransformer",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.4613454414333258,
+        "sd_seed_oof_ap": 0.025764732942632096,
+        "min_seed_oof_ap": 0.4440786379029854,
+        "max_seed_oof_ap": 0.49096013451930415,
+        "mean_seed_brier": 0.099117906393579,
+        "sd_seed_brier": 0.0034988704452640937
+      },
+      {
+        "model": "RealMLP",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.4669648028688422,
+        "sd_seed_oof_ap": 0.041174672858236006,
+        "min_seed_oof_ap": 0.4322333420721745,
+        "max_seed_oof_ap": 0.5124489953193564,
+        "mean_seed_brier": 0.10015244281656276,
+        "sd_seed_brier": 0.004250156525080802
+      },
+      {
+        "model": "ResidualMLP",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.477222123920457,
+        "sd_seed_oof_ap": 0.026574900762566314,
+        "min_seed_oof_ap": 0.4466134048960334,
+        "max_seed_oof_ap": 0.49441197814312676,
+        "mean_seed_brier": 0.09641424568831707,
+        "sd_seed_brier": 0.002222176707876123
+      },
+      {
+        "model": "ResidualMLP_balanced_sampling",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.48234794232276235,
+        "sd_seed_oof_ap": 0.031719009632059834,
+        "min_seed_oof_ap": 0.4458842063179701,
+        "max_seed_oof_ap": 0.5035618464530945,
+        "mean_seed_brier": 0.13910241077649554,
+        "sd_seed_brier": 0.0017259225333514665
+      },
+      {
+        "model": "ResidualMLP_focal",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.4459732872347046,
+        "sd_seed_oof_ap": 0.024915851054411218,
+        "min_seed_oof_ap": 0.4253398208605052,
+        "max_seed_oof_ap": 0.4736536226633955,
+        "mean_seed_brier": 0.10785341760038998,
+        "sd_seed_brier": 0.0011501035081876627
+      },
+      {
+        "model": "ResidualMLP_weighted",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.4726173407575211,
+        "sd_seed_oof_ap": 0.022202614933597428,
+        "min_seed_oof_ap": 0.448596239935696,
+        "max_seed_oof_ap": 0.49238650872379675,
+        "mean_seed_brier": 0.13721617030021674,
+        "sd_seed_brier": 0.0017726394101417017
+      },
+      {
+        "model": "TabM",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.4764114960261638,
+        "sd_seed_oof_ap": 0.03137593293248873,
+        "min_seed_oof_ap": 0.4403694787626482,
+        "max_seed_oof_ap": 0.49762294523351075,
+        "mean_seed_brier": 0.09543342821523404,
+        "sd_seed_brier": 0.002189908599857481
+      },
+      {
+        "model": "TabNet",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.3371326872455787,
+        "sd_seed_oof_ap": 0.013331673829006786,
+        "min_seed_oof_ap": 0.3244757378101617,
+        "max_seed_oof_ap": 0.35104962362063236,
+        "mean_seed_brier": 0.11221189421315621,
+        "sd_seed_brier": 0.0023240782770626097
+      },
+      {
+        "model": "catboost",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.4833958167860797,
+        "sd_seed_oof_ap": 0.0152830600704708,
+        "min_seed_oof_ap": 0.466573350745682,
+        "max_seed_oof_ap": 0.4964249933266531,
+        "mean_seed_brier": 0.09671466116865839,
+        "sd_seed_brier": 0.001277287356315964
+      },
+      {
+        "model": "ebm",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.47671295053457935,
+        "sd_seed_oof_ap": 0.015956145686776144,
+        "min_seed_oof_ap": 0.4589563833047073,
+        "max_seed_oof_ap": 0.48984879511042945,
+        "mean_seed_brier": 0.0973624622774182,
+        "sd_seed_brier": 0.0011279389180101627
+      },
+      {
+        "model": "elastic_net",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.45253366945693335,
+        "sd_seed_oof_ap": 0.01565804200352931,
+        "min_seed_oof_ap": 0.43555674752953233,
+        "max_seed_oof_ap": 0.46640844370408535,
+        "mean_seed_brier": 0.09854034582273041,
+        "sd_seed_brier": 0.001597457753974743
+      },
+      {
+        "model": "extra_trees",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.47110856949835994,
+        "sd_seed_oof_ap": 0.015631843260046994,
+        "min_seed_oof_ap": 0.45694385242925034,
+        "max_seed_oof_ap": 0.48787984523096806,
+        "mean_seed_brier": 0.0966429927016295,
+        "sd_seed_brier": 0.0010778537611167934
+      },
+      {
+        "model": "hist_boost",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.47240852054698634,
+        "sd_seed_oof_ap": 0.018438575218822178,
+        "min_seed_oof_ap": 0.458751917478212,
+        "max_seed_oof_ap": 0.4933826324352069,
+        "mean_seed_brier": 0.09843449666611635,
+        "sd_seed_brier": 0.0012551677402505598
+      },
+      {
+        "model": "hybrid_embedding",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.45636802090506173,
+        "sd_seed_oof_ap": 0.010682106673556072,
+        "min_seed_oof_ap": 0.4441840936181191,
+        "max_seed_oof_ap": 0.4641247187270442,
+        "mean_seed_brier": 0.09777591445244255,
+        "sd_seed_brier": 0.000904465874162643
+      },
+      {
+        "model": "hybrid_hard",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.45423644232134813,
+        "sd_seed_oof_ap": 0.014919995949768844,
+        "min_seed_oof_ap": 0.43710888157152217,
+        "max_seed_oof_ap": 0.46440996684111285,
+        "mean_seed_brier": 0.09809121406114656,
+        "sd_seed_brier": 0.0014603500585248393
+      },
+      {
+        "model": "hybrid_soft",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.45373782147573455,
+        "sd_seed_oof_ap": 0.014567433902683924,
+        "min_seed_oof_ap": 0.43708805131624584,
+        "max_seed_oof_ap": 0.46413610852717047,
+        "mean_seed_brier": 0.09813048047400108,
+        "sd_seed_brier": 0.001339091251690654
+      },
+      {
+        "model": "lightgbm",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.4712676503711914,
+        "sd_seed_oof_ap": 0.022068033559597293,
+        "min_seed_oof_ap": 0.4524267104482369,
+        "max_seed_oof_ap": 0.49554619363650676,
+        "mean_seed_brier": 0.09831149018212097,
+        "sd_seed_brier": 0.0013839429580353303
+      },
+      {
+        "model": "logistic",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.45509967511879407,
+        "sd_seed_oof_ap": 0.0161126286654543,
+        "min_seed_oof_ap": 0.43685948851956063,
+        "max_seed_oof_ap": 0.46739600788193986,
+        "mean_seed_brier": 0.0979986949307378,
+        "sd_seed_brier": 0.0014762336927976124
+      },
+      {
+        "model": "mixed_logistic",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.4916965285881132,
+        "sd_seed_oof_ap": 0.019426521940204902,
+        "min_seed_oof_ap": 0.472674638098435,
+        "max_seed_oof_ap": 0.51150385748656,
+        "mean_seed_brier": 0.09373129661848593,
+        "sd_seed_brier": 0.001980432300797822
+      },
+      {
+        "model": "prevalence",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.1450397844525288,
+        "sd_seed_oof_ap": 4.4639607668909106e-05,
+        "min_seed_oof_ap": 0.14499515866730658,
+        "max_seed_oof_ap": 0.14508443786981615,
+        "mean_seed_brier": 0.1242753862988456,
+        "sd_seed_brier": 5.66558046934411e-07
+      },
+      {
+        "model": "random_forest",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.44678683633355254,
+        "sd_seed_oof_ap": 0.02279528745077272,
+        "min_seed_oof_ap": 0.4217236460756503,
+        "max_seed_oof_ap": 0.4662828051267683,
+        "mean_seed_brier": 0.09896655480543719,
+        "sd_seed_brier": 0.0014215280232506788
+      },
+      {
+        "model": "rfm",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.3480783385734685,
+        "sd_seed_oof_ap": 0.000797672145477559,
+        "min_seed_oof_ap": 0.34756440522639653,
+        "max_seed_oof_ap": 0.34899726086314975,
+        "mean_seed_brier": 0.11216867452197954,
+        "sd_seed_brier": 6.383902841737933e-05
+      },
+      {
+        "model": "rfm_logistic",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.38120022030586176,
+        "sd_seed_oof_ap": 0.015164203272092303,
+        "min_seed_oof_ap": 0.36372451339295847,
+        "max_seed_oof_ap": 0.390888237852386,
+        "mean_seed_brier": 0.10856446486327298,
+        "sd_seed_brier": 0.0008308137305695102
+      },
+      {
+        "model": "segment_rate",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.20444847175919303,
+        "sd_seed_oof_ap": 0.007912556009865304,
+        "min_seed_oof_ap": 0.1974206062531047,
+        "max_seed_oof_ap": 0.21301862567339164,
+        "mean_seed_brier": 0.12049785351251045,
+        "sd_seed_brier": 0.0004736059115965243
+      },
+      {
+        "model": "xgboost",
+        "seeds": 3,
+        "mean_seed_oof_ap": 0.47822199512478064,
+        "sd_seed_oof_ap": 0.010301490648128225,
+        "min_seed_oof_ap": 0.4717196480529031,
+        "max_seed_oof_ap": 0.49009931041072025,
+        "mean_seed_brier": 0.09850913545869085,
+        "sd_seed_brier": 0.0011936808511804954
+      }
+    ]
+  }
+}

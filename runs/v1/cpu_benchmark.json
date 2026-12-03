@@ -1,0 +1,56 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.8",
+  "cpu": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+  "logical_cpus": 8,
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "memory_total_bytes": 16986812416,
+  "process_peak_sampled_rss_bytes": 457170944,
+  "memory_note": "5ms sampled process RSS during primary inference; includes imported libraries, not whole-machine or exact training peak",
+  "benchmark": [
+    {
+      "batch": 1,
+      "repeats": 50,
+      "median_ms": 1.94309999642428,
+      "p95_ms": 2.4754049940383993,
+      "customers_per_second": 514.6415531059719
+    },
+    {
+      "batch": 32,
+      "repeats": 50,
+      "median_ms": 1.8463000160409138,
+      "p95_ms": 2.3207549835206005,
+      "customers_per_second": 17331.96106915426
+    },
+    {
+      "batch": 128,
+      "repeats": 50,
+      "median_ms": 1.586400016094558,
+      "p95_ms": 2.6040699885925274,
+      "customers_per_second": 80685.82873260039
+    },
+    {
+      "batch": 404,
+      "repeats": 50,
+      "median_ms": 2.1219500195002183,
+      "p95_ms": 3.3800699951825663,
+      "customers_per_second": 190390.91226811925
+    },
+    {
+      "batch": 2000,
+      "repeats": 50,
+      "median_ms": 5.270100009511225,
+      "p95_ms": 8.75232499820413,
+      "customers_per_second": 379499.4395534232
+    }
+  ]
+}

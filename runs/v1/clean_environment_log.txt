@@ -1,0 +1,57 @@
+C:\Users\RR\customer-segmentation-analysis\.cleanenv\Scripts\python.exe -m pip install --no-deps --force-reinstall C:\Users\RR\customer-segmentation-analysis\dist\customeriq-0.1.0-py3-none-any.whl
+Processing C:\Users\RR\customer-segmentation-analysis\dist\customeriq-0.1.0-py3-none-any.whl
+Installing collected packages: customeriq
+  Attempting uninstall: customeriq
+    Found existing installation: customeriq 0.1.0
+    Uninstalling customeriq-0.1.0:
+      Successfully uninstalled customeriq-0.1.0
+Successfully installed customeriq-0.1.0
+
+
+[notice] A new release of pip is available: 26.2.1 -> 26.3
+[notice] To update, run: C:\Users\RR\customer-segmentation-analysis\.cleanenv\Scripts\python.exe -m pip install --upgrade pip
+
+C:\Users\RR\customer-segmentation-analysis\.cleanenv\Scripts\python.exe -m pip check
+No broken requirements found.
+
+
+C:\Users\RR\customer-segmentation-analysis\.cleanenv\Scripts\python.exe -I -c import customeriq
+from pathlib import Path
+assert '.cleanenv' in str(Path(customeriq.__file__))
+print('installed', customeriq.__file__)
+from fastapi.testclient import TestClient
+from customeriq.api import app
+with TestClient(app) as c:
+    assert c.get('/health').json()['status']=='ready'
+    assert c.get('/api/overview').status_code==200
+    assert c.get('/api/research/models').status_code==200
+print('installed-wheel API passed')
+
+installed C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages\customeriq\__init__.py
+installed-wheel API passed
+
+{"event": "request", "path": "/health", "status": 200, "milliseconds": 1.943}
+HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+{"event": "request", "path": "/api/overview", "status": 200, "milliseconds": 77.862}
+HTTP Request: GET http://testserver/api/overview "HTTP/1.1 200 OK"
+{"event": "request", "path": "/api/research/models", "status": 200, "milliseconds": 11.719}
+HTTP Request: GET http://testserver/api/research/models "HTTP/1.1 200 OK"
+
+C:\Users\RR\customer-segmentation-analysis\.cleanenv\Scripts\python.exe -I -m pytest C:\Users\RR\customer-segmentation-analysis\tests -q --junitxml=C:\Users\RR\customer-segmentation-analysis\runs\v1\clean_pytest.xml
+................                                                         [100%]
+============================== warnings summary ===============================
+tests/test_customeriq.py::test_primary_covariates_cannot_cross_holdout
+  C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages\customeriq\data.py:47: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+    keys = predictor.fillna("<missing>").astype(str).agg("|".join, axis=1).map(lambda s: hashlib.sha256(s.encode()).hexdigest())
+
+tests/test_customeriq.py::test_real_model_reconstruction
+  C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages\interpret\glassbox\_ebm\_json.py:425: UserWarning: JSON formats are in beta. The JSON format may change in a future version without compatibility between releases.
+    warn(
+
+tests/test_customeriq.py::test_real_model_reconstruction
+  C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages\pytorch_tabnet\multiclass_utils.py:13: DeprecationWarning: Please import `spmatrix` from the `scipy.sparse` namespace; the `scipy.sparse.base` namespace is deprecated and will be removed in SciPy 2.0.0.
+    from scipy.sparse.base import spmatrix
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+16 passed, 3 warnings in 9.95s
+

@@ -1,0 +1,9 @@
+model,package,version,official_source,license,implementation_notes,device,verified_date
+TabPFN,tabpfn,10.3.0,https://github.com/PriorLabs/TabPFN,Apache-2.0 code; weights separately noncommercial,official; default v3.5 safetensors; no weights obtained before user license acceptance,CPU,2026-12-03
+FTTransformer,rtdl_revisiting_models,0.0.2,https://github.com/yandex-research/rtdl-revisiting-models,Apache-2.0,official author implementation,CPU,2026-12-03
+TabM,tabm,0.0.3,https://github.com/yandex-research/tabm,Apache-2.0,official author implementation,CPU,2026-12-03
+RealMLP,pytabkit,1.8.0,https://github.com/dholzmueller/pytabkit,Apache-2.0,official author implementation,CPU,2026-12-03
+TabNet_DreamQuark,pytorch-tabnet,4.1.0,https://github.com/dreamquark-ai/tabnet,MIT,third-party PyTorch reproduction; NOT original Google implementation,CPU,2026-12-03
+TabNet_original,tensorflow,2.22.0rc0,https://github.com/google-research/google-research/tree/master/tabnet,Apache-2.0,"official Google source requires tf.variable_scope, tf.layers and tf.contrib.sparsemax",CPU,2026-12-03
+EBM,interpret-core,0.7.8,https://github.com/interpretml/interpret,MIT,official InterpretML implementation,CPU,2026-12-03
+ResidualMLP,torch,2.15.0,https://pytorch.org/docs/stable/index.html,BSD-3-Clause framework,custom small residual network; not RealMLP or TabM,CPU,2026-12-03

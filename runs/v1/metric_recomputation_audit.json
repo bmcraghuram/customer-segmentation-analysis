@@ -1,0 +1,195 @@
+{
+  "cause": "initial float32 to_csv decimal precision; metric differences below 1e-8; saved predictions and model selection unchanged",
+  "changes": [
+    {
+      "model": "TabM",
+      "metric": "brier",
+      "reported_before": 0.10613749444819444,
+      "canonical_saved_prediction_value": 0.10613749438000548,
+      "absolute_difference": 6.818895448290618e-11
+    },
+    {
+      "model": "TabM",
+      "metric": "log_loss",
+      "reported_before": 0.3344973139596797,
+      "canonical_saved_prediction_value": 0.3344973135388182,
+      "absolute_difference": 4.208615123069137e-10
+    },
+    {
+      "model": "TabM",
+      "metric": "ece_10_equal_width",
+      "reported_before": 0.03323933316442161,
+      "canonical_saved_prediction_value": 0.03323933291254951,
+      "absolute_difference": 2.518720995658974e-10
+    },
+    {
+      "model": "ResidualMLP_balanced_sampling",
+      "metric": "brier",
+      "reported_before": 0.15363603269283024,
+      "canonical_saved_prediction_value": 0.1536360330900268,
+      "absolute_difference": 3.971965534255162e-10
+    },
+    {
+      "model": "ResidualMLP_balanced_sampling",
+      "metric": "log_loss",
+      "reported_before": 0.46544794704809495,
+      "canonical_saved_prediction_value": 0.465447953801192,
+      "absolute_difference": 6.753097081535486e-09
+    },
+    {
+      "model": "ResidualMLP_balanced_sampling",
+      "metric": "ece_10_equal_width",
+      "reported_before": 0.13580352608641086,
+      "canonical_saved_prediction_value": 0.13580352609438118,
+      "absolute_difference": 7.970318849359614e-12
+    },
+    {
+      "model": "xgboost",
+      "metric": "brier",
+      "reported_before": 0.10965989484651344,
+      "canonical_saved_prediction_value": 0.10965989465578303,
+      "absolute_difference": 1.9073040369299576e-10
+    },
+    {
+      "model": "xgboost",
+      "metric": "log_loss",
+      "reported_before": 0.35939090861659867,
+      "canonical_saved_prediction_value": 0.3593909084420908,
+      "absolute_difference": 1.745078526127486e-10
+    },
+    {
+      "model": "xgboost",
+      "metric": "ece_10_equal_width",
+      "reported_before": 0.04480503881949526,
+      "canonical_saved_prediction_value": 0.044805038450495056,
+      "absolute_difference": 3.690002053913233e-10
+    },
+    {
+      "model": "ResidualMLP",
+      "metric": "brier",
+      "reported_before": 0.10697790106365494,
+      "canonical_saved_prediction_value": 0.10697790130008766,
+      "absolute_difference": 2.3643272062390253e-10
+    },
+    {
+      "model": "ResidualMLP",
+      "metric": "log_loss",
+      "reported_before": 0.34258892325333,
+      "canonical_saved_prediction_value": 0.34258892404084784,
+      "absolute_difference": 7.875178287264362e-10
+    },
+    {
+      "model": "ResidualMLP",
+      "metric": "ece_10_equal_width",
+      "reported_before": 0.04891010056211833,
+      "canonical_saved_prediction_value": 0.04891010048926238,
+      "absolute_difference": 7.285595043926563e-11
+    },
+    {
+      "model": "ResidualMLP_weighted",
+      "metric": "brier",
+      "reported_before": 0.15732088393254065,
+      "canonical_saved_prediction_value": 0.15732088424887855,
+      "absolute_difference": 3.163379003190414e-10
+    },
+    {
+      "model": "ResidualMLP_weighted",
+      "metric": "log_loss",
+      "reported_before": 0.4678238649587767,
+      "canonical_saved_prediction_value": 0.4678238705403927,
+      "absolute_difference": 5.5816160027255535e-09
+    },
+    {
+      "model": "ResidualMLP_weighted",
+      "metric": "ece_10_equal_width",
+      "reported_before": 0.14876907223901756,
+      "canonical_saved_prediction_value": 0.14876907221110147,
+      "absolute_difference": 2.7916086109414096e-11
+    },
+    {
+      "model": "FTTransformer",
+      "metric": "brier",
+      "reported_before": 0.1067798205280839,
+      "canonical_saved_prediction_value": 0.10677982038750479,
+      "absolute_difference": 1.4057910391329642e-10
+    },
+    {
+      "model": "FTTransformer",
+      "metric": "log_loss",
+      "reported_before": 0.3455805378432585,
+      "canonical_saved_prediction_value": 0.3455805376453535,
+      "absolute_difference": 1.979049701894553e-10
+    },
+    {
+      "model": "FTTransformer",
+      "metric": "ece_10_equal_width",
+      "reported_before": 0.04645373621531347,
+      "canonical_saved_prediction_value": 0.04645373616089109,
+      "absolute_difference": 5.442238326658355e-11
+    },
+    {
+      "model": "RealMLP",
+      "metric": "brier",
+      "reported_before": 0.10216700188283002,
+      "canonical_saved_prediction_value": 0.10216700219040889,
+      "absolute_difference": 3.075788651552003e-10
+    },
+    {
+      "model": "RealMLP",
+      "metric": "log_loss",
+      "reported_before": 0.33264806217858617,
+      "canonical_saved_prediction_value": 0.33264806317738554,
+      "absolute_difference": 9.987993765392389e-10
+    },
+    {
+      "model": "RealMLP",
+      "metric": "ece_10_equal_width",
+      "reported_before": 0.03213595123362202,
+      "canonical_saved_prediction_value": 0.03213595139603961,
+      "absolute_difference": 1.6241758632462577e-10
+    },
+    {
+      "model": "ResidualMLP_focal",
+      "metric": "brier",
+      "reported_before": 0.11493787779490651,
+      "canonical_saved_prediction_value": 0.11493787820853668,
+      "absolute_difference": 4.136301717805324e-10
+    },
+    {
+      "model": "ResidualMLP_focal",
+      "metric": "log_loss",
+      "reported_before": 0.36574250769893646,
+      "canonical_saved_prediction_value": 0.3657425086381456,
+      "absolute_difference": 9.392091548932058e-10
+    },
+    {
+      "model": "ResidualMLP_focal",
+      "metric": "ece_10_equal_width",
+      "reported_before": 0.0942255851684719,
+      "canonical_saved_prediction_value": 0.09422558548985147,
+      "absolute_difference": 3.213795618517423e-10
+    },
+    {
+      "model": "TabNet",
+      "metric": "brier",
+      "reported_before": 0.11289213936846869,
+      "canonical_saved_prediction_value": 0.11289213937929854,
+      "absolute_difference": 1.0829850904947591e-11
+    },
+    {
+      "model": "TabNet",
+      "metric": "log_loss",
+      "reported_before": 0.389257149924201,
+      "canonical_saved_prediction_value": 0.3892571496317767,
+      "absolute_difference": 2.924243069912791e-10
+    },
+    {
+      "model": "TabNet",
+      "metric": "ece_10_equal_width",
+      "reported_before": 0.038082938820399155,
+      "canonical_saved_prediction_value": 0.03808293878680692,
+      "absolute_difference": 3.359223316179438e-11
+    }
+  ],
+  "maximum_absolute_difference": 6.753097081535486e-09
+}
