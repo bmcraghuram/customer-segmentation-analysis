@@ -122,5 +122,7 @@ No academic papers, presentations, posters or interview materials are generated.
     from .report import manifest
     manifest()
     print(summary,flush=True)
+    if summary["failed"]:
+        raise RuntimeError("Release verification has failed checks; inspect APPLICATION_TEST_RESULTS.json")
 
 if __name__=="__main__":verify()

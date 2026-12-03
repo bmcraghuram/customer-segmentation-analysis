@@ -4,7 +4,7 @@ import pandas as pd
 import duckdb
 from sklearn.model_selection import StratifiedKFold
 from .config import ROOT, RUN, HANDOFF, SETTINGS
-from .io import dump, csv, sha
+from .io import dump, csv, sha, read
 
 SPEND = ["MntWines", "MntFruits", "MntMeatProducts", "MntFishProducts", "MntSweetProducts", "MntGoldProds"]
 CHANNEL = ["NumWebPurchases", "NumCatalogPurchases", "NumStorePurchases"]
@@ -66,8 +66,18 @@ def audit_and_split():
         "income_over_200000": int((raw.Income > 200000).sum()), "birth_before_1930": int((raw.Year_Birth < 1930).sum()),
         "deals_exceed_channel_purchases": int((raw.NumDealsPurchases > raw[CHANNEL].sum(axis=1)).sum()),
         "warnings": ["Feature observation windows and response time not verified", "Outliers retained; robust preprocessing compared", "Public dataset license not independently established", "Grouped primary covariates; split differs from simple stratified protocol to prevent duplicate leakage"]}
-    dump(HANDOFF / "DATA_QUALITY_REPORT.json", report)
-    csv(RUN / "splits.csv", cleaned[["row_key", "group_key", "partition"]])
+    frozen=(RUN/"selection_freeze.json").exists()
+    partitions=cleaned[["row_key", "group_key", "partition"]]
+    if frozen:
+        # Audit is allowed after release, but archived evidence must remain byte
+        # stable across operating systems and repeated API/test setup.
+        archived=read(HANDOFF/"DATA_QUALITY_REPORT.json")
+        if archived!=report:raise ValueError("Frozen dataset audit differs; use a new research version")
+        old=pd.read_csv(RUN/"splits.csv",dtype=str)
+        if not old.equals(partitions.astype(str)):raise ValueError("Frozen partition assignments differ")
+    else:
+        dump(HANDOFF / "DATA_QUALITY_REPORT.json", report)
+        csv(RUN / "splits.csv", partitions)
     features = engineer(cleaned)
     with duckdb.connect(str(RUN / "customeriq.duckdb")) as db:
         safe = features.drop(columns=["ID", "Dt_Customer"])
@@ -81,6 +91,7 @@ def audit_and_split():
             "timing": "unverified retrospective aggregate" if c in BEHAVIOR+ENGINEERED else "static or excluded",
             "formula": "deterministic; see customeriq/data.py" if c in ENGINEERED else "raw",
             "missing": int(features[c].isna().sum())})
-    csv(HANDOFF / "FEATURE_REGISTRY.csv", registry)
-    dump(RUN / "dataset_version.json", {"version":"marketing-tsv-v1", "raw_sha256":report["sha256"], "splits_sha256":sha(RUN/"splits.csv")})
+    if not frozen:
+        csv(HANDOFF / "FEATURE_REGISTRY.csv", registry)
+        dump(RUN / "dataset_version.json", {"version":"marketing-tsv-v1", "raw_sha256":report["sha256"], "splits_sha256":sha(RUN/"splits.csv")})
     return features

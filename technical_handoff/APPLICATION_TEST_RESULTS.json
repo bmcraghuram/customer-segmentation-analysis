@@ -10,7 +10,7 @@
     {
       "check": "artifact_manifest_integrity",
       "status": "passed",
-      "checked_files": 968,
+      "checked_files": 971,
       "mismatches": []
     },
     {
@@ -187,7 +187,7 @@
     {
       "check": "unit_integration_api_concurrency_upload_tests",
       "status": "passed",
-      "tests": 16,
+      "tests": 17,
       "failures": 0,
       "errors": 0,
       "skipped": 0
@@ -291,7 +291,7 @@
         "status": "passed",
         "returncode": 0,
         "wheel": "customeriq-0.1.0-py3-none-any.whl",
-        "sha256": "7a515852ba1789b8343728aa4720413e1c7f66f8da8296bf2a5e110f6fc04dcf",
+        "sha256": "76805888f42302a08dd988a7d2f1e8c0a50360c414ecba6185b1869022bcc321",
         "dashboard_assets": [
           "customeriq/web/app.js",
           "customeriq/web/index.html",
@@ -395,5 +395,5 @@
       "reason": "Pull request prepared for review; no claim of completed independent review"
     }
   ],
-  "run_utc": "2026-12-03T15:28:25.426708+00:00"
+  "run_utc": "2026-12-03T15:44:00.869463+00:00"
 }

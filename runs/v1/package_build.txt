@@ -143,7 +143,7 @@ running install_egg_info
 Copying customeriq.egg-info to build\bdist.win-amd64\wheel\.\customeriq-0.1.0-py3.14.egg-info
 running install_scripts
 creating build\bdist.win-amd64\wheel\customeriq-0.1.0.dist-info\WHEEL
-creating 'C:\\Users\\RR\\customer-segmentation-analysis\\dist\\.tmp-6o915084\\customeriq-0.1.0-py3-none-any.whl' and adding 'build\\bdist.win-amd64\\wheel' to it
+creating 'C:\\Users\\RR\\customer-segmentation-analysis\\dist\\.tmp-g7zwx6i9\\customeriq-0.1.0-py3-none-any.whl' and adding 'build\\bdist.win-amd64\\wheel' to it
 adding 'customeriq/__init__.py'
 adding 'customeriq/api.py'
 adding 'customeriq/artifacts.py'

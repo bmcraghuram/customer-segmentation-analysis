@@ -24,6 +24,12 @@ def test_primary_covariates_cannot_cross_holdout(data):
     assert not a&b
     assert not set(EXCLUDED)&set(FEATURE_SETS["behavioral"]+FEATURE_SETS["mixed"])
 
+def test_frozen_audit_preserves_archived_bytes(release):
+    paths=[RUN/'splits.csv',RUN/'dataset_version.json',HANDOFF/'DATA_QUALITY_REPORT.json',HANDOFF/'FEATURE_REGISTRY.csv']
+    before={str(p):sha(p) for p in paths}
+    audit_and_split()
+    assert before=={str(p):sha(p) for p in paths}
+
 def test_nested_group_boundaries(data):
     dev=data[data.partition=="development"]
     a,b=grouped_split(dev)

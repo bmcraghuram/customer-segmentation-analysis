@@ -14,43 +14,43 @@
     7
   ],
   "memory_total_bytes": 16986812416,
-  "process_peak_sampled_rss_bytes": 457170944,
+  "process_peak_sampled_rss_bytes": 457437184,
   "memory_note": "5ms sampled process RSS during primary inference; includes imported libraries, not whole-machine or exact training peak",
   "benchmark": [
     {
       "batch": 1,
       "repeats": 50,
-      "median_ms": 1.94309999642428,
-      "p95_ms": 2.4754049940383993,
-      "customers_per_second": 514.6415531059719
+      "median_ms": 1.5798499953234568,
+      "p95_ms": 1.8487949957489036,
+      "customers_per_second": 632.9714865082879
     },
     {
       "batch": 32,
       "repeats": 50,
-      "median_ms": 1.8463000160409138,
-      "p95_ms": 2.3207549835206005,
-      "customers_per_second": 17331.96106915426
+      "median_ms": 1.1916500079678372,
+      "p95_ms": 1.7966599916690027,
+      "customers_per_second": 26853.522247333956
     },
     {
       "batch": 128,
       "repeats": 50,
-      "median_ms": 1.586400016094558,
-      "p95_ms": 2.6040699885925274,
-      "customers_per_second": 80685.82873260039
+      "median_ms": 1.2855500099249184,
+      "p95_ms": 2.1645000000717114,
+      "customers_per_second": 99568.27740017345
     },
     {
       "batch": 404,
       "repeats": 50,
-      "median_ms": 2.1219500195002183,
-      "p95_ms": 3.3800699951825663,
-      "customers_per_second": 190390.91226811925
+      "median_ms": 1.76090000604745,
+      "p95_ms": 2.144320009392686,
+      "customers_per_second": 229428.13255298135
     },
     {
       "batch": 2000,
       "repeats": 50,
-      "median_ms": 5.270100009511225,
-      "p95_ms": 8.75232499820413,
-      "customers_per_second": 379499.4395534232
+      "median_ms": 4.736850009066984,
+      "p95_ms": 7.837190013378859,
+      "customers_per_second": 422221.51771150116
     }
   ]
 }

@@ -30,17 +30,18 @@ print('installed-wheel API passed')
 installed C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages\customeriq\__init__.py
 installed-wheel API passed
 
-{"event": "request", "path": "/health", "status": 200, "milliseconds": 1.943}
+{"event": "request", "path": "/health", "status": 200, "milliseconds": 1.758}
 HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
-{"event": "request", "path": "/api/overview", "status": 200, "milliseconds": 77.862}
+{"event": "request", "path": "/api/overview", "status": 200, "milliseconds": 74.578}
 HTTP Request: GET http://testserver/api/overview "HTTP/1.1 200 OK"
-{"event": "request", "path": "/api/research/models", "status": 200, "milliseconds": 11.719}
+{"event": "request", "path": "/api/research/models", "status": 200, "milliseconds": 10.727}
 HTTP Request: GET http://testserver/api/research/models "HTTP/1.1 200 OK"
 
 C:\Users\RR\customer-segmentation-analysis\.cleanenv\Scripts\python.exe -I -m pytest C:\Users\RR\customer-segmentation-analysis\tests -q --junitxml=C:\Users\RR\customer-segmentation-analysis\runs\v1\clean_pytest.xml
-................                                                         [100%]
+.................                                                        [100%]
 ============================== warnings summary ===============================
 tests/test_customeriq.py::test_primary_covariates_cannot_cross_holdout
+tests/test_customeriq.py::test_frozen_audit_preserves_archived_bytes
   C:\Users\RR\customer-segmentation-analysis\.cleanenv\Lib\site-packages\customeriq\data.py:47: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
     keys = predictor.fillna("<missing>").astype(str).agg("|".join, axis=1).map(lambda s: hashlib.sha256(s.encode()).hexdigest())
 
@@ -53,5 +54,5 @@ tests/test_customeriq.py::test_real_model_reconstruction
     from scipy.sparse.base import spmatrix
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-16 passed, 3 warnings in 9.95s
+17 passed, 4 warnings in 9.70s
 

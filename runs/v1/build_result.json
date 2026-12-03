@@ -2,7 +2,7 @@
   "status": "passed",
   "returncode": 0,
   "wheel": "customeriq-0.1.0-py3-none-any.whl",
-  "sha256": "7a515852ba1789b8343728aa4720413e1c7f66f8da8296bf2a5e110f6fc04dcf",
+  "sha256": "76805888f42302a08dd988a7d2f1e8c0a50360c414ecba6185b1869022bcc321",
   "dashboard_assets": [
     "customeriq/web/app.js",
     "customeriq/web/index.html",
