@@ -1,40 +1,68 @@
-# CustomerIQ
+# CustomerIQ | Reproducible customer intelligence and causal decision science
 
-**Reproducible CPU customer intelligence, temporal forecasting and randomized marketing evaluation.**
+**Research focus:** Statistical learning, temporal prediction, causal inference, recommendation and constrained optimization.
 
-CustomerIQ extends the original capstone with independently audited research studies and a FastAPI/DuckDB application. Original capstone, research-validation branch, deployed V1 response model and all 1,714 frozen V1/V2 evidence files remain preserved. [PR #2](https://github.com/bmcraghuram/customer-segmentation-analysis/pull/2) is for review; main is not merged.
+## 1. Research questions
+Does segmentation add predictive value, when do modern tabular models improve on conventional models, and can temporal and randomized experiments support more reliable customer decisions?
 
-## Phase 3 actual findings
+## 2. Study sequence
+| Phase | Design and methods | Evidence |
+| --- | --- | --- |
+| V1 | Grouped campaign-response development; clustering, tabular models, calibration and budget ranking | [Summary](technical_handoff/PROJECT_SUMMARY.md) |
+| V2 | Cohort-policy sensitivity; separate Bank and COIL benchmarks; official TabPFN; safe RealMLP reconstruction; exact optimization | [Validation](technical_handoff/v2/FINAL_VALIDATION_REPORT.md) |
+| V3 | Chronological retail forecasting/recommendation; randomized Hillstrom policy evaluation; causal learners and exact constraints | [Handoff index](technical_handoff/v3/HANDOFF_INDEX.md) |
 
-- **Randomized email effect:** Hillstrom mens-email versus no-email estimated visit ATE **0.0774** (95% grouped interval **[0.0633, 0.0924]**) on 8,456 held-out customers. This identifies an average randomized contrast under the experiment assumptions, not individual effects.
-- **Personalization remains inconclusive:** at 20% budget, frozen uplift versus response ranking difference **0.0034** visits per eligible customer, interval **[-0.0042, 0.0116]**. The prespecified .005 improvement is not established. Both email arms remain distinct.
-- **Negative value-model result:** the frozen hybrid_soft model has 90-day spending MAE **GBP 622.12**, versus historical baseline **GBP 586.49**, on 2,768 September customers. It worsened MAE by **6.1%**. No retrospective model replacement.
-- **Executed temporal intelligence:** historical RFM/mixtures/density/PCA, direct and matched hybrids, Cox censor-aware repeat risk, popularity/cosine/SVD recommendations, policy cost scenarios and bounded exact optimization. Official EconML causal forest and S/T/X/R/DR ran on CPU. Invalid BG/NBD and Gamma-Gamma assumptions/numerics are documented, not turned into favorable scores.
+The historical capstone, deployed V1 response model and 1,714 frozen V1/V2 evidence files are preserved. The five datasets are distinct; no unrelated customer histories are joined.
 
-![Actual dataset-specific retail application](technical_handoff/v3/screenshots/retail-desktop.png)
+## 3. Methodology
+1. Audit sources, permissions, observation windows, duplicate groups, outcome definitions and potential leakage.
+2. Define grouped development/holdout or chronological partitions; commit protocols and selection rules before final outcomes.
+3. Fit training-only feature transformations and compare conventional, modern tabular and hybrid segmentation models.
+4. Evaluate calibration, ranking, robustness and uncertainty; retain negative and inconclusive results.
+5. Construct temporal RFM and purchase features; compare historical, direct and hybrid spending/repeat forecasts, censor-aware Cox and popularity/cosine/SVD recommendations.
+6. Fit randomized-treatment S/T/X/R/DR learners and EconML causal forest; evaluate fixed policies with known assignment probabilities and grouped uncertainty.
+7. Compare greedy and bounded exact budget optimization under explicit cost/value assumptions; validate model artifacts, API and local dashboards.
+
+## 4. Results
+
+| Study | Recorded result |
+| --- | --- |
+| Frozen V1 response model | AP 0.4018; ROC-AUC 0.8402; Brier 0.1017 |
+| V1 targeting | 2.74× prevalence lift; 32/59 responders captured at ~20% budget |
+| V1 hard-segment AP difference | +0.0022, interval −0.0073 to +0.0110; inconclusive |
+| V2 exact vs greedy | Greedy suboptimal in 8/27 fixed instances; maximum assumed-objective gap 8.68% |
+| V3 recommendation | SVD NDCG@20 gain +0.1020, descriptive interval [0.0962, 0.1090] |
+| V3 randomized mens email vs no email | AIPW visit ATE 0.0774, interval [0.0633, 0.0924]; 8,456 held-out observations |
+| V3 personalized uplift vs response ranking | Difference 0.0034 visits per eligible customer at 20% budget, interval [−0.0042, 0.0116]; prespecified meaningful benefit not established |
+| V3 90-day gross spending | Hybrid MAE £622.12 vs £586.49 historical baseline on 2,768 September customers; 6.1% worse |
+
+BG/NBD numerical failures and invalid initial Gamma-Gamma population-mean assumptions remain documented. The V3 two prespecified practical-improvement hypotheses were not supported. The separate Bank and COIL tasks are not direct external validation. The TabPFN benchmark is partial due to CPU limits.
+
+![Dataset-specific retail application](technical_handoff/v3/screenshots/retail-desktop.png)
 
 ![Randomized policy uncertainty](technical_handoff/v3/figures/policy_uncertainty.png)
 
-## Scientific boundaries
+## 5. Reproduce and inspect
+1. Clone the repository and check out `customeriq-advanced`. Read the [V3 protocol](technical_handoff/v3/RESEARCH_PROTOCOL.md), [reproduction instructions](technical_handoff/v3/REPRODUCIBILITY.md) and [data provenance](technical_handoff/v3/DATASET_PROVENANCE_AND_LICENSING.md).
+2. Install the recorded CPU environment on Windows:
+   ```powershell
+   python -m venv .venv
+   .venv/Scripts/python -m pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+   .venv/Scripts/python -m pip install -r requirements-phase3.lock
+   .venv/Scripts/python -m pip install . --no-deps
+   ```
+   On Linux use `.venv/bin/python`; consult the environment and reproduction records for compatibility.
+3. Review frozen results before attempting retraining. Public retail evidence supports saved metric recomputation; Hillstrom record-level predictions and parameters require separately authorized local artifacts.
+4. Launch the local research application:
+   ```powershell
+   .venv/Scripts/python -m customeriq.cli serve
+   ```
+   Open http://127.0.0.1:8000. V1 scoring remains unchanged; V3 modules are separate historical demonstrations.
+5. Review [validation](technical_handoff/v3/FINAL_VALIDATION_REPORT.md) and [architecture](technical_handoff/v3/SYSTEM_ARCHITECTURE.md). Production-mode use requires [secure configuration](technical_handoff/v2/PRODUCTION_SECURITY.md) and a trusted V3 manifest pin. Local tests do not establish a live secure enterprise deployment.
 
-Retail II predicts strictly future **90-day positive gross GBP purchases**, not net profit or unqualified lifetime value. Hillstrom measures two-week randomized email visits/conversions/spending. **No unrelated customers or histories are joined.** Its public challenge invites analysis but provides no verified redistribution license; raw records and customer-level causal artifacts remain local, with published fingerprints. Retail is CC BY4.0. Financial scenarios use explicit assumptions and do not establish realized business profit.
+## 6. Evidence and research boundaries
+[Value](technical_handoff/v3/CUSTOMER_VALUE_RESULTS.csv) · [Retention](technical_handoff/v3/RETENTION_SURVIVAL_RESULTS.csv) · [Recommendations](technical_handoff/v3/RECOMMENDATION_FINAL_RESULTS.csv) · [Causal evaluation](technical_handoff/v3/CAUSAL_UPLIFT_RESULTS.csv) · [Hypotheses](technical_handoff/v3/HYPOTHESIS_STATUS.json) · [Model cards](technical_handoff/v3/MODEL_CARDS.md) · [Limitations](technical_handoff/v3/RESEARCH_LIMITATIONS.md) · [Contribution disclosure](technical_handoff/v3/CONTRIBUTION_DISCLOSURE.md).
 
-The [protocol](technical_handoff/v3/RESEARCH_PROTOCOL.md) was committed before final outcomes, followed by [frozen selections](runs/v3). Primary practical-effect tests use paired/profile-clustered intervals and Holm adjustment; negative/inconclusive findings remain. [Value](technical_handoff/v3/CUSTOMER_VALUE_RESULTS.csv), [retention/survival](technical_handoff/v3/RETENTION_SURVIVAL_RESULTS.csv), [recommendations](technical_handoff/v3/RECOMMENDATION_FINAL_RESULTS.csv), [causal policy](technical_handoff/v3/CAUSAL_UPLIFT_RESULTS.csv), [limitations](technical_handoff/v3/RESEARCH_LIMITATIONS.md).
+Retail forecasts concern finite-horizon positive gross purchases, not net margin or permanent churn. Hillstrom redistribution rights remain unverified; raw records and record-level causal artifacts stay local. COIL rights conflict remains unresolved. Costs and values are assumptions, not realized profit; causal effects are average experimental contrasts, not identified individual effects. Docker runtime and independent scientific/security review remain outstanding.
 
-## Run on CPU
-
-```powershell
-python -m venv .venv
-.venv/Scripts/python -m pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
-.venv/Scripts/python -m pip install -r requirements-phase3.lock
-.venv/Scripts/python -m pip install . --no-deps
-.venv/Scripts/python -m customeriq.cli serve
-```
-
-Open http://127.0.0.1:8000. Linux uses `.venv/bin/python`. V1 scoring stays unchanged; V3 views are clearly dataset-specific historical demonstrations. Local development mode is loopback only. Production retains [V2 secure configuration](technical_handoff/v2/PRODUCTION_SECURITY.md) and additionally requires `CUSTOMERIQ_V3_MANIFEST_SHA256` for V3 evidence endpoints. Authentication/RBAC, strict inputs, request limits, audit and rate controls remain. Raw Hillstrom customers are never served. See [architecture](technical_handoff/v3/SYSTEM_ARCHITECTURE.md), [reproducibility](technical_handoff/v3/REPRODUCIBILITY.md), [model cards](technical_handoff/v3/MODEL_CARDS.md) and [actual validation](technical_handoff/v3/FINAL_VALIDATION_REPORT.md).
-
-## Prior evidence and provenance
-
-V1 frozen calibrated logistic: AP .4018, ROC-AUC .8402, Brier .1017. V2 includes cohort-policy sensitivity, separate Bank/COIL benchmarks, safe RealMLP reconstruction and official licensed TabPFN marketing evaluation; CPU-blocked tasks and COIL rights conflicts remain explicit. [V1 handoff](technical_handoff), [V2 handoff](technical_handoff/v2), [V2 README](archive/README_CUSTOMERIQ_V2.md), [original capstone](archive/README_CAPSTONE.md).
-
-No paid/GPU compute, unsupported novelty or manufactured significance. [AI-assisted contributions](technical_handoff/v3/CONTRIBUTION_DISCLOSURE.md); independent review required. No manuscripts, posters, presentations or interview materials generated. Code [MIT](LICENSE); data/model rights separate.
+Unpublished empirical research. Development assistance and personal contribution boundaries are documented in the contribution disclosure. [Code license](LICENSE); data/model terms separate. [Original capstone](archive/README_CAPSTONE.md) · [V2 README](archive/README_CUSTOMERIQ_V2.md). [PR #2](https://github.com/bmcraghuram/customer-segmentation-analysis/pull/2) remains open for review; no merge or visibility change.
