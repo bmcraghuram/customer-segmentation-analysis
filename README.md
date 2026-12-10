@@ -1,5 +1,8 @@
 # CustomerIQ | Reproducible customer intelligence and causal decision science
 
+**[Interactive research walkthrough](RESEARCH_WALKTHROUGH.ipynb)** — Start here for the scientific question, experimental design, step-by-step executable cells, result comparisons and interpretation. Open locally in JupyterLab to run the interactive controls. The notebook reanalyzes archived evidence; the original training and validation records remain authoritative.
+
+
 **Research focus:** Statistical learning, temporal prediction, causal inference, recommendation and constrained optimization.
 
 ## 1. Research questions
