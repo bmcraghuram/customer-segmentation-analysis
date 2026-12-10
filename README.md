@@ -5,7 +5,7 @@ This repository began with an MS Business Analytics capstone-related segmentatio
 
 **[Explore the research implementation](https://github.com/bmcraghuram/customer-segmentation-analysis/tree/customeriq-advanced)** · [Cell-based research notebook](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/RESEARCH_WALKTHROUGH.ipynb) · [Evidence index](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/HANDOFF_INDEX.md) · [Complete file map](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/REPOSITORY_MAP.md)
 
-![Temporal recommendation results](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/figures/recommendation_ndcg.png)
+![Temporal recommendation results](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/figures/recommendation_ndcg.png?raw=true)
 
 ## Results at a glance
 
@@ -30,7 +30,7 @@ The five datasets are separate research tasks. The recommendation result is offl
 | Actual implementation | [Source code](https://github.com/bmcraghuram/customer-segmentation-analysis/tree/customeriq-advanced/customeriq), [reproduction guide](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/REPRODUCIBILITY.md) |
 | Local dashboard | [Setup and screenshots](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/README.md) |
 
-![Local retail dashboard](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/screenshots/retail-desktop.png)
+![Local retail dashboard](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/screenshots/retail-desktop.png?raw=true)
 
 The advanced study remains on `customeriq-advanced` under [pull request #2](https://github.com/bmcraghuram/customer-segmentation-analysis/pull/2). It preserves the original capstone baseline and is not merged pending review of dataset/model rights and scientific limitations.
 
