@@ -1,4 +1,14 @@
-# Extended Customer Segmentation Analysis
+# CustomerIQ — customer intelligence and decision science
+
+**Research update:** The advanced implementation is available on the [customeriq-advanced branch](https://github.com/bmcraghuram/customer-segmentation-analysis/tree/customeriq-advanced) and [pull request #2](https://github.com/bmcraghuram/customer-segmentation-analysis/pull/2). It extends the original MSBA capstone-related analysis into an AI-assisted, unpublished research platform for tabular learning, temporal retail forecasting, recommendation, randomized marketing evaluation and constrained optimization.
+
+Start with the [advanced README](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/README.md), [V3 evidence index](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/HANDOFF_INDEX.md) and [limitations](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/RESEARCH_LIMITATIONS.md). The advanced branch remains under review; dataset/model rights and independent scientific review remain outstanding. No production deployment or actual profit is claimed.
+
+**Historical methodology note:** Predicting generated cluster labels measures surrogate separability, not independent business validation. Stability does not establish natural customer categories. The earlier so-called behavioral-only feature set included demographics, and silhouette values from different feature spaces are not directly comparable. The advanced branch documents corrected evaluation and negative findings.
+
+---
+
+## Historical analysis: Extended Customer Segmentation Analysis
 
 **Testing whether a K-means segmentation pipeline holds up under scrutiny — method comparison, stability testing, and independent validation.**
 
