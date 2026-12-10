@@ -1,5 +1,8 @@
 # CustomerIQ | Customer intelligence and decision science
 
+**[Interactive research walkthrough](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/RESEARCH_WALKTHROUGH.ipynb)** — Start here for the scientific question, experimental design, step-by-step executable cells, result comparisons and interpretation. Open locally in JupyterLab to run the interactive controls. The notebook reanalyzes archived evidence; the original training and validation records remain authoritative.
+
+
 **Research focus:** Tabular machine learning, longitudinal customer behavior, causal marketing and constrained optimization.
 
 This is the public entry point to an extension of the original MSBA capstone-related analysis. The [advanced research implementation](https://github.com/bmcraghuram/customer-segmentation-analysis/tree/customeriq-advanced) is under review in [PR #2](https://github.com/bmcraghuram/customer-segmentation-analysis/pull/2); the original code is retained on main.
