@@ -1,49 +1,45 @@
-# CustomerIQ | Customer intelligence and decision science
+# CustomerIQ
+### Customer intelligence, temporal machine learning and causal marketing
 
-**[Interactive research walkthrough](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/RESEARCH_WALKTHROUGH.ipynb)** — Start here for the scientific question, experimental design, step-by-step executable cells, result comparisons and interpretation. Open locally in JupyterLab to run the interactive controls. The notebook reanalyzes archived evidence; the original training and validation records remain authoritative.
+This repository began with an MS Business Analytics capstone-related segmentation analysis. The extended research investigates whether segmentation adds predictive information, how to evaluate future customer behavior without leakage, and how to estimate marketing policy value under randomized treatment.
 
+**[Explore the research implementation](https://github.com/bmcraghuram/customer-segmentation-analysis/tree/customeriq-advanced)** · [Cell-based research notebook](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/RESEARCH_WALKTHROUGH.ipynb) · [Evidence index](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/HANDOFF_INDEX.md) · [Complete file map](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/REPOSITORY_MAP.md)
 
-**Research focus:** Tabular machine learning, longitudinal customer behavior, causal marketing and constrained optimization.
+![Temporal recommendation results](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/figures/recommendation_ndcg.png)
 
-This is the public entry point to an extension of the original MSBA capstone-related analysis. The [advanced research implementation](https://github.com/bmcraghuram/customer-segmentation-analysis/tree/customeriq-advanced) is under review in [PR #2](https://github.com/bmcraghuram/customer-segmentation-analysis/pull/2); the original code is retained on main.
+## Results at a glance
 
-## 1. Research questions
-- Does customer segmentation improve response prediction beyond direct supervised learning?
-- How do modern tabular architectures compare with conventional baselines?
-- Can temporal purchase histories support recommendations and finite-horizon spending forecasts?
-- How do randomized marketing policies and budget constraints affect estimated decision value?
-
-## 2. Data and methodology
-1. Audit public dataset provenance, duplicate profiles, feature timing and eligible observations. The original industry client data are confidential and not included.
-2. Compare RFM, clustering, conventional and modern tabular models using shared grouped development partitions and frozen selection.
-3. Evaluate prediction, calibration, segmentation stability and retrospective targeting on held-out data.
-4. Add separate chronological retail and randomized email studies; never join unrelated customers across datasets.
-5. Compare response ranking, uplift policies and constrained optimization with appropriate uncertainty and assumptions.
-6. Preserve predictions, protocols, reproducibility records and failed hypotheses; validate the local research application.
-
-## 3. Key findings
-
-| Study | Recorded result |
+| Research question | Observed result |
 | --- | --- |
-| Original response prediction | ROC-AUC 0.8402, AP 0.4018 |
-| Original retrospective targeting | 2.74× prevalence lift; 32 of 59 responders captured targeting 80 of 404 customers |
-| Incremental hard-segment AP | +0.0022; 95% interval crosses zero |
-| Temporal recommendation | SVD minus popularity NDCG@20 +0.1020 (descriptive 95% interval 0.0962–0.1090) |
-| Randomized email average effect | +7.74 pp visit probability (95% interval 6.33–9.24 pp) |
-| Personalized uplift superiority | Not established at 20% budget |
-| 90-day spending forecast | Selected hybrid MAE £622.12 vs historical £586.49; worse |
+| Campaign response ranking | 0.8402 ROC-AUC; 2.74× retrospective targeting lift |
+| Incremental segmentation benefit | +0.0022 AP, interval includes zero |
+| Temporal recommendations | +0.1020 NDCG@20 versus popularity |
+| Randomized email average visit effect | +7.74 percentage points; 95% interval +6.33 to +9.24 |
+| Personalized uplift over response ranking | Practical advantage not established |
+| Advanced spending prediction | 6.1% worse MAE than history baseline |
 
-These are dataset-specific empirical findings, not realized commercial revenue, individual causal effects or a validated joined pipeline.
+The five datasets are separate research tasks. The recommendation result is offline ranking, and the randomized average effect does not establish individualized targeting superiority or actual profit.
 
-## 4. Start here
-- [Advanced research README](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/README.md) — full setup and study sequence.
-- [V1 evidence](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/PROJECT_SUMMARY.md) · [V2 validation](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v2/FINAL_VALIDATION_REPORT.md) · [V3 handoff](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/HANDOFF_INDEX.md).
-- [V3 protocol](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/RESEARCH_PROTOCOL.md) · [Reproducibility](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/REPRODUCIBILITY.md) · [Limitations](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/RESEARCH_LIMITATIONS.md) · [Contribution disclosure](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/CONTRIBUTION_DISCLOSURE.md).
+## Explore the study
 
-## 5. Run the historical baseline on main
-Clone this repository and install its requirements in an isolated Python environment. Open [Extended_Customer_Segmentation_Analysis.ipynb](Extended_Customer_Segmentation_Analysis.ipynb) or run the numbered scripts from the root. This is the archived initial analysis, not the advanced application; for the latter, follow the advanced README on its branch.
+| Research phase | Start here |
+| --- | --- |
+| Original response study | [V1 evidence](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/PROJECT_SUMMARY.md) |
+| Robustness, modern tabular models and exact optimization | [V2 validation](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v2/FINAL_VALIDATION_REPORT.md) |
+| Temporal retail, randomized treatment and policy evaluation | [V3 handoff](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/HANDOFF_INDEX.md) |
+| Actual implementation | [Source code](https://github.com/bmcraghuram/customer-segmentation-analysis/tree/customeriq-advanced/customeriq), [reproduction guide](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/REPRODUCIBILITY.md) |
+| Local dashboard | [Setup and screenshots](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/README.md) |
 
-Historical caveats: predicting generated cluster labels is surrogate separability, not independent business validation; stability does not establish natural customer types. The earlier behavioral-only set included demographics, and silhouette across different feature spaces is not directly comparable. The advanced study corrects these interpretations. See [historical report](technical_report.md).
+![Local retail dashboard](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/screenshots/retail-desktop.png)
 
-## 6. Research status
-Unpublished empirical work. Development assistance and personal contribution boundaries are recorded in the contribution disclosure. Dataset/model rights are separate from the code license; no production deployment or independent scientific review claimed. Advanced branch remains unmerged pending rights and review checks.
+The advanced study remains on `customeriq-advanced` under [pull request #2](https://github.com/bmcraghuram/customer-segmentation-analysis/pull/2). It preserves the original capstone baseline and is not merged pending review of dataset/model rights and scientific limitations.
+
+## Historical analysis on main
+
+The original notebook and numbered Python scripts remain here for historical reproducibility. To inspect them, install the original dependencies in an isolated environment, open [Extended_Customer_Segmentation_Analysis.ipynb](Extended_Customer_Segmentation_Analysis.ipynb), or run scripts 01–06 in order. This is not the advanced application. See [the historical report](technical_report.md).
+
+The original cluster-label classification measures surrogate separability rather than independent validation. Stability does not establish natural customer types, and silhouette scores from different feature spaces are not directly comparable. The advanced study corrects these interpretations.
+
+[Research limitations](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/RESEARCH_LIMITATIONS.md) · [Contributions](https://github.com/bmcraghuram/customer-segmentation-analysis/blob/customeriq-advanced/technical_handoff/v3/CONTRIBUTION_DISCLOSURE.md)
+
+Unpublished empirical work; no actual revenue, individualized causal effects, or fully deployed enterprise system claimed. The original industry dataset is confidential and not included.
