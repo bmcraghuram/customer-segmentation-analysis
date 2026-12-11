@@ -73,3 +73,6 @@ Open http://127.0.0.1:8000. Linux uses `.venv/bin/python`. The retail and random
 
 Unpublished research. Bank and COIL are separate prediction benchmarks; COIL rights conflict and Hillstrom redistribution rights remain unresolved. TabPFN evaluation is partial. Spending is finite-horizon gross positive purchases, not lifetime value or margin. No identified individual causal effects, actual revenue or independent scientific/security review. [Pull request #2](https://github.com/bmcraghuram/customer-segmentation-analysis/pull/2) is open for review.
 
+## Evidence verification
+
+[Full-table numerical reanalysis](EVIDENCE_REANALYSIS.json) · [Run the source and notebook validation](RESEARCH_EXECUTION.md). The audit distinguishes recalculation from fresh training and records failure states explicitly.
