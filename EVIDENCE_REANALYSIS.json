@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-11",
+  "scope": "Independent arithmetic and consistency reanalysis of committed numerical evidence using JavaScript; no model training, raw-source inference, Python notebook execution, or third-party replication is claimed. All rows of the listed text evidence were read; no restricted record-level content is reproduced in this receipt.",
+  "source_blobs": {
+    "runs/v3/retail_final_predictions.csv": {
+      "git_blob_sha": "bbd7a9cb2f5d9656f486743ade037c0fa356cef9",
+      "rows": 2768
+    },
+    "runs/v3/recommend_final_customer_metrics.csv": {
+      "git_blob_sha": "e3e50ed64750b953480d3f686aac8ad2922d8c63",
+      "rows": 16608
+    },
+    "technical_handoff/v3/RECOMMENDATION_FINAL_RESULTS.csv": {
+      "git_blob_sha": "da8d05e6124db275bde78a2c57ffd07ade968aeb",
+      "rows": 6
+    },
+    "technical_handoff/v3/CUSTOMER_VALUE_RESULTS.csv": {
+      "git_blob_sha": "407c0c5435016b78a6429488a0f95f5739fc0209",
+      "rows": 14
+    },
+    "technical_handoff/v3/CAUSAL_EXACT_VS_GREEDY.csv": {
+      "git_blob_sha": "466e5cc415467a450b92610a6d9ae56c70d17f4e",
+      "rows": 54
+    }
+  },
+  "status": "passed",
+  "checks": [
+    {
+      "name": "Unique fixed-cutoff retail cohort",
+      "passed": true,
+      "details": 2768
+    },
+    {
+      "name": "MAE against frozen summary",
+      "passed": true,
+      "details": {
+        "historical_model_summary": "586.4920610549133",
+        "hybrid_model_summary": "622.1188996110046",
+        "recomputed": [
+          586.4920610549143,
+          622.1188996110043
+        ]
+      }
+    },
+    {
+      "name": "Per-customer recommendation rows unique",
+      "passed": true,
+      "details": 16608
+    },
+    {
+      "name": "Recommendation aggregates",
+      "passed": true,
+      "details": {
+        "compared": 12,
+        "max_error": 6.938893903907228e-16
+      }
+    },
+    {
+      "name": "Exact objective not below greedy",
+      "passed": true,
+      "details": {
+        "cases": 54
+      }
+    }
+  ],
+  "results": {
+    "customers": 2768,
+    "unique_customers": 2768,
+    "retail_historical_mae": 586.4920610549143,
+    "retail_hybrid_soft_mae": 622.1188996110043,
+    "relative_mae_reduction": -0.060745645033981416,
+    "recommendation_rows": 16608,
+    "ndcg20_difference": 0.10203923664014639,
+    "max_recommendation_summary_discrepancy": 6.938893903907228e-16,
+    "exact_cases": 54,
+    "greedy_suboptimal": 44
+  }
+}
