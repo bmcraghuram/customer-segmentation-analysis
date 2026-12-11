@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "commit": "2f6d0fcbdf3a2fc5b24f7025bc162fb02311c7e7",
+  "python": "3.14.10",
+  "kernel": "research-audit",
+  "packages": {
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0",
+    "ipython": "9.19.1",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2"
+  },
+  "source_notebook_sha256": "7ff57628b2e2225cd79f95d88d7eb664f787849c919429670f5686c46887c941",
+  "source_audit": {
+    "tracked_files": 2078,
+    "python_files": [
+      {
+        "path": "01_clean_features.py",
+        "sha256": "f8f4fccc8526078399e95bbae3d0f51e41649d2c2cd6df37ada9755580b0ffe2",
+        "lines": 42,
+        "definitions": 0
+      },
+      {
+        "path": "02_encode_pca.py",
+        "sha256": "21cf8af43d30612ee25865e7bcb495cfb946a47c01c0a7bf81aae8088c427fa2",
+        "lines": 69,
+        "definitions": 1
+      },
+      {
+        "path": "03_cluster_comparison.py",
+        "sha256": "b1d72ad6eb8453b1b49520c3fe6dd8c7498825dfac91aa11b7aeba5f5a757af9",
+        "lines": 54,
+        "definitions": 0
+      },
+      {
+        "path": "04_stability.py",
+        "sha256": "ed629b91baf5a8ef1784d701ba3b4a051b8fa96c7e4ca7c786a3c7462046d708",
+        "lines": 54,
+        "definitions": 0
+      },
+      {
+        "path": "05_supervised_validation.py",
+        "sha256": "33fe53c8e1f98f3666c199986312f6ac710de1540fb71b12a2cb531ce9c5e219",
+        "lines": 55,
+        "definitions": 0
+      },
+      {
+        "path": "06_sensitivity_check.py",
+        "sha256": "2a098c55498c3894ff579756fdd56199eb4afad27f24b8253cb03edd2ce0f27a",
+        "lines": 50,
+        "definitions": 0
+      },
+      {
+        "path": "customeriq/__init__.py",
+        "sha256": "5eebd7bf401038a773087319f15aeb4436c1444905aef4614a95569f2f571b83",
+        "lines": 2,
+        "definitions": 0
+      },
+      {
+        "path": "customeriq/api.py",
+        "sha256": "30ef49a73edcda48f39149c893fb84f28c0ae8afa5308ea4a2f327d7a894c328",
+        "lines": 281,
+        "definitions": 31
+      },
+      {
+        "path": "customeriq/artifacts.py",
+        "sha256": "764f6f3e37e07d0baeb221c40f7e996014ce40bdbba12b71c521a4ea41f5e2b9",
+        "lines": 167,
+        "definitions": 6
+      },
+      {
+        "path": "customeriq/calibration.py",
+        "sha256": "c1b547297cabdf6fcab29e15aa21b6b371016e90b214d637162e10e35f3072f9",
+        "lines": 26,
+        "definitions": 7
+      },
+      {
+        "path": "customeriq/cli.py",
+        "sha256": "5eb2cae8d878a17257bc96653735a296bf9f90dc857cc71d0095e7107817f852",
+        "lines": 50,
+        "definitions": 1
+      },
+      {
+        "path": "customeriq/config.py",
+        "sha256": "ba0510563d49fab09944e0d1f8d195ac0a6cb226a7311f3994209f62e7810a7b",
+        "lines": 17,
+        "definitions": 1
+      },
+      {
+        "path": "customeriq/data.py",
+        "sha256": "0449f5afffd95d4c7077b645840670443d898e6f3b6918bb86d428e0b1c15dbe",
+        "lines": 97,
+        "definitions": 2
+      },
+      {
+        "path": "customeriq/evaluation.py",
+        "sha256": "3df12762343cddfec36f1108b068805b2e2704cc781aff7bd44e7b440bfe5eba",
+        "lines": 247,
+        "definitions": 9
+      },
+      {
+        "path": "customeriq/followup/__init__.py",
+        "sha256": "8f827cef9ec2dfead52da936ad950dc8cf67c30ef351a7e1bf4c2a2efff9ba1e",
+        "lines": 1,
+        "definitions": 0
+      },
+      {
+        "path": "customeriq/followup/acquire.py",
+        "sha256": "7dc46be00372d3c7466df6d083f6fe3a1b75eda7bf28577879dc7ecc66d948c4",
+        "lines": 36,
+        "definitions": 2
+      },
+      {
+        "path": "customeriq/followup/benchmark.py",
+        "sha256": "dcb37606cd372e94a5e4b6ab7438ee330a640b790aaa8924da913a4801041f7f",
+        "lines": 170,
+        "definitions": 6
+      },
+      {
+        "path": "customeriq/followup/browser.py",
+        "sha256": "2cfc012eadeab98e9c2348a7a70a24f1b96f72694c78618a41a2822abf5ca707",
+        "lines": 55,
+        "definitions": 1
+      },
+      {
+        "path": "customeriq/followup/common.py",
+        "sha256": "469540fb34575fe40666d0c33d0e42cbe863ac1533bf41358b46997681a76a1f",
+        "lines": 25,
+        "definitions": 2
+      },
+      {
+        "path": "customeriq/followup/decision.py",
+        "sha256": "df025ab96ca3019210a511d9674f5705dde0131f1c8ccc21eaec641d3692c5a9",
+        "lines": 86,
+        "definitions": 3
+      },
+      {
+        "path": "customeriq/followup/foundation_report.py",
+        "sha256": "6d01cba4368e83d6a362f38baaffc456004f3fc4e5e71acf65357b9cabefdb24",
+        "lines": 75,
+        "definitions": 1
+      },
+      {
+        "path": "customeriq/followup/package.py",
+        "sha256": "3e01bba5b72af38406b04270a4d2bc689b005e1d7dc222dde6ab74f3ff9cfb7e",
+        "lines": 31,
+        "definitions": 1
+      },
+      {
+        "path": "customeriq/followup/realmlp.py",
+        "sha256": "cbb1fedf290b3ec6a9782b37ba79b2b5a17afd09d3d348450c994942a26c1197",
+        "lines": 54,
+        "definitions": 3
+      },
+      {
+        "path": "customeriq/followup/report.py",
+        "sha256": "e7a6c41459ae52bc0a6a953a4204ab142943946a00cc7d0173b9c88d6574f7de",
+        "lines": 278,
+        "definitions": 4
+      },
+      {
+        "path": "customeriq/followup/tabpfn.py",
+        "sha256": "51a919dbde2683378ad993631e7398cd963f05821472c99f8591eb840926ef15",
+        "lines": 122,
+        "definitions": 6
+      },
+      {
+        "path": "customeriq/followup/tabular.py",
+        "sha256": "a713f34a9e095015c6339f5f6f599a80af3182d298410275039869a5848a918b",
+        "lines": 50,
+        "definitions": 10
+      },
+      {
+        "path": "customeriq/followup/validate.py",
+        "sha256": "44c985872c3a437bf0e28206787eeb09691998198eb51da24012477295aa1639",
+        "lines": 132,
+        "definitions": 2
+      },
+      {
+        "path": "customeriq/io.py",
+        "sha256": "b8191f1b75588cc3910c213454dab658b15fe65ff8e8fcd8a7c651226773bd80",
+        "lines": 35,
+        "definitions": 5
+      },
+      {
+        "path": "customeriq/metrics.py",
+        "sha256": "edbc2107065575b2b5ad081414c1fcddeaec0edc15790d60200e8a080cd5576a",
+        "lines": 58,
+        "definitions": 5
+      },
+      {
+        "path": "customeriq/model_audit.py",
+        "sha256": "3285230e0ad3a506f34c7924513e10a14fdf20b7bc9935bf75fc21bed24eeabf",
+        "lines": 51,
+        "definitions": 1
+      },
+      {
+        "path": "customeriq/models.py",
+        "sha256": "b25d05e42ea21f732e45ca1504db7eb8cca7231aaddc036c44cf633c0e10085b",
+        "lines": 87,
+        "definitions": 6
+      },
+      {
+        "path": "customeriq/neural.py",
+        "sha256": "38d0db2d99e241b9189625fccfee8be4d2455b9be178d0a8a47e05218b2e547c",
+        "lines": 74,
+        "definitions": 9
+      },
+      {
+        "path": "customeriq/optimization.py",
+        "sha256": "65cc54359659aaa5b92d136f8ec5e998b840d8853c4479cc87a3326ba2e09806",
+        "lines": 29,
+        "definitions": 2
+      },
+      {
+        "path": "customeriq/phase3/__init__.py",
+        "sha256": "6dc074f16992d3b0c5dcfac6586f4a698d301c323cda2f89848cd1569bd30036",
+        "lines": 1,
+        "definitions": 0
+      },
+      {
+        "path": "customeriq/phase3/acquire.py",
+        "sha256": "b95cce329da770d43d1292a65e34a6e613220f8401806b9842c6769c610145aa",
+        "lines": 54,
+        "definitions": 2
+      },
+      {
+        "path": "customeriq/phase3/browser.py",
+        "sha256": "d8ab96b3f120dab4a91142fefdae38d5aa3febf6f5427444bcbc7c196b0ade99",
+        "lines": 40,
+        "definitions": 1
+      },
+      {
+        "path": "customeriq/phase3/causal.py",
+        "sha256": "4cbb6c12492a7eebe9cd429341352a73044fe47bddb26fb1c7e8427575e833b8",
+        "lines": 145,
+        "definitions": 6
+      },
+      {
+        "path": "customeriq/phase3/common.py",
+        "sha256": "5983bc4f2486d4ff2309f8d2d405e1a53a5456f4ad172db1d6bf73e044a8dc39",
+        "lines": 22,
+        "definitions": 1
+      },
+      {
+        "path": "customeriq/phase3/data.py",
+        "sha256": "2cc4b2c3038f7a96980d5fe41fdba974c8bc84a8c1cefbbe8e79248e5ac8f11a",
+        "lines": 82,
+        "definitions": 5
+      },
+      {
+        "path": "customeriq/phase3/decision.py",
+        "sha256": "8471bcd0521bd2b113f82e2843841e538c22bfa647f721772e1e5c7d9d304346",
+        "lines": 39,
+        "definitions": 1
+      },
+      {
+        "path": "customeriq/phase3/package.py",
+        "sha256": "c478b03d0518316189ef07ce528a6ed4e1a8e5e97a22ef4db50879aa5b441917",
+        "lines": 28,
+        "definitions": 1
+      },
+      {
+        "path": "customeriq/phase3/portable.py",
+        "sha256": "115fc3634565456b693228c505b8594eb887b4fd3f5a1e3e301681f1610ab149",
+        "lines": 39,
+        "definitions": 3
+      },
+      {
+        "path": "customeriq/phase3/recommend.py",
+        "sha256": "0abbeeff031444c859b1261a0066c13af03d080d6e395d6491853745739dc788",
+        "lines": 50,
+        "definitions": 1
+      },
+      {
+        "path": "customeriq/phase3/report.py",
+        "sha256": "eac5f774fc66f3d9e6efeefff144d26c37cf38dbf74dc5a29ea48329a857f990",
+        "lines": 227,
+        "definitions": 4
+      },
+      {
+        "path": "customeriq/phase3/retail.py",
+        "sha256": "faeca4483d102e5b798e4d039e0943704fb2ac9a2275c2865f87c70d40ff6bfc",
+        "lines": 175,
+        "definitions": 12
+      },
+      {
+        "path": "customeriq/phase3/service.py",
+        "sha256": "b8e6ba25c056b70c0a70311aef23f1ab038793b4755f344ccd327fb21489fdf9",
+        "lines": 44,
+        "definitions": 7
+      },
+      {
+        "path": "customeriq/phase3/statistics.py",
+        "sha256": "d621940bfc863683a67a2db2148e038ad47734ad64ac84a0e486a48bd8b0e8e0",
+        "lines": 30,
+        "definitions": 7
+      },
+      {
+        "path": "customeriq/phase3/validate.py",
+        "sha256": "f1d9a4fc0ef04dec48d4b43f6222bdb5e402e630b261575ac6a8cd7961d25171",
+        "lines": 101,
+        "definitions": 2
+      },
+      {
+        "path": "customeriq/realmlp_graph.py",
+        "sha256": "b6fb3ed962d875d3afeef33b765b90404a3f8789d3c51b6b373a2bb4b5d5567b",
+        "lines": 103,
+        "definitions": 7
+      },
+      {
+        "path": "customeriq/report.py",
+        "sha256": "4d093148e5ea1be5b19d3b6357bd529c566086789679289af50367783f8a3b83",
+        "lines": 315,
+        "definitions": 4
+      },
+      {
+        "path": "customeriq/representation.py",
+        "sha256": "06c22f51343f993ba5cf2ebbd4852d22e206e1bcbc2b7cdb308dfd4565ea10c9",
+        "lines": 80,
+        "definitions": 7
+      },
+      {
+        "path": "customeriq/research.py",
+        "sha256": "8c42e0217719aeb0d50bab7d503f7657154a7108ddcb95c88aa908da39eb9a36",
+        "lines": 123,
+        "definitions": 7
+      },
+      {
+        "path": "customeriq/security.py",
+        "sha256": "163eb6737ec2225cb27bd08e650dcd46e419c6313d6205dd1c9158c7bd552646",
+        "lines": 115,
+        "definitions": 11
+      },
+      {
+        "path": "customeriq/segmentation.py",
+        "sha256": "5b2b83c8c8a006c7cc595ca6d8e3d2637aee941f771eb4c783c844fda133c33e",
+        "lines": 141,
+        "definitions": 8
+      },
+      {
+        "path": "customeriq/verify.py",
+        "sha256": "2bbd7f496d122289f9a7a76372be9128a3a04e8e22ae25ef5276fe10f1d33590",
+        "lines": 129,
+        "definitions": 3
+      },
+      {
+        "path": "runs/v3/analysis/uncertainty.py",
+        "sha256": "d81eef3bbe53d0bbdaa351df45e4b024e3185da9c3c43fe59a06731dd89ce4ee",
+        "lines": 61,
+        "definitions": 0
+      },
+      {
+        "path": "runs/v3/analysis/verify_source_checksum.py",
+        "sha256": "a48149c544a78433bffba33c876528b8ec83e43de434f462daab2f3e1c3f9058",
+        "lines": 11,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/__init__.py",
+        "sha256": "85e96796048af05858b04c1a99cd03c579d42c62439fa92cbc24f2e0d779437e",
+        "lines": 1,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/audit_research.py",
+        "sha256": "62d3e25930c8a73579ca0d36ca683c2364b19be7589f8afc7173887ee88726e3",
+        "lines": 143,
+        "definitions": 4
+      },
+      {
+        "path": "scripts/browser_validation.py",
+        "sha256": "39b8f30192b1cde81c9c75372f2c48fedd9804342a20606bba7db984ea56cb15",
+        "lines": 57,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/build_validate.py",
+        "sha256": "ee64a36680e03231b0463f07ed24487f2098fc42458ec02c8d7a76ba9aa68656",
+        "lines": 18,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/check_release.py",
+        "sha256": "6055e5a64430ed42f27afeef0ebd2fe4bab31dc092331b93ff3bd6d09aa21661",
+        "lines": 20,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/clean_validate.py",
+        "sha256": "53d8d94f73df1f1d094eed3bcbc2552f235db5831ca0739e0d9755041558c1cd",
+        "lines": 38,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/complete_decision_evidence.py",
+        "sha256": "6c98df8e79f29f61ddc0bfdee152e984f2a57a0c0d984e5873db3da8901255b7",
+        "lines": 38,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/configure_tabpfn.py",
+        "sha256": "68cd16a32959dfa501556419f655b71b395b0d18602ee763d3dd7816f9998c4c",
+        "lines": 48,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/development_variability.py",
+        "sha256": "cbe390588ab772b06e485c57cb73b5171ff15135605dedd95d1587267f55fcdd",
+        "lines": 19,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/lock_environment.py",
+        "sha256": "4d1784249fa5b47c9dac2374f5b089238946e5765823bdbd128775734a8fba44",
+        "lines": 10,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/preserve_logs.py",
+        "sha256": "9a92a377e68eb130fc74173e9bbf0120e40e3e212249de12ec079849aeb81788",
+        "lines": 9,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/recompute_saved_metrics.py",
+        "sha256": "fe7289a3b43a5e5fcf22e5ac5d7f153c19abaea642bb79c0f7d506784a3696c3",
+        "lines": 27,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/rfm_study.py",
+        "sha256": "612e0fbdd4b126ad95e5611fc7268bbc3096fb8e8d4523fa305139c906a6893a",
+        "lines": 34,
+        "definitions": 2
+      },
+      {
+        "path": "tests/test_customeriq.py",
+        "sha256": "a61eb469bf0b2c2bec5c32c9c87537b51dc4b5db6f69b90587b909d5218801ad",
+        "lines": 165,
+        "definitions": 21
+      },
+      {
+        "path": "tests/test_followup.py",
+        "sha256": "4e436f69477a2f8f07965acecfe81dc944c42b17b5f2c6d0e0f2f523fc7eaf0c",
+        "lines": 124,
+        "definitions": 10
+      },
+      {
+        "path": "tests/test_phase3.py",
+        "sha256": "c559262b1a917266d7aaa674ae0ad03217c77e1f9721efafda37067e21f52f02",
+        "lines": 67,
+        "definitions": 9
+      }
+    ],
+    "notebooks": [
+      {
+        "path": "Extended_Customer_Segmentation_Analysis.ipynb",
+        "sha256": "49f7322438bc9c6362683a659cf725fd6faa5a3ec24a8695c12493122729e011",
+        "cells": 21,
+        "code_cells": 9,
+        "compiled_cells": 9
+      },
+      {
+        "path": "RESEARCH_WALKTHROUGH.ipynb",
+        "sha256": "7ff57628b2e2225cd79f95d88d7eb664f787849c919429670f5686c46887c941",
+        "cells": 28,
+        "code_cells": 13,
+        "compiled_cells": 13
+      }
+    ],
+    "issues": [],
+    "scope": "Parse and compile all tracked Python modules and IPython-transformed code cells; not a semantic, security or training audit. Magic bodies may be opaque to the compiler."
+  },
+  "scope": "Fresh evidence-walkthrough execution only; no new training, independent inference or external validation.",
+  "notebook_execution": {
+    "status": "passed",
+    "code_cells": 13,
+    "executed_cells": 13,
+    "outputs": 29,
+    "image_outputs": 3,
+    "sha256": "27a717df04e1958ccf34bccfd9174b71d7034407b2af8d769f7e920f108041ec"
+  },
+  "tracked_files_unchanged": true,
+  "seconds": 5.657,
+  "status": "passed"
+}
