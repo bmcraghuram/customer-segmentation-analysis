@@ -5,7 +5,7 @@ CustomerIQ extends a capstone-related customer segmentation analysis into a sequ
 
 The five datasets represent distinct tasks. CustomerIQ never joins unrelated customers or treats observational response as causal uplift.
 
-[Research notebook](RESEARCH_WALKTHROUGH.ipynb) · [V3 evidence index](technical_handoff/v3/HANDOFF_INDEX.md) · [Protocol](technical_handoff/v3/RESEARCH_PROTOCOL.md) · [Repository map](REPOSITORY_MAP.md)
+[Research notebook (live controls)](RESEARCH_WALKTHROUGH.ipynb) · [Executed notebook](RESEARCH_WALKTHROUGH_EXECUTED.ipynb) · [Execution receipt](RESEARCH_EXECUTION_RECEIPT.json) · [V3 evidence index](technical_handoff/v3/HANDOFF_INDEX.md) · [Protocol](technical_handoff/v3/RESEARCH_PROTOCOL.md) · [Repository map](REPOSITORY_MAP.md)
 
 ![Temporal recommendation ranking](technical_handoff/v3/figures/recommendation_ndcg.png)
 
